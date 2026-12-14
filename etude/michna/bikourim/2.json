@@ -1,0 +1,891 @@
+{
+  "version": 1,
+  "domain": "Michna",
+  "commentary": "Bartenoura",
+  "commentaryTranslationLabel": "Explication du commentaire",
+  "tractate": {
+    "id": "bikourim",
+    "name": "Bikourim",
+    "hebrew": "ביכורים"
+  },
+  "chapter": {
+    "id": "2",
+    "name": "Chapitre 2 — פרק ב"
+  },
+  "units": [
+    {
+      "id": "bikourim-2-1",
+      "name": "Michna 1 — Térouma et Bikourim : points communs",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Sanctions et interdiction",
+          "text": "הַתְּרוּמָה וְהַבִּכּוּרִים, חַיָּבִים עֲלֵיהֶן מִיתָה וָחֹמֶשׁ, וַאֲסוּרִים לַזָּרִים,",
+          "translation": [
+            "La Térouma et les Bikourim entraînent la peine de mort et le paiement d’un cinquième supplémentaire ; ils sont interdits aux non-Cohanim."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "הַתְּרוּמָה וְהַבִּכּוּרִים חַיָּבִין עֲלֵיהֶן מִיתָה. זָר הָאוֹכְלָן בְּמֵזִיד חַיָּב מִיתָה בִּידֵי שָׁמַיִם, דִּכְתִיב בַּתְּרוּמָה (ויקרא כב) וּמֵתוּ בוֹ כִּי יְחַלְּלֻהוּ, וּבִכּוּרִים אִקְּרוּ תְּרוּמָה, דְּאָמַר מַר וּתְרוּמַת יָדֶךָ, אֵלּוּ בִּכּוּרִים, שֶׁנֶּאֱמַר בָּהֶן (דברים כו) וְלָקַח הַכֹּהֵן הַטֶּנֶא מִיָּדֶךָ:",
+              "translation": "Un non-Cohen qui en mange volontairement est passible de mort par le Ciel. Les Bikourim sont eux aussi appelés Térouma par la Torah."
+            },
+            {
+              "text": "וְחֹמֶשׁ. הָאוֹכְלָן שׁוֹגֵג מְשַׁלֵּם קֶרֶן לַבְּעָלִים וְחֹמֶשׁ לְכָל כֹּהֵן שֶׁיִּרְצֶה:",
+              "translation": "En cas de consommation involontaire, il rembourse le principal au propriétaire et le cinquième supplémentaire au Cohen de son choix."
+            },
+            {
+              "text": "וַאֲסוּרִים לְזָרִים. בְּחִנָּם הִיא שְׁנוּיָה, דְּכֵיוָן שֶׁחַיָּבִין עֲלֵיהֶם מִיתָה וְחֹמֶשׁ פְּשִׁיטָא שֶׁאֲסוּרִים לְזָרִים. וּלְרַבִּי יוֹחָנָן דְּאָמַר חֲצִי שִׁעוּר אָסוּר מִן הַתּוֹרָה, מָצִינַן לְמֵימַר דִּתְנַן אֲסוּרִים לְזָרִים לַחֲצִי שִׁעוּר, שֶׁהוּא אָסוּר מִן הַתּוֹרָה, וְאֵין בּוֹ לֹא מִיתָה וְלֹא חֹמֶשׁ:",
+              "translation": "L’interdiction aux non-Cohanim semble déjà découler des sanctions. Selon Rabbi Yoḥanan, elle ajoute le cas d’une quantité inférieure au seuil : interdite par la Torah, mais sans peine de mort ni cinquième."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Propriété et mélanges",
+          "text": "וְהֵם נִכְסֵי כֹהֵן, וְעוֹלִין בְּאֶחָד וּמֵאָה,",
+          "translation": [
+            "Ils constituent des biens du Cohen et s’annulent dans un mélange d’une part pour cent parts profanes."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְהֵן נִכְסֵי כֹהֵן. שֶׁיָּכוֹל לְמָכְרָן וְלִקַּח בָּהֶן עֲבָדִים וְקַרְקָעוֹת וּבְהֵמָה טְמֵאָה:",
+              "translation": "Le Cohen peut les vendre et employer leur prix pour acheter des esclaves, des terrains ou des animaux non cachères."
+            },
+            {
+              "text": "וְעוֹלִים בְּאֶחָד וּמֵאָה. אִם נִתְעָרְבוּ בְּמֵאָה שֶׁל חֻלִּין:",
+              "translation": "Cela concerne une part mélangée à cent parts de produits profanes."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Michna",
+          "title": "Pureté rituelle",
+          "text": "וּטְעוּנִין רְחִיצַת יָדַיִם וְהַעֲרֵב שֶׁמֶשׁ. הֲרֵי אֵלּוּ בַּתְּרוּמָה וּבַבִּכּוּרִים, מַה שֶּׁאֵין כֵּן בַּמַּעֲשֵׂר.",
+          "translation": [
+            "Ils exigent le lavage des mains et l’attente de la tombée de la nuit. Ces règles concernent la Térouma et les Bikourim, contrairement au Maasser."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וּטְעוּנִים רְחִיצַת יָדַיִם. הַבָּא לִגַּע בָּהֶן צָרִיךְ לִטֹּל יָדָיו תְּחִלָּה, שֶׁסְּתָם יָדַיִם פּוֹסְלוֹת אֶת הַתְּרוּמָה, וּבִכּוּרִים נַמִּי אִקְּרוּ תְּרוּמָה:",
+              "translation": "Avant de les toucher, il faut se laver les mains, car des mains ordinaires rendent la Térouma impropre."
+            },
+            {
+              "text": "וְהַעֲרֵב שֶׁמֶשׁ. טָמֵא שֶׁטָּבַל אֵינוֹ אוֹכֵל בִּתְרוּמָה עַד שֶׁיַּעֲרִיב שִׁמְשׁוֹ, דִּכְתִיב (ויקרא כב) וּבָא הַשֶּׁמֶשׁ וְטָהֵר וְאַחַר יֹאכַל מִן הַקָּדָשִׁים, וְהוּא הַדִּין לְבִכּוּרִים: ",
+              "translation": "Une personne impure qui s’est immergée doit attendre la tombée de la nuit avant de manger la Térouma ; il en va de même des Bikourim."
+            },
+            {
+              "text": "מַה שֶּׁאֵין כֵּן בַּמַּעֲשֵׂר. דְּשָׁרֵי לְזָרִים, וְאָסוּר לִקְנוֹת בִּדְמֵי מַעֲשֵׂר שֵׁנִי בְּהֵמָה טְמֵאָה וַעֲבָדִים וְקַרְקָעוֹת, וּבָטֵל בְּרוֹב הֵיכָא דְּאֵין לוֹ מַתִּירִין, וְהַנּוֹגֵעַ בּוֹ אֵין טָעוּן רְחִיצַת יָדַיִם, וְאֵין צָרִיךְ הַעֲרֵב שֶׁמֶשׁ, דְּאָמְרִינַן טָבַל וְעָלָה אוֹכֵל בַּמַּעֲשֵׂר:",
+              "translation": "Le Maasser chéni est permis aux non-Cohanim ; son argent ne sert pas à acheter les biens mentionnés plus haut. Il s’annule à la majorité lorsqu’il n’existe pas de moyen de le rendre permis ; il n’exige ni lavage des mains avant le contact, ni attente de la nuit après immersion."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Térouma et Bikourim sont réservés aux Cohanim ; le Maasser chéni ne l’est pas.",
+        "Une part pour cent parts profanes : règle d’annulation.",
+        "Après immersion, attendre la tombée de la nuit pour la Térouma et les Bikourim, contrairement au Maasser."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quelle est la sanction indiquée par Bartenoura pour un non-Cohen qui consomme volontairement de la Térouma ?",
+          "options": [
+            "Mort par le Ciel",
+            "Paiement du cinquième uniquement",
+            "Aucune sanction"
+          ],
+          "correct": 0,
+          "feedback": "Bartenoura distingue consommation volontaire et involontaire."
+        },
+        {
+          "id": "q2",
+          "prompt": "Combien de parts profanes faut-il pour annuler une part de Térouma selon cette Michna ?",
+          "options": [
+            "60",
+            "100",
+            "101"
+          ],
+          "correct": 1,
+          "feedback": "Une part interdite pour cent parts profanes, soit 101 au total."
+        },
+        {
+          "id": "q3",
+          "prompt": "Après immersion, faut-il attendre la nuit avant de manger les Bikourim ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Uniquement à Chavouot"
+          ],
+          "correct": 0,
+          "feedback": "Ils suivent la Térouma sur ce point."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-2",
+      "name": "Michna 2 — Maasser chéni et Bikourim : points communs",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Lieu, déclaration et deuil",
+          "text": "יֵשׁ בַּמַּעֲשֵׂר וּבַבִּכּוּרִים מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה: שֶׁהַמַּעֲשֵׂר וְהַבִּכּוּרִים טְעוּנִים הֲבָאַת מָקוֹם, וּטְעוּנִים וִדּוּי, וַאֲסוּרִין לָאוֹנֵן; רַבִּי שִׁמְעוֹן מַתִּיר.",
+          "translation": [
+            "Le Maasser et les Bikourim doivent être apportés au lieu prescrit ; ils exigent une déclaration et sont interdits à l’onen. Rabbi Chimon permet."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "הֲבָאַת מָקוֹם. לְהַעֲלוֹתָן לִירוּשָׁלַיִם, דִּכְתִיב (דברים יב) וַהֲבֵאתֶם שָׁמָּה עֹלֹתֵיכֶם וְזִבְחֵיכֶם וְאֵת מַעַשְׂרֹתֵיכֶם וְאֵת תְּרוּמַת יֶדְכֶם, וְדָרְשִׁינַן תְּרוּמַת יֶדְכֶם אֵלּוּ הַבִּכּוּרִים:",
+              "translation": "Le lieu est Jérusalem ; la Torah mentionne le Maasser et la Téroumat yedekhem, interprétée comme les Bikourim."
+            },
+            {
+              "text": "וּטְעוּנִים וִדּוּי. בַּמַּעֲשֵׂר כְּתִיב (שם כו) וְאָמַרְתָּ לִפְנֵי ה'‏ אֱלֹקֶיךָ בִּעַרְתִּי הַקֹּדֶשׁ מִן הַבַּיִת, וּבַבִּכּוּרִים כְּתִיב (שם) וְעָנִיתָ וְאָמַרְתָּ לִפְנֵי ה'‏ אֱלֹהֶיךָ אֲרַמִּי אֹבֵד אָבִי. וְאַף עַל גַּב דִּתְרוּמָה נַמִּי בַּעְיָא וִדּוּי כִּדְאָמְרִינַן וְגַם נְתַתִּיו לַלֵּוִי זוֹ תְּרוּמָה וּתְרוּמַת מַעֲשֵׂר, מִיהוּ מַעֲשֵׂר וּבִכּוּרִים מַעֲשֵׂר לְבַדּוֹ אוֹ בִכּוּרִים לְבַדָּן טְעוּנִים וִדּוּי, וּתְרוּמָה אִי לֵית לֵיהּ אֶלָּא תְּרוּמָה לְבַדָּהּ אֵינוֹ טָעוּן וִדּוּי:",
+              "translation": "Il s’agit de la déclaration du Maasser et de celle des Bikourim. La Térouma peut être comprise dans le vidouï du Maasser, mais à elle seule elle n’exige pas de déclaration."
+            },
+            {
+              "text": "וַאֲסוּרִין לָאוֹנֵן. בַּמַּעֲשֵׂר כְּתִיב (שם) לֹא אָכַלְתִּי בְאֹנִי מִמֶּנּוּ. וּבַבִּכּוּרִים נֶאֱמַר (שם) וְשָׂמַחְתָּ בְכָל הַטּוֹב, מְלַמֵּד שֶׁאֲסוּרִים לָאוֹנֵן:",
+              "translation": "Pour le Maasser, le verset dit « je n’en ai pas mangé dans mon deuil » ; pour les Bikourim, l’exigence de joie exclut l’onen."
+            },
+            {
+              "text": "וְרַבִּי שִׁמְעוֹן מַתִּיר. בִּכּוּרִים לָאוֹנֵן, דִּתְרוּמָה קְרִינְהוּ רַחֲמָנָא, וּתְרוּמָה שַׁרְיָא לָאוֹנֵן:",
+              "translation": "Rabbi Chimon autorise les Bikourim à l’onen parce qu’ils sont appelés Térouma, laquelle lui est permise."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Le Biour",
+          "text": "וְחַיָּבִין בַּבִּעוּר; וְרַבִּי שִׁמְעוֹן פּוֹטֵר.",
+          "translation": [
+            "Ils sont soumis au Biour ; Rabbi Chimon exempte."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְחַיָּבִים בַּבִּעוּר. לְבַעֲרָן מִן הָעוֹלָם לְסוֹף שָׁלֹשׁ שָׁנִים, כְּדִכְתִיב בְּפָרָשַׁת מַעֲשֵׂר (דברים כו) בִּעַרְתִּי הַקֹּדֶשׁ מִן הַבַּיִת, וּמַשְׁמַע נַמִּי בִּכּוּרִים מִדִּכְתִיב הַקֹּדֶשׁ, הַקֹּדֶשׁ הָאָמוּר לְמַעְלָה, אֵלּוּ בִּכּוּרִים שֶׁנֶּאֶמְרוּ בַּפָּרָשָׁה שֶׁלְּמַעְלָה:",
+              "translation": "Il faut les éliminer au terme du cycle de trois ans, d’après la déclaration « j’ai retiré le sacré de la maison », qui comprend aussi les Bikourim."
+            },
+            {
+              "text": "וְרַבִּי שִׁמְעוֹן פּוֹטֵר. בִּכּוּרִים מִן הַבִּעוּר, אֶלָּא יִנָּתְנוּ לַכֹּהֵן, דִּתְרוּמָה קְרִינְהוּ רַחֲמָנָא, וּתְרוּמָה אֵין צָרִיךְ לְבַעֲרָהּ מִן הָעוֹלָם:",
+              "translation": "Rabbi Chimon exempte les Bikourim du Biour : on les remet au Cohen, comme pour la Térouma, au lieu de les éliminer."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Michna",
+          "title": "Mélanges à Jérusalem",
+          "text": "וַאֲסוּרִין כָּל שֶׁהֵן מִלֶּאֱכוֹל בִּירוּשָׁלַיִם,",
+          "translation": [
+            "Même une quantité infime rend le mélange impropre à la consommation comme produit profane à Jérusalem."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וַאֲסוּרִים. מַעֲשֵׂר שֵׁנִי וּבִכּוּרִים שֶׁנִּתְעָרְבוּ בְּחֻלִּין אוֹסְרִים תַּעֲרֻבְתָּן בְּכָל שֶׁהוּ, וְאֵין עוֹלִים בְּאֶחָד וּמֵאָה:",
+              "translation": "Le Maasser chéni ou les Bikourim mélangés à des produits profanes interdisent le mélange même en quantité infime, dans le cas précisé ensuite."
+            },
+            {
+              "text": "מִלֶּאֱכֹל בִּירוּשָׁלַיִם. כְּלוֹמַר אִם נִתְעָרְבוּ הַמַּעֲשֵׂר שֵׁנִי אוֹ הַבִּכּוּרִים בְּעוֹד שֶׁהֵן בְּתוֹךְ יְרוּשָׁלַיִם, אָז אוֹסְרִים תַּעֲרֻבְתָּן בְּכָל שֶׁהוּא מִלֶּאֱכֹל בְּתוֹרַת חֻלִּין, מִשּׁוּם דַּהֲוֵי דָּבָר שֶׁיֵּשׁ לוֹ מַתִּירִין, הוֹאִיל וְיָכוֹל לֶאֱכֹל הַתַּעֲרֹבֶת כֻּלָּהּ בִּמְקוֹמָהּ. אֲבָל מַעֲשֵׂר שֵׁנִי וּבִכּוּרִים שֶׁנִּתְעָרְבוּ בְּחֻלִּין חוּץ לִירוּשָׁלַיִם אֵינָן אוֹסְרִין בְּכָל שֶׁהוּא, הוֹאִיל וְיֵשׁ טֹרַח לְהַעֲלוֹתָן, לֹא מִקְרֵי דָּבָר שֶׁיֵּשׁ לוֹ מַתִּירִין:",
+              "translation": "À Jérusalem, le mélange ne s’annule pas, car il peut être consommé sur place selon son statut : davar chéyech lo matirin. Hors de Jérusalem, le transport représente un effort et le mélange n’interdit pas toute quantité selon cette explication."
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Michna",
+          "title": "Croissance et destinataires",
+          "text": "וְגִדּוּלֵיהֶן אֲסוּרִים מִלֶּאֱכוֹל בִּירוּשָׁלַיִם, אַף לַזָּרִים וְלַבְּהֵמָה; רַבִּי שִׁמְעוֹן מַתִּיר. הֲרֵי אֵלּוּ בַּמַּעֲשֵׂר וּבַבִּכּוּרִים, מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה.",
+          "translation": [
+            "Les produits issus de leur plantation sont eux aussi interdits comme produits profanes à Jérusalem, même aux non-Cohanim et aux animaux selon les cas. Rabbi Chimon permet. Ces règles ne s’appliquent pas à la Térouma."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְגִדּוּלֵיהֶם אֲסוּרִים. תַּעֲרֹבֶת שֶׁל מַעֲשֵׂר וּבִכּוּרִים שֶׁזְּרָעָם וְצָמְחוּ וְגָדְלוּ, אוֹתָן הַגִּדּוּלִים נַמִּי אֲסוּרִים לֶאֱכֹל בְּתוֹרַת חֻלִּין אִם זְרָעָן וְגָדְלוּ בִּירוּשָׁלַיִם. וְאוֹסְרִין תַּעֲרֻבְתָּן בְּכָל שֶׁהוּא, כֵּיוָן שֶׁיְּכוֹלִים לֵאָכֵל בִּמְקוֹמָם:",
+              "translation": "Si l’on sème le mélange et qu’il pousse à Jérusalem, les nouvelles pousses gardent cette restriction et interdisent le mélange en toute quantité, puisqu’on peut le consommer sur place."
+            },
+            {
+              "text": "אַף לְזָרִים וְלַבְּהֵמָה. מַעֲשֵׂר שֵׁנִי וּבִכּוּרִים שֶׁאוֹסְרִין תַּעֲרֻבְתָּן בְּכָל שֶׁהוּא, וְגִדּוּלֵיהֶן נַמִּי דַּאֲסוּרִין, אַף לְזָרִים וְלַבְּהֵמָה אֲסוּרִים. אִם בִּכּוּרִים הֵם אוֹסְרִין הַתַּעֲרֹבֶת לְזָרִים, וְאִם מַעֲשֵׂר הוּא אוֹסֵר [אֶת] הַתַּעֲרֹבֶת לַבְּהֵמָה, דְּלֹא תֵימָא דַּוְקָא לְעִנְיַן לֵאָכֵל חוּץ לִירוּשָׁלַיִם הוּא דְּאוֹסְרִים בְּכָל שֶׁהוּא, דִּלְהַאי מִלְּתָא חֲשִׁיבֵי דָּבָר שֶׁיֵּשׁ לוֹ מַתִּירִין כֵּיוָן שֶׁיָּכוֹל לְאָכְלָן בִּמְקוֹמָם בִּירוּשָׁלַיִם וַאֲפִלּוּ בְּאֶלֶף לֹא בָטְלֵי, אֲבָל לֶאֱסֹר הַתַּעֲרֹבֶת לְזָרִים וְלַבְּהֵמָה דְּאִסּוּר זָרוּת וּבְהֵמָה אֵין לוֹ מַתִּירִין, סָלְקָא דַעְתָּךְ אֲמֵינָא דְּלֹא יַאַסְרוּ תַּעֲרֻבְתָּן בְּכָל שֶׁהוּא, קָמַשְׁמַע לָן דְּכֵיוָן דְּחָל עַל הַתַּעֲרֹבֶת שֵׁם בִּכּוּרִים וּמַעֲשֵׂר לֵאָסֵר לְאָכְלָן חוּץ לִירוּשָׁלַיִם, חָל נַמִּי לְעִנְיַן זֶה לֵאָסֵר לֶאֱכֹל לְזָרִים אִם הֵן בִּכּוּרִים, אוֹ לַבְּהֵמָה אִם הוּא מַעֲשֵׂר:",
+              "translation": "Pour les Bikourim, le mélange est interdit aux non-Cohanim ; pour le Maasser chéni, il est interdit aux animaux. Le statut qui s’applique au mélange pour la consommation hors de Jérusalem entraîne aussi ces restrictions, bien qu’elles n’aient pas elles-mêmes de moyen de devenir permises."
+            },
+            {
+              "text": "וְרַבִּי שִׁמְעוֹן מַתִּיר. אַגִּדּוּלֵיהֶן בִּלְבָד קָאֵי, דְּסָבַר כְּבָר בְּטֵלִים הֵם, אֲבָל בַּתַּעֲרֹבֶת עַצְמָהּ מוֹדֶה רַבִּי שִׁמְעוֹן. וְאֵין הֲלָכָה כְּרַבִּי שִׁמְעוֹן בְּכֻלָּהּ מַתְנִיתִין:",
+              "translation": "La dernière permission de Rabbi Chimon vise uniquement les pousses : il admet la règle du mélange initial. La halakha ne suit pas Rabbi Chimon dans cette Michna."
+            },
+            {
+              "text": "מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה. שֶׁכָּל הַדִּינִים הַלָּלוּ אֵין נוֹהֲגִים בַּתְּרוּמָה:",
+              "translation": "Les règles comparatives énumérées ici ne s’appliquent pas à la Térouma."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Maasser chéni et Bikourim : Jérusalem, déclaration et interdiction à l’onen selon le premier avis.",
+        "Le Biour concerne les deux ; Rabbi Chimon exempte les Bikourim.",
+        "Le mélange à Jérusalem ne s’annule pas même en quantité infime ; distinguer non-Cohanim pour les Bikourim et animaux pour le Maasser.",
+        "La dernière permission de Rabbi Chimon porte sur les pousses, pas sur le mélange initial."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quelle permission Rabbi Chimon donne-t-il concernant l’onen ?",
+          "options": [
+            "Il peut manger les Bikourim",
+            "Il peut manger tout Maasser chéni",
+            "Il peut manger toute nourriture impure"
+          ],
+          "correct": 0,
+          "feedback": "Il assimile les Bikourim à la Térouma sur ce point."
+        },
+        {
+          "id": "q2",
+          "prompt": "Pourquoi, selon Bartenoura, le mélange ne s’annule-t-il pas à Jérusalem ?",
+          "options": [
+            "Il est toujours impur",
+            "Il peut être consommé sur place selon son statut",
+            "Il ne contient que des Bikourim"
+          ],
+          "correct": 1,
+          "feedback": "Il s’agit d’un davar chéyech lo matirin."
+        },
+        {
+          "id": "q3",
+          "prompt": "La dernière permission de Rabbi Chimon concerne quoi ?",
+          "options": [
+            "Le mélange initial et les pousses",
+            "Le mélange initial uniquement",
+            "Les pousses uniquement"
+          ],
+          "correct": 2,
+          "feedback": "Bartenoura précise qu’il admet la règle du mélange initial."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-3",
+      "name": "Michna 3 — Térouma et Maasser : différences avec les Bikourim",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "La récolte et la quantité",
+          "text": "יֵשׁ בַּתְּרוּמָה וּבַמַּעֲשֵׂר מַה שֶּׁאֵין כֵּן בַּבִּכּוּרִים: שֶׁהַתְּרוּמָה וְהַמַּעֲשֵׂר אוֹסְרִין אֶת הַגֹּרֶן, וְיֵשׁ לָהֶם שִׁעוּר, וְנוֹהֲגִים בְּכָל הַפֵּרוֹת,",
+          "translation": [
+            "La Térouma et le Maasser interdisent la récolte avant prélèvement, ont une quantité prescrite et concernent tous les fruits."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "אוֹסְרִין אֶת הַגֹּרֶן. אָסוּר לֶאֱכֹל מִתְּבוּאָה שֶׁבַּגֹּרֶן עַד שֶׁיַּפְרִישׁ תְּרוּמוֹת וּמַעַשְׂרוֹת, אֲבָל בִּכּוּרִים אֵינָן אוֹסְרִין:",
+              "translation": "On ne peut manger la récolte avant de prélever les Téroumot et Maasserot ; les Bikourim ne bloquent pas la récolte."
+            },
+            {
+              "text": "וְיֵשׁ לָהֶן שִׁעוּר. תְּרוּמָה יֵשׁ לָהּ שִׁעוּר מִדְּרַבָּנָן אֶחָד מֵחֲמִשִּׁים, אֲבָל בִּכּוּרִים אֵין לָהֶם שִׁעוּר אֲפִלּוּ מִדְּרַבָּנָן:",
+              "translation": "La Térouma a une mesure rabbinique d’un cinquantième ; Bartenoura indique que les Bikourim n’ont pas de mesure même rabbinique."
+            },
+            {
+              "text": "וְנוֹהֲגִים בְּכָל הַפֵּרוֹת. מִדְּרַבָּנָן, וּבִכּוּרִים אֵינָן בָּאִין אֶלָּא מִשִּׁבְעַת הַמִּינִין:",
+              "translation": "L’application à tous les fruits est rabbinique ; les Bikourim proviennent seulement des sept espèces."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Époque et propriété",
+          "text": "בִּפְנֵי הַבַּיִת וְשֶׁלֹּא בִּפְנֵי הַבַּיִת, וּבָאֲרִיסִין וּבֶחָכוֹרוֹת וּבַסִּקְרִיקוֹן וּבַגַּזְלָן. הֲרֵי אֵלּוּ בַּתְּרוּמָה וּבַמַּעֲשֵׂר, מַה שֶּׁאֵין כֵּן בַּבִּכּוּרִים.",
+          "translation": [
+            "Ces prélèvements s’appliquent avec ou sans le Temple, aux métayers, fermiers, détenteurs sous contrainte et voleurs. Ce n’est pas le cas des Bikourim."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "בִּפְנֵי הַבַּיִת וְשֶׁלֹּא בִפְנֵי הַבַּיִת. וּבִכּוּרִים אֵינָן אֶלָּא בִּפְנֵי הַבַּיִת בִּלְבָד, דִּכְתִיב בְּהוּ (דברים כו) וְהִנִּיחוֹ לִפְנֵי מִזְבַּח ה'‏ אֱלֹהֶיךָ, אִם אֵין מִזְבֵּחַ אֵין בִּכּוּרִים:",
+              "translation": "Les Bikourim exigent l’existence du Temple : ils doivent être déposés devant l’autel."
+            },
+            {
+              "text": "וּבַאֲרִיסוּת וּבַחֲכִירוּת וְכוּ'. מְפֹרָשׁ לְעֵיל בְּרֵישׁ פֶּרֶק קַמָּא, וּבִכּוּרִים אֵינָן בָּאִין אֶלָּא מִמִּי שֶׁהַקַּרְקַע שֶׁלּוֹ מִן הַדִּין דִּכְתִיב (שמות כג) בִּכּוּרֵי אַדְמָתְךְ:",
+              "translation": "Le chapitre précédent explique ces catégories ; les Bikourim requièrent un terrain appartenant légalement à celui qui les apporte."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Les Bikourim ne bloquent pas la consommation de la récolte avant leur séparation.",
+        "Ils sont limités aux sept espèces et à l’époque du Temple.",
+        "La propriété du terrain est requise."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quel prélèvement ne bloque pas la consommation de la récolte avant séparation ?",
+          "options": [
+            "Térouma",
+            "Maasser",
+            "Bikourim"
+          ],
+          "correct": 2,
+          "feedback": "Bartenoura distingue les Bikourim des prélèvements qui rendent la récolte interdite avant séparation."
+        },
+        {
+          "id": "q2",
+          "prompt": "Les Bikourim existent-ils sans le Temple selon ce texte ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Seulement pour les dattes"
+          ],
+          "correct": 1,
+          "feedback": "Bartenoura invoque la nécessité de l’autel."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-4",
+      "name": "Michna 4 — Les particularités des Bikourim",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Séparation et responsabilité",
+          "text": "וְיֵשׁ בַּבִּכּוּרִים מַה שֶּׁאֵין כֵּן בַּתְּרוּמָה וּבַמַּעֲשֵׂר: שֶׁהַבִּכּוּרִים נִקְנִין בִּמְחֻבָּר לַקַּרְקַע, וְעוֹשֶׂה אָדָם כָּל שָׂדֵהוּ בִּכּוּרִים, וְחַיָּב בְּאַחֲרָיוּתָם,",
+          "translation": [
+            "Les Bikourim peuvent être désignés alors que les fruits sont encore attachés au sol ; une personne peut consacrer tout son champ en Bikourim et demeure responsable de leur apport."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "נִקְנִים בִּמְחֻבָּר לַקַּרְקַע. דִּכְתִיב (במדבר יח) בִּכּוּרֵי כָּל אֲשֶׁר בְּאַרְצָם, בְּשָׁעָה שֶׁהֵם מְחֻבָּרִים בְּאַרְצָם בִּכּוּרִים הֵם, וְהָכִי תְּנַן לְקַמָּן יוֹרֵד אָדָם לְתוֹךְ שָׂדֵהוּ וְכוּ'‏ קוֹשְׁרוֹ בְגֶמִי וְאוֹמֵר הֲרֵי אֵלּוּ בִכּוּרִים:",
+              "translation": "Les fruits sont Bikourim alors qu’ils sont encore attachés ; le chapitre suivant décrit le fait de marquer le fruit avec un jonc."
+            },
+            {
+              "text": "וְעוֹשֶׂה אָדָם כָּל שָׂדֵהוּ בִּכּוּרִים. דִּכְתִיב בִּכּוּרֵי כָּל, מֵרֵאשִׁית כָּל:",
+              "translation": "La Torah dit « les prémices de tout » ; il peut désigner tout son champ."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Les rites associés",
+          "text": "וּטְעוּנִים קָרְבָּן וְשִׁיר וּתְנוּפָה וְלִינָה.",
+          "translation": [
+            "Ils exigent un sacrifice, un chant, une présentation avec balancement (tenoufa) et une nuit passée sur place."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וּטְעוּנִים קָרְבָּן. נֶאֱמַר בַּבִּכּוּרִים שִׂמְחָה, וְשָׂמַחְתָּ בְּכָל הַטּוֹב, וְנֶאֱמַר לְהַלָּן (דברים כז) וְזָבַחְתָּ שְׁלָמִים וְאָכַלְתָּ שָׁם וְשָׂמַחְתָּ, מַה לְּהַלָּן שְׁלָמִים אַף כָּאן שְׁלָמִים:",
+              "translation": "Le sacrifice est un chelamim, déduit de la joie mentionnée pour les Bikourim et pour les sacrifices de paix."
+            },
+            {
+              "text": "וְשִׁיר. נֶאֱמַר כָּאן בְּכָל הַטּוֹב, וְנֶאֱמַר לְהַלָּן (יחזקאל לג) כְּשִׁיר עֲגָבִים יְפֵה קוֹל וּמֵטִב נַגֵּן:",
+              "translation": "Le chant est associé au mot « bien » par rapprochement avec le verset d’Ézéchiel."
+            },
+            {
+              "text": "וּתְנוּפָה. כְּתִיב הָכָא וְלָקַח הַכֹּהֵן הַטֶּנֶא מִיָּדֶךָ, וּכְתִיב הָתָם (ויקרא ז) יָדָיו תְּבִיאֶינָה אֵת אִשֵּׁי ה', מַה לְהַלָּן תְּנוּפָה אַף כָּאן תְּנוּפָה:",
+              "translation": "La tenoufa est déduite du rapprochement des versets mentionnant la main dans les Bikourim et les sacrifices."
+            },
+            {
+              "text": "וְלִינָה. שֶׁיָּלִין בִּירוּשָׁלַיִם כָּל הַלַּיְלָה שֶׁל אַחַר הַיּוֹם שֶׁהֵבִיא הַבִּכּוּרִים, דִּכְתִיב (דברים טז) וּפָנִיתָ בַבֹּקֶר וְהָלַכְתָּ לְאֹהָלֶיךָ, הָא כָּל פּוֹנוֹת לֹא יִהְיוּ אֶלָּא בַּבֹּקֶר:",
+              "translation": "Il faut passer à Jérusalem la nuit qui suit le jour de l’apport ; le verset prescrit le départ au matin."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Les fruits peuvent être désignés sur l’arbre.",
+        "Tout le champ peut être consacré en Bikourim ; responsabilité de l’apport.",
+        "Chelamim, chant, tenoufa et nuit à Jérusalem."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quand peut-on désigner un fruit comme Bikourim ?",
+          "options": [
+            "Seulement après récolte",
+            "Même encore attaché au sol",
+            "Seulement au Temple"
+          ],
+          "correct": 1,
+          "feedback": "Le fruit peut être marqué avant la récolte."
+        },
+        {
+          "id": "q2",
+          "prompt": "Que signifie lina dans cette Michna ?",
+          "options": [
+            "Chanter",
+            "Passer la nuit à Jérusalem après l’apport",
+            "Balancer le panier"
+          ],
+          "correct": 1,
+          "feedback": "Bartenoura déduit le départ au matin."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-5",
+      "name": "Michna 5 — Téroumat Maasser : comparaison",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Comme les Bikourim",
+          "text": "תְּרוּמַת מַעֲשֵׂר, שָׁוָה לַבִּכּוּרִים בִּשְׁתֵּי דְרָכִים, וְלַתְּרוּמָה בִּשְׁתֵּי דְרָכִים: נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא, וְשֶׁלֹּא מִן הַמֻּקָּף כַּבִּכּוּרִים,",
+          "translation": [
+            "La Téroumat Maasser ressemble aux Bikourim sur deux points : on peut la prélever du pur pour l’impur et sans réunir physiquement les produits."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא. דְּהָא דְאֵין תְּרוּמָה נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא הַיְנוּ טַעֲמָא מִשּׁוּם דְּבָעִינַן מֻקָּף וְחָיְשִׁינַן דִּלְמָא לֹא מַקִּיף דְּמִסְתְּפֵי דִּלְמָא נָגַע הַטָּהוֹר בַּטָּמֵא. וְהַאי טַעֲמָא לֵיכָּא לְמֵימַר הָכָא, דְּהָא נִתְרֶמֶת שֶׁלֹּא מִן הַמֻּקָּף:",
+              "translation": "Pour la Térouma ordinaire, l’obligation de proximité suscite la crainte de rendre le produit pur impur par contact. Cette raison ne vaut pas ici puisque le prélèvement peut se faire sans proximité."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Comme la Térouma",
+          "text": "וְאוֹסֶרֶת אֶת הַגֹּרֶן, וְיֶשׁ לָהּ שִׁעוּר כַּתְּרוּמָה.",
+          "translation": [
+            "Elle ressemble à la Térouma sur deux points : elle interdit la récolte avant prélèvement et possède une quantité fixée."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְיֵשׁ לָהּ שִׁעוּר כַּתְּרוּמָה. שֶׁהַתְּרוּמָה נָתְנוּ בָהּ חֲכָמִים שִׁעוּר, תְּרֵי מִמֵּאָה:",
+              "translation": "Bartenoura rappelle que les Sages ont fixé à la Térouma une mesure de deux pour cent."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Deux ressemblances avec les Bikourim : pur pour impur, pas d’obligation de proximité.",
+        "Deux ressemblances avec la Térouma : blocage de la récolte et mesure."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "La Téroumat Maasser peut-elle être prélevée à distance ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Uniquement à Jérusalem"
+          ],
+          "correct": 0,
+          "feedback": "Elle n’exige pas min hamoukaf."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quel point la rapproche de la Térouma ?",
+          "options": [
+            "Elle doit être apportée au Temple",
+            "Elle interdit la récolte avant prélèvement",
+            "Elle n’a pas de mesure"
+          ],
+          "correct": 1,
+          "feedback": "La Michna indique aussi qu’elle a une quantité fixée."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-6",
+      "name": "Michna 6 — L’étrog : arbre ou légume ?",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Les critères de l’étrog",
+          "text": "אֶתְרוֹג שָׁוֶה לָאִילָן בִּשְׁלֹשָׁה דְּרָכִים, וְלַיָּרָק בְּדֶרֶךְ אֶחָד. שָׁוֶה לָאִילָן בָּעָרְלָה, וּבָרְבָעִי, וּבַשְּׁבִיעִית. וְלַיָּרָק בְּדֶרֶךְ אֶחָד: שֶׁבְּשָׁעַת לְקִיטָתוֹ עִשּׂוּרוֹ; דִּבְרֵי רַבָּן גַּמְלִיאֵל. רַבִּי אֱלִיעֶזֶר אוֹמֵר: שָׁוֶה לָאִילָן בְּכָל דָּבָר.",
+          "translation": [
+            "L’étrog est comparable à un fruit d’arbre en trois domaines : orla, quatrième année et chemita. Il ressemble au légume pour le Maasser, déterminé à la cueillette, selon Rabban Gamliel. Rabbi Eliézer le considère comme un arbre en tout."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "שָׁוֶה לָאִילָן. דְּאָזְלִינַן בָּתַר חֲנָטָה, וּמוֹנִין לוֹ שָׁלֹשׁ לָעָרְלָה מִשְּׁעַת חֲנָטָה. וְכֵן לָרְבָעִי וְכֵן לַשְּׁבִיעִית, דְּאִם נֶחְנַט בַּשִּׁשִּׁית וְנִגְמַר בַּשְּׁבִיעִית מֻתָּר, וּמִכָּל מָקוֹם פָּטוּר מִמַּעֲשֵׂר, דִּלְעִנְיַן מַעֲשֵׂר אָזְלִינַן בָּתַר לְקִיטָה כְּדִין יָרָק, וְכֵיוָן דְּנִלְקַט בַּשְּׁבִיעִית פָּטוּר מִמַּעֲשֵׂר:",
+              "translation": "Pour orla, revai et chemita, on suit le début de formation du fruit (hanata). Un fruit formé en sixième année et achevé en septième est permis selon l’explication de Bartenoura ; pour le Maasser, on suit toutefois la cueillette, donc il est exempt s’il est cueilli en septième année."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Rabban Gamliel : hanata pour orla, revai et chemita ; cueillette pour Maasser.",
+        "Rabbi Eliézer : arbre en tout."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Selon Rabban Gamliel, quel moment détermine le Maasser de l’étrog ?",
+          "options": [
+            "La plantation",
+            "La formation du fruit",
+            "La cueillette"
+          ],
+          "correct": 2,
+          "feedback": "Pour ce point, il ressemble au légume."
+        },
+        {
+          "id": "q2",
+          "prompt": "Selon Rabbi Eliézer, à quoi l’étrog est-il comparable ?",
+          "options": [
+            "À un arbre pour tous les domaines",
+            "À un légume pour tous les domaines",
+            "À un arbre uniquement pour orla"
+          ],
+          "correct": 0,
+          "feedback": "Il ne retient pas la distinction de Rabban Gamliel."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-7",
+      "name": "Michna 7 — Le sang humain et le sang du chérets",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Aptitude à recevoir l’impureté",
+          "text": "דַּם מְהַלְּכֵי שְׁתַּיִם שָׁוֶה לְדַם בְּהֵמָה, לְהַכְשִׁיר אֶת הַזְּרָעִים; וְדַם הַשֶּׁרֶץ אֵין חַיָּבִין עָלָיו.",
+          "translation": [
+            "Le sang des êtres qui marchent sur deux jambes est comparable au sang animal pour rendre les graines aptes à recevoir l’impureté ; quant au sang du chérets, on n’encourt pas la sanction propre au sang."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "דַּם מְהַלְּכֵי שְׁתַּיִם. הַיְנוּ דַּם הָאָדָם, כְּמוֹ דַּם חֲלָלִין:",
+              "translation": "Il s’agit du sang humain, tel le sang de personnes tuées."
+            },
+            {
+              "text": "לְהֶכְשֵׁר. לְהַכְשִׁיר אֶת הַזְּרָעִים לְקַבֵּל טֻמְאָה כְּמוֹ דַם בְּהֵמָה דִּכְתִיב בֵּיהּ (דברים יב) עַל הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם:",
+              "translation": "Ce sang rend les graines aptes à recevoir l’impureté, comme le sang d’un animal, comparé à l’eau dans Deutéronome 12."
+            },
+            {
+              "text": "וְדַם הַשֶּׁרֶץ. כְּלוֹמַר וְשָׁוֶה דַּם מְהַלְּכֵי שְׁתַּיִם לְדַם הַשֶּׁרֶץ, שֶׁאֵין חַיָּבִין עָלָיו מִשּׁוּם דָּם. וְדַוְקָא כְּשֶׁהִתְרוּ בוֹ מִשּׁוּם דָּם אֵין חַיָּבִין עַל דַּם הַשֶּׁרֶץ, אֲבָל אִם הִתְרוּ בוֹ מִשּׁוּם שֶׁרֶץ לוֹקֶה, שֶׁדַּם הַשֶּׁרֶץ כִּבְשָׂרוֹ הוּא:",
+              "translation": "Le sang humain est également comparable au sang du chérets quant à l’absence de sanction au titre de l’interdiction du sang. Pour le chérets, une sanction peut toutefois s’appliquer au titre de l’interdiction de consommer le chérets lui-même."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le sang humain peut rendre les graines aptes à recevoir l’impureté.",
+        "Pour le chérets, distinguer sanction au titre du sang et au titre du chérets."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quel effet le sang humain peut-il avoir sur des graines ?",
+          "options": [
+            "Les rendre immédiatement impures dans tous les cas",
+            "Les rendre aptes à recevoir l’impureté",
+            "Aucun"
+          ],
+          "correct": 1,
+          "feedback": "Hechcher signifie ici aptitude à recevoir l’impureté."
+        },
+        {
+          "id": "q2",
+          "prompt": "Selon Bartenoura, une sanction pour le sang du chérets est-elle possible au titre du chérets ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Seulement à Jérusalem"
+          ],
+          "correct": 0,
+          "feedback": "Son sang est considéré comme sa chair pour cette interdiction."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-8",
+      "name": "Michna 8 — Le koy : quatre catégories",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Un statut incertain",
+          "text": "כּוֹי, יֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַחַיָּה; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַבְּהֵמָה; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַבְּהֵמָה וְלַחַיָּה; וְיֶשׁ בּוֹ דְּרָכִים שֶׁאֵינוֹ שָׁוֶה לֹא לַבְּהֵמָה וְלֹא לַחַיָּה.",
+          "translation": [
+            "Le koy ressemble sous certains aspects à une haya (animal sauvage), sous d’autres à une behema (animal domestique), sous d’autres aux deux et sous d’autres à aucun des deux."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "כּוֹי. נֶחְלְקוּ בוֹ חַכְמֵי יִשְׂרָאֵל, יֵשׁ אוֹמְרִים שֶׁהוּא אֵיל הַבָּר, וְיֵשׁ אוֹמְרִים שֶׁהוּא תַּיִשׁ הַבָּא עַל הַצְּבִיָּה, וְיֵשׁ אוֹמְרִים בְּרִיָּה בִּפְנֵי עַצְמָהּ הִיא. וְלֹא הִכְרִיעוּ בָהּ חֲכָמִים אִם חַיָּה הִיא אִם בְּהֵמָה:",
+              "translation": "Les Sages ont proposé plusieurs identifications du koy : bélier sauvage, croisement du bouc et de la gazelle, ou espèce distincte. Ils n’ont pas tranché s’il s’agit d’une haya ou d’une behema."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Quatre catégories de règles pour le koy.",
+        "Son statut reste incertain ; les michnayot suivantes détaillent les conséquences."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Combien de catégories de ressemblance la Michna distingue-t-elle ?",
+          "options": [
+            "Deux",
+            "Trois",
+            "Quatre"
+          ],
+          "correct": 2,
+          "feedback": "Haya, behema, les deux, ni l’un ni l’autre."
+        },
+        {
+          "id": "q2",
+          "prompt": "Selon Bartenoura, le statut du koy est-il tranché ?",
+          "options": [
+            "Oui, toujours behema",
+            "Oui, toujours haya",
+            "Non, les Sages n’ont pas tranché"
+          ],
+          "correct": 2,
+          "feedback": "C’est ce doute qui explique les règles suivantes."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-9",
+      "name": "Michna 9 — Le koy comparé à la haya",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Sang et Yom Tov",
+          "text": "כֵּיצַד שָׁוֶה לַחַיָּה? דָּמוֹ טָעוּן כִּסּוּי כְּדַם חַיָּה, וְאֵין שׁוֹחֲטִין אוֹתוֹ בְּיוֹם טוֹב; וְאִם שְׁחָטוֹ, אֵין מְכַסִּין אֶת דָּמוֹ.",
+          "translation": [
+            "Son sang doit être couvert comme celui d’une haya. On ne l’abat pas à Yom Tov ; si on l’a abattu, on ne couvre pas son sang."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "טָעוּן כִּסּוּי כְּדַם חַיָּה. לְחֻמְרָא, וְאֵין מְבָרְכִין עַל כִּסּוּיוֹ, כֵּיוָן דְּסָפֵק הוּא:",
+              "translation": "On impose de couvrir par rigueur liée au doute, sans réciter de bénédiction."
+            },
+            {
+              "text": "וְאֵין שׁוֹחֲטִין אוֹתוֹ בְּיוֹם טוֹב. לְפִי שֶׁאָסוּר לְכַסּוֹת אֶת דָּמוֹ, וְאַף עַל גַּב דְּאֵפֶר כִּירָה מוּכָן הוּא, מוּכָן לְוַדַּאי וְאֵינוֹ מוּכָן לְסָפֵק:",
+              "translation": "On ne l’abat pas à Yom Tov parce qu’on ne peut couvrir son sang : les cendres préparées sont destinées à une obligation certaine et non douteuse."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Graisse et rachat",
+          "text": "וְחֶלְבּוֹ מְטַמֵּא בְּטֻמְאַת נְבֵלָה כַּחַיָּה, וְטֻמְאָתוֹ בְּסָפֵק, וְאֵין פּוֹדִין בּוֹ פֶּטֶר חֲמוֹר.",
+          "translation": [
+            "Sa graisse est susceptible de transmettre l’impureté de nevela comme celle d’une haya, mais son impureté demeure douteuse. On ne l’utilise pas pour racheter le premier-né de l’ânesse."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "בְּטֻמְאַת נְבֵלָה כַּחַיָּה. דְּחֵלֶב בְּהֵמָה טְהוֹרָה טָהוֹר הוּא, כִּדְיָלְפִינַן מִן וְחֵלֶב נְבֵלָה וְחֵלֶב טְרֵפָה יֵעָשֶׂה לְכָל מְלָאכָה (ויקרא ז), וּמִשּׁוּם דִּסְפֵק בְּהֵמָה הוּא וְחֶלְבּוֹ טָהוֹר, סְפֵק חַיָּה וְחֶלְבּוֹ טָמֵא, לְפִיכָךְ טֻמְאָתוֹ סָפֵק:",
+              "translation": "La graisse d’une behema pure morte est rituellement pure ; celle d’une haya transmet l’impureté. Le koy étant incertain, l’impureté de sa graisse l’est aussi."
+            },
+            {
+              "text": "וְאֵין פּוֹדִין בּוֹ פֶּטֶר חֲמוֹר. שֶׁמָּא חַיָּה הוּא, וְרַחֲמָנָא אָמַר (שמות לד) וּפֶטֶר חֲמוֹר תִּפְדֶּה בְשֶׂה, וְהַאי סָפֵק שֶׂה סָפֵק צְבִי:",
+              "translation": "Le premier-né de l’ânesse se rachète avec un seh, et le koy pourrait être une haya plutôt qu’un seh."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Couverture du sang par rigueur, sans bénédiction.",
+        "Pas d’abattage à Yom Tov ; si abattu, ne pas couvrir.",
+        "Impureté douteuse de la graisse ; pas de rachat du premier-né de l’ânesse."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Pourquoi couvre-t-on le sang du koy en semaine sans bénédiction ?",
+          "options": [
+            "Par doute sur son statut",
+            "Parce que son sang est toujours pur",
+            "Parce qu’il est certainement behema"
+          ],
+          "correct": 0,
+          "feedback": "Bartenoura explique qu’on applique une rigueur liée au doute."
+        },
+        {
+          "id": "q2",
+          "prompt": "Peut-on racheter le premier-né de l’ânesse avec un koy ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Uniquement à Yom Tov"
+          ],
+          "correct": 1,
+          "feedback": "Il pourrait ne pas être un seh."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-10",
+      "name": "Michna 10 — Le koy comparé à la behema",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Graisse et Maasser",
+          "text": "כֵּיצַד שָׁוֶה לַבְּהֵמָה? חֶלְבּוֹ אָסוּר כְּחֵלֶב בְּהֵמָה, וְאֵין חַיָּבִין עָלָיו כָּרֵת. וְאֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר לֶאֱכוֹל בִּירוּשָׁלַיִם,",
+          "translation": [
+            "Sa graisse est interdite comme celle d’une behema, mais sans responsabilité de karet. On ne l’achète pas avec l’argent du Maasser pour le manger à Jérusalem."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "חֶלְבּוֹ אָסוּר כְּחֵלֶב בְּהֵמָה. כְּחֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז:",
+              "translation": "Sa graisse est interdite comme celle du bœuf, du mouton et de la chèvre."
+            },
+            {
+              "text": "וְאֵין חַיָּבִין עָלָיו כָּרֵת. לְהָבִיא חַטָּאת עַל שִׁגְגָתוֹ. וְהוּא הַדִּין שֶׁאֵין לוֹקִין עָלָיו:",
+              "translation": "Le doute exclut la responsabilité de karet et l’obligation d’une hatat pour une consommation involontaire ; il exclut également les coups."
+            },
+            {
+              "text": "וְאֵינוֹ נִלְקָח בְּכֶסֶף מַעֲשֵׂר לְאָכְלוֹ בִּירוּשָׁלַיִם. דְּשֶׁמָּא בְּהֵמָה הוּא, וְאֵין לוֹקְחִין בְּהֵמָה לִבְשַׂר תַּאֲוָה מִכֶּסֶף מַעֲשֵׂר, [אֶלָּא] שְׁלָמִים:",
+              "translation": "Il pourrait être une behema, dont l’achat avec cet argent pour de la viande ordinaire est exclu selon Bartenoura ; l’achat de chelamim est distingué."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Dons au Cohen",
+          "text": "וְחַיָּב בִּזְרוֹעַ וּלְחָיַיִם וְקֵבָה. רַבִּי אֱלִיעֶזֶר פּוֹטֵר, שֶׁהַמּוֹצִיא מֵחֲבֵרוֹ עָלָיו הָרְאָיָה.",
+          "translation": [
+            "Il est soumis aux dons du bras, des mâchoires et de la caillette. Rabbi Eliézer exempte : celui qui réclame un bien à autrui doit en apporter la preuve."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְחַיָּב בִּזְרוֹעַ וּבִלְחָיַיִם וּבְקֵבָה. דִּמְרַבִּינַן לְהוּ מִקְּרָא דִּכְתִיב (דברים יח) אִם שֶׂה, לְרַבּוֹת אֶת הַכּוֹי:",
+              "translation": "Le premier avis inclut le koy à partir des mots « si c’est un seh »."
+            },
+            {
+              "text": "שֶׁהַמּוֹצִיא מֵחֲבֵרוֹ עָלָיו הָרְאָיָה. דְּאָמַר לֵיהּ בַּעַל הַבְּהֵמָה לַכֹּהֵן, אַיְתֵי רְאָיָה דְּמִין בְּהֵמָה הוּא, וּשְׁקֹל. וַהֲלָכָה כְּרַבִּי אֱלִיעֶזֶר:",
+              "translation": "Le propriétaire peut demander au Cohen de prouver que le koy est une behema avant de lui remettre ces dons. Bartenoura indique que la halakha suit Rabbi Eliézer."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Graisse interdite par doute, sans karet.",
+        "Restriction d’achat avec l’argent du Maasser.",
+        "Dons au Cohen : débat ; Rabbi Eliézer applique la charge de la preuve."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "La graisse du koy est-elle permise ?",
+          "options": [
+            "Oui",
+            "Non, mais sans responsabilité de karet",
+            "Non, avec karet certain"
+          ],
+          "correct": 1,
+          "feedback": "Le doute impose l’interdiction sans sanction certaine."
+        },
+        {
+          "id": "q2",
+          "prompt": "Pourquoi Rabbi Eliézer exempte-t-il des dons au Cohen ?",
+          "options": [
+            "Le koy est toujours une haya",
+            "Le Cohen doit prouver qu’il s’agit d’une behema",
+            "Les dons sont abolis"
+          ],
+          "correct": 1,
+          "feedback": "Celui qui réclame doit apporter la preuve."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-2-11",
+      "name": "Michna 11 — Le koy : ni l’un ni l’autre, et ressemblances communes",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Kilayim et transmission des biens",
+          "text": "כֵּיצַד אֵינוֹ שָׁוֶה לֹא לַחַיָּה וְלֹא לַבְּהֵמָה? אָסוּר מִשּׁוּם כִּלְאַיִם עִם הַחַיָּה וְעִם הַבְּהֵמָה. הַכּוֹתֵב חַיָּתוֹ וּבְהֶמְתּוֹ לִבְנוֹ, לֹא כָּתַב לוֹ אֶת הַכּוֹי.",
+          "translation": [
+            "Il est interdit au titre des kilayim avec la haya comme avec la behema. Celui qui écrit ses haya et ses behema à son fils ne lui a pas attribué le koy."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "לֹא כָתַב לוֹ אֶת הַכּוֹי. אַף עַל פִּי שֶׁכָּתַב לוֹ שְׁנֵיהֶם, לֹא הָיָה דַעְתּוֹ אֶלָּא עַל וַדַּאי בְּהֵמָה אוֹ וַדַּאי חַיָּה. וְרַמְבַּ\"ם פֵּרֵשׁ שֶׁאִם כָּתַב לוֹ בְּהֶמְתּוֹ לְבַד לֹא קָנָה אֶת הַכּוֹי, דְּאָמְרִינַן לֵיהּ אַיְתֵי רְאָיָה דִּבְהֵמָה הוּא, וְאִם כָּתַב לוֹ חַיָּתוֹ לְבַד אָמְרִינַן לֵיהּ אַיְתֵי רְאָיָה דְּחַיָּה הוּא. נִרְאֶה מִדְּבָרָיו שֶׁאִם כָּתַב לוֹ שְׁנֵיהֶן, קָנָה מִמָּה נַפְשָׁךְ:",
+              "translation": "Pour le premier commentaire, même en donnant les deux catégories, l’intention portait sur les animaux de statut certain. Bartenoura rapporte aussi l’explication du Rambam : donner une seule catégorie exige une preuve ; donner les deux pourrait inclure le koy de toute façon."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Nazir et règles communes",
+          "text": "אִם אָמַר: הֲרֵינִי נָזִיר שֶׁזֶּה חַיָּה אוֹ בְּהֵמָה, הֲרֵי הוּא נָזִיר. וּשְׁאָר כָּל דְּרָכָיו שָׁוִים לַחַיָּה וְלַבְּהֵמָה, וְטָעוּן שְׁחִיטָה כָּזֶה וְכָזֶה, וּמְטַמֵּא מִשּׁוּם נְבֵלָה וּמִשּׁוּם אֵבֶר מִן הַחַי, כָּזֶה וְכָזֶה.",
+          "translation": [
+            "Celui qui dit qu’il sera nazir si cet animal est une haya ou une behema devient nazir. Pour les autres règles communes, il exige la chehita et transmet l’impureté de nevela et de membre d’un animal vivant."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "אִם אָמַר הֲרֵינִי נָזִיר שֶׁזֶּה חַיָּה אוֹ בְהֵמָה. בֵּין שֶׁאָמַר הֲרֵינִי נָזִיר שֶׁזֶּה חַיָּה בֵּין שֶׁאָמַר הֲרֵינִי נָזִיר שֶׁזֶּה בְּהֵמָה, הֲרֵי זֶה נָזִיר, דִּסְפֵק אִסּוּרָא לְחֻמְרָא. וַאֲפִלּוּ אָמַר הֲרֵינִי נָזִיר שֶׁזֶּה חַיָּה וּבְהֵמָה אוֹ שֶׁזֶּה אֵינוֹ לֹא חַיָּה וְלֹא בְהֵמָה, הֲרֵי זֶה נָזִיר מִסָּפֵק:",
+              "translation": "Que le vœu vise une haya, une behema, les deux ou ni l’une ni l’autre, on retient le statut de nazir par rigueur liée au doute."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Kilayim avec les deux catégories.",
+        "Transmission des biens : distinguer les explications rapportées par Bartenoura.",
+        "Nazir par doute ; chehita et impuretés communes."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Avec quelles catégories le koy est-il interdit au titre des kilayim ?",
+          "options": [
+            "Haya uniquement",
+            "Behema uniquement",
+            "Les deux"
+          ],
+          "correct": 2,
+          "feedback": "La Michna l’interdit avec chacune."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quelle règle lui est commune avec la haya et la behema ?",
+          "options": [
+            "La nécessité de chehita",
+            "Le rachat du premier-né de l’ânesse",
+            "L’obligation certaine de dons au Cohen"
+          ],
+          "correct": 0,
+          "feedback": "La Michna mentionne la chehita ainsi que les impuretés communes."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Michna Bikourim 2 — Kehati Mishna; Jerusalem, 2016",
+      "url": "https://www.sefaria.org/Mishnah_Bikkurim.2"
+    },
+    {
+      "name": "Bartenoura sur Bikourim 2 — Torat-Emet",
+      "url": "https://www.sefaria.org/Bartenura_on_Mishnah_Bikkurim.2"
+    }
+  ]
+}
