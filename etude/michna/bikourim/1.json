@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "domain": "Michna",
+  "commentary": "Bartenoura",
+  "commentaryTranslationLabel": "Explication du commentaire",
+  "tractate": {
+    "id": "bikourim",
+    "name": "Bikourim",
+    "hebrew": "ביכורים"
+  },
+  "chapter": {
+    "id": "1",
+    "name": "Chapitre 1 — פרק א"
+  },
+  "units": [
+    {
+      "id": "bikourim-1-1",
+      "name": "Michna 1 — Les trois catégories et le marcottage",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Les trois statuts",
+          "text": "יֵשׁ מְבִיאִין בִּכּוּרִים וְקוֹרִין; מְבִיאִין וְלֹא קוֹרִין; וְיֵשׁ שֶׁאֵינָן מְבִיאִין.",
+          "translation": [
+            "Certains apportent les Bikourim et récitent la déclaration, certains apportent sans réciter, d’autres n’apportent pas."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "יֵשׁ מְבִיאִין בִּכּוּרִים וְקוֹרִין. מִקְרָא בִּכּוּרִים, מֵאֲרַמִּי אוֹבֵד אָבִי עַד סוֹף הַפָּרָשָׁה:",
+              "translation": "La déclaration des Bikourim va de « Arami oved avi » jusqu’à la fin du passage."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Marcottage et propriété",
+          "text": "אֵלּוּ שֶׁאֵינָן מְבִיאִין: הַנּוֹטֵעַ לְתוֹךְ שֶׁלּוֹ וְהִבְרִיךְ לְתוֹךְ שֶׁל יָחִיד אוֹ שֶׁל רַבִּים, וְכֵן הַמַּבְרִיךְ מִתּוֹךְ שֶׁל יָחִיד אוֹ מִתּוֹךְ שֶׁל רַבִּים לְתוֹךְ שֶׁלּוֹ;",
+          "translation": [
+            "N’apporte pas celui qui plante chez lui et marcotte chez un particulier ou dans le domaine public, ni celui qui marcotte depuis l’un de ces terrains vers le sien."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְהִבְרִיךְ לְתוֹךְ שֶׁל יָחִיד. שֶׁחָפַר גֻּמָא וְהִטְמִין יִחוּר שֶׁל אִילָן בְּתוֹכָהּ וְכִסָּהוּ בֶּעָפָר, וְהוֹצִיא רֹאשׁ הַיִּחוּר לְתוֹךְ שְׂדֵה חֲבֵרוֹ אוֹ בִרְשׁוּת הָרַבִּים. וְכֵן אִם הַנְּטִיעָה עוֹמֶדֶת בְּתוֹךְ שֶׁל חֲבֵרוֹ אוֹ בִרְשׁוּת הָרַבִּים וְהוֹצִיא רֹאשׁ הַיִּחוּר בְּתוֹךְ שֶׁלּוֹ, אֵינוֹ מֵבִיא, כְּדִמְפָרֵשׁ בְּסָמוּךְ, לְפִי שֶׁאֵין כָּל הַגִּדּוּלִים מֵאַדְמָתוֹ:",
+              "translation": "Le marcottage consiste à enterrer un rameau d’un arbre et à le faire ressortir ailleurs. Dans les deux sens, toute la croissance ne provient pas de sa terre."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Michna",
+          "title": "Le chemin intermédiaire",
+          "text": "הַנּוֹטֵעַ לְתוֹךְ שֶׁלּוֹ, וְהִבְרִיךְ לְתוֹךְ שֶׁלּוֹ, וְדֶרֶךְ הַיָּחִיד וְדֶרֶךְ הָרַבִּים בָּאֶמְצַע, הֲרֵי זֶה אֵינוֹ מֵבִיא. רַבִּי יְהוּדָה אוֹמֵר: כָּזֶה מֵבִיא.",
+          "translation": [
+            "Celui qui plante et marcotte dans ses terrains, mais avec un chemin privé ou public entre eux, n’apporte pas. Rabbi Yehouda dit : dans ce cas, il apporte."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְדֶרֶךְ הַיָּחִיד אוֹ דֶרֶךְ הָרַבִּים בָּאֶמְצַע. כְּגוֹן שֶׁיֵּשׁ לוֹ שְׁתֵּי גִנּוֹת מִשְּׁנֵי צִדֵּי הַדְּרָכִים, אֵינוֹ מֵבִיא, שֶׁאֵין כָּל הַגִּדּוּלִים מֵאַדְמָתוֹ:",
+              "translation": "Deux jardins lui appartiennent de part et d’autre du chemin ; toute la croissance ne vient pas de son terrain."
+            },
+            {
+              "text": "כָּזֶה מֵבִיא. כֵּיוָן שֶׁיֵּשׁ לוֹ רְשׁוּת לַעֲשׂוֹת כֵּן, שֶׁמֻּתָּר לַעֲשׂוֹת חָלָל תַּחַת רְשׁוּת הָרַבִּים כְּשֶׁאֵינוֹ מַזִּיק לָרַבִּים כְּלוּם, אַדְמָתְךָ קָרִינַן בֵּיהּ. וּמִכָּל מָקוֹם סָבַר רַבִּי יְהוּדָה שֶׁאַף עַל פִּי שֶׁמֵּבִיא אֵינוֹ קוֹרֵא. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:",
+              "translation": "Rabbi Yehouda estime que l’autorisation de creuser sous le domaine public sans dommage suffit à appeler cela « ta terre ». Selon Bartenoura, il apporte sans réciter ; la halakha ne suit pas cet avis."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Trois statuts : apport et récitation, apport seul, absence d’apport.",
+        "Le marcottage sur un terrain étranger exclut l’apport.",
+        "Rabbi Yehouda permet l’apport, sans récitation selon Bartenoura, si un chemin sépare deux terrains du propriétaire."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quels sont les trois statuts ?",
+          "options": [
+            "Apporter et réciter ; apporter sans réciter ; ne pas apporter",
+            "Apporter au printemps ; en été ; en hiver",
+            "Apporter une fois ; deux fois ; trois fois"
+          ],
+          "correct": 0,
+          "feedback": "La Michna distingue l’apport de la récitation."
+        },
+        {
+          "id": "q2",
+          "prompt": "Pourquoi Rabbi Yehouda permet-il l’apport dans le cas du chemin ?",
+          "options": [
+            "Le chemin lui appartient nécessairement",
+            "Il peut creuser sous le domaine public sans nuire à autrui",
+            "Le rameau est séparé de l’arbre"
+          ],
+          "correct": 1,
+          "feedback": "Bartenoura invoque le droit de faire passer le rameau sous le chemin."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-2",
+      "name": "Michna 2 — La propriété du sol",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Le verset fondateur",
+          "text": "מֵאֵיזֶה טַעַם אֵינוֹ מֵבִיא? מִשּׁוּם שֶׁנֶּאֱמַר (שמות כג, יט): \"רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ\" — עַד שֶׁיִּהְיוּ כָּל הַגִּדּוּלִין מֵאַדְמָתְךָ.",
+          "translation": [
+            "Pourquoi n’apporte-t-il pas ? Il est écrit : « Les prémices des premiers fruits de ta terre » ; toute la croissance doit venir de ta terre."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Les exploitants non propriétaires",
+          "text": "הָאֲרִיסִין, וְהֶחָכוֹרוֹת, וְהַסִּקְרִיקוֹן, וְהַגַּזְלָן אֵין מְבִיאִין מֵאוֹתוֹ הַטַּעַם, מִשּׁוּם שֶׁנֶּאֱמַר: \"רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ\".",
+          "translation": [
+            "Les métayers, fermiers, celui qui s’empare d’un terrain sous la contrainte et le voleur n’apportent pas, pour la même raison."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "הָאֲרִיסִין. מְקַבְּלִין אֶת הַשָּׂדֶה לְמֶחֱצָה לִשְׁלִישׁ וְלִרְבִיעַ:",
+              "translation": "Le métayer reçoit le champ contre une fraction de la récolte : moitié, tiers ou quart."
+            },
+            {
+              "text": "חֲכִירוֹת. מְקַבֵּל אֶת הַשָּׂדֶה בְּדָבָר קָצוּב, כָּךְ וְכָךְ כּוֹרִים לְשָׁנָה, בֵּין שֶׁהִיא עוֹשָׂה הַרְבֵּה בֵּין שֶׁהִיא עוֹשָׂה מְעַט:",
+              "translation": "Le fermier verse une quantité annuelle fixe, quel que soit le rendement."
+            },
+            {
+              "text": "סִקָּרִיקוֹן. הוֹרֵג נְפָשׁוֹת, וְנוֹתֵן לוֹ קַרְקַע כְּדֵי שֶׁלֹּא יַהַרְגֶנּוּ. וּלְשׁוֹן סִקָּרִיקוֹן שָׂא קַרְקַע וַהֲנִיחֵנִי. וְאַף עַל גַּב דְּיָהֵיב לֵיהּ לְפִי שָׁעָה, לֹא מָחִיל לֵיהּ, דְּסָבַר הָאִידְנָא לִשְׁקוֹל וּלְמָחָר תְּבַעְנָא לֵיהּ בְּדִינָא:",
+              "translation": "Le sikarikon menace de tuer et reçoit la terre en échange de la vie de la victime ; celle-ci ne renonce pas véritablement à son droit et compte réclamer son bien en justice."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le verset « ta terre » impose la propriété.",
+        "Le métayer partage la récolte ; le fermier verse une redevance fixe.",
+        "La possession obtenue sous contrainte ou par vol n’autorise pas l’apport."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quelle expression fonde la condition de propriété ?",
+          "options": [
+            "Les prémices des premiers fruits de ta terre",
+            "Tu te réjouiras de tout le bien",
+            "Le Cohen prendra le panier"
+          ],
+          "correct": 0,
+          "feedback": "Exode 23,19 : toute la croissance doit venir de ta terre."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quelle différence entre métayer et fermier ?",
+          "options": [
+            "Le fermier partage la récolte, le métayer paie une quantité fixe",
+            "Le métayer partage la récolte, le fermier paie une quantité fixe",
+            "Tous deux deviennent propriétaires"
+          ],
+          "correct": 1,
+          "feedback": "La redevance du fermier est indépendante du rendement."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-3",
+      "name": "Michna 3 — Espèces, qualité et saison",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Les produits admissibles",
+          "text": "אֵין מְבִיאִין בִּכּוּרִים חוּץ מִשִּׁבְעַת הַמִּינִים; לֹא מִתְּמָרִים שֶׁבֶּהָרִים, וְלֹא מִפֵּרוֹת שֶׁבָּעֲמָקִים, וְלֹא מִזֵּיתֵי שֶׁמֶן שֶׁאֵינָם מִן הַמֻּבְחָר.",
+          "translation": [
+            "On n’apporte que des sept espèces ; ni des dattes des montagnes, ni des fruits des vallées, ni des olives à huile qui ne sont pas de qualité choisie."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "אֶלָּא מִשִּׁבְעַת הַמִּינִין. דִּכְתִיב (דברים כו) מֵרֵאשִׁית, וְלֹא כָּל רֵאשִׁית, שֶׁאֵין כָּל הַפֵּרוֹת חַיָּבִים בַּבִּכּוּרִים אֶלָּא שִׁבְעַת הַמִּינִין שֶׁנִּשְׁתַּבְּחָה בָּהֶן אֶרֶץ יִשְׂרָאֵל חִטָּה וּשְׂעוֹרָה וְגוֹ', וּדְבָשׁ הוּא דְּבַשׁ תְּמָרִים:",
+              "translation": "« Des prémices » et non toutes les prémices : seules les sept espèces par lesquelles Israël est loué. Le miel désigne celui des dattes."
+            },
+            {
+              "text": "מִתְּמָרִים שֶׁבֶּהָרִים וּפֵרוֹת שֶׁבָּעֲמָקִים. לְפִי שֶׁהֵן גְּרוּעִין:",
+              "translation": "Ces dattes et fruits sont de qualité inférieure."
+            },
+            {
+              "text": "וְלֹא מִזֵּיתֵי שֶׁמֶן שֶׁאֵינָם מִן הַמֻּבְחָר. דִּכְתִיב (שם ט) זֵית שֶׁמֶן, זַיִת אֲגוֹרִי, שֶׁבָּאִים עָלָיו גְּשָׁמִים וְהוּא אוֹגֵר שַׁמְנוֹ לְתוֹכוֹ, וְהוּא מֻבְחָר וּמְשֻׁבָּח:",
+              "translation": "L’olive recherchée conserve son huile et est de qualité supérieure."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Avant Chavouot",
+          "text": "אֵין מְבִיאִין בִּכּוּרִים קֹדֶם לָעֲצֶרֶת. אַנְשֵׁי הַר צְבוֹעִים הֵבִיאוּ בִּכּוּרֵיהֶם קֹדֶם לָעֲצֶרֶת, וְלֹא קִבְּלוּ מֵהֶם, מִפְּנֵי הַכָּתוּב שֶׁבַּתּוֹרָה (שמות כג, טז): \"וְחַג הַקָּצִיר בִּכּוּרֵי מַעֲשֶׂיךָ אֲשֶׁר תִּזְרַע בַּשָּׂדֶה\".",
+          "translation": [
+            "On n’apporte pas avant Chavouot. Les habitants du mont Tsevoïm apportèrent leurs prémices avant cette fête ; elles furent refusées en raison du verset sur la fête de la moisson."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "אֵין מְבִיאִין בִּכּוּרִים קֹדֶם לָעֲצֶרֶת. דִּשְׁתֵּי הַלֶּחֶם שֶׁמְּבִיאִין בָּעֲצֶרֶת אִקְּרוּ בִּכּוּרִים (ויקרא כג), וְהֵם מַתִּירִין הֶחָדָשׁ בַּמִּקְדָּשׁ:",
+              "translation": "Les deux pains apportés à Chavouot sont appelés Bikourim et permettent le nouveau grain au Sanctuaire."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Seules les sept espèces sont admissibles.",
+        "Certaines qualités inférieures sont exclues.",
+        "Aucun apport avant Chavouot."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "De quelles espèces apporte-t-on les Bikourim ?",
+          "options": [
+            "Toutes les espèces",
+            "Les sept espèces",
+            "Uniquement le blé et l’orge"
+          ],
+          "correct": 1,
+          "feedback": "Bartenoura explique « des prémices », et non toutes les prémices."
+        },
+        {
+          "id": "q2",
+          "prompt": "Pourquoi les Bikourim du mont Tsevoïm furent-ils refusés ?",
+          "options": [
+            "Ils furent apportés avant Chavouot",
+            "Ils venaient de trop loin",
+            "Ils ne contenaient que du blé"
+          ],
+          "correct": 0,
+          "feedback": "La fête de la moisson marque le début de l’apport."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-4",
+      "name": "Michna 4 — Le converti et la déclaration",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "L’avis de la Michna",
+          "text": "אֵלּוּ מְבִיאִין וְלֹא קוֹרִין: הַגֵּר מֵבִיא וְאֵינוֹ קוֹרֵא, שֶׁאֵינוֹ יָכוֹל לוֹמַר (דברים כו, ג): \"אֲשֶׁר נִשְׁבַּע ה' לַאֲבוֹתֵינוּ לָתֶת לָנוּ\". וְאִם הָיְתָה אִמּוֹ מִיִּשְׂרָאֵל, מֵבִיא וְקוֹרֵא.",
+          "translation": [
+            "Le converti apporte sans réciter, ne pouvant dire « que Dieu a juré à nos pères de nous donner ». Si sa mère est issue d’Israël, il apporte et récite."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "La prière et l’avis du Rambam",
+          "text": "וּכְשֶׁהוּא מִתְפַּלֵּל בֵּינוֹ לְבֵין עַצְמוֹ, אוֹמֵר: \"אֱלֹהֵי אֲבוֹת יִשְׂרָאֵל\". וּכְשֶׁהוּא בְּבֵית הַכְּנֶסֶת, אוֹמֵר: \"אֱלֹהֵי אֲבוֹתֵיכֶם\". וְאִם הָיְתָה אִמּוֹ מִיִּשְׂרָאֵל אוֹמֵר: \"אֱלֹהֵי אֲבוֹתֵינוּ\".",
+          "translation": [
+            "Seul, il dit « Dieu des pères d’Israël » ; à la synagogue, « Dieu de vos pères ». Si sa mère est issue d’Israël, il dit « Dieu de nos pères »."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "שֶׁאֵינוֹ יָכוֹל לוֹמַר אֲשֶׁר נִשְׁבַּע לַאֲבוֹתֵינוּ לָתֵת לָנוּ. שֶׁאֵין אֲבוֹתָיו מִיִּשְׂרָאֵל, וְהַגֵּרִים לֹא נָטְלוּ חֵלֶק בָּאָרֶץ. וְרַמְבַּ\"ם כָּתַב שֶׁאֵין הֲלָכָה כְּמִשְׁנָה זוֹ, אֶלָּא הַגֵּר מֵבִיא וְקוֹרֵא, וּמָצֵי לְמֵימַר לַאֲבוֹתֵינוּ לָתֵת לָנוּ, מִפְּנֵי שֶׁהָאָרֶץ נִתְּנָה לְאַבְרָהָם, וְהוּא אָב לַגֵּרִים כְּמוֹ לְיִשְׂרָאֵל, דִּכְתִיב (בראשית יז) כִּי אַב הֲמוֹן גּוֹיִם נְתַתִּיךָ, וְדָרְשִׁינַן בֵּיהּ [בְּרָכוֹת יג.] לְשֶׁעָבַר הָיִיתָ אָב לַאֲרָם עַכְשָׁיו אַתָּה אָב לְכָל הָעוֹלָם. וְכֵן כְּשֶׁהוּא מִתְפַּלֵּל, בֵּין בֵּינוֹ לְבֵין עַצְמוֹ בֵּין בְּבֵית הַכְּנֶסֶת, אוֹמֵר אֱלֹהֵי אֲבוֹתֵינוּ, אֲפִלּוּ אֵין אִמּוֹ מִיִּשְׂרָאֵל:",
+              "translation": "La Michna raisonne sur le partage de la terre. Le Rambam écrit que la halakha ne suit pas cette Michna : le converti apporte et récite, car la terre fut donnée à Abraham, père des convertis comme d’Israël. Il dit aussi « Dieu de nos pères » dans sa prière, seul ou en communauté."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Distinguer la position de la Michna de la décision rapportée par Bartenoura.",
+        "Selon le Rambam, le converti apporte et récite.",
+        "Abraham est le père des convertis."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Selon le texte de la Michna, que fait généralement le converti ?",
+          "options": [
+            "Il n’apporte pas",
+            "Il apporte sans réciter",
+            "Il apporte et récite"
+          ],
+          "correct": 1,
+          "feedback": "La Michna invoque la formule « nos pères »."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quelle position du Rambam Bartenoura rapporte-t-il ?",
+          "options": [
+            "Le converti apporte et récite",
+            "Il apporte toujours sans réciter",
+            "Il ne peut apporter"
+          ],
+          "correct": 0,
+          "feedback": "Abraham est aussi le père des convertis."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-5",
+      "name": "Michna 5 — Filiation et autres apporteurs",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "L’avis de Rabbi Eliézer ben Yaakov",
+          "text": "רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב אוֹמֵר: אִשָּׁה בַּת גֵּרִים לֹא תִּנָּשֵׂא לַכְּהֻנָּה, עַד שֶׁתְּהֵא אִמָּהּ מִיִּשְׂרָאֵל; אֶחָד גֵּרִים וְאֶחָד עֲבָדִים מְשֻׁחְרָרִים, וַאֲפִלּוּ עַד עֲשָׂרָה דּוֹרוֹת, עַד שֶׁתְּהֵא אִמָּן מִיִּשְׂרָאֵל.",
+          "translation": [
+            "Selon Rabbi Eliézer ben Yaakov, une fille de convertis n’épouse pas un Cohen tant que sa mère n’est pas issue d’Israël ; cela vaut pour les convertis et esclaves affranchis, même après dix générations, jusqu’à ce que leur mère soit issue d’Israël."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "לֹא תִנָּשֵׂא לַכְּהֻנָּה. דִּכְתִיב (יחזקאל מד) מִזֶּרַע בֵּית יִשְׂרָאֵל יִקְחוּ לָהֶם נָשִׁים, [וּכְשֶׁאִמָּהּ] מִיִּשְׂרָאֵל קָרֵינָא בָהּ מִזֶּרַע יִשְׂרָאֵל, דְּמַשְׁמַע וַאֲפִלּוּ מִקְצַת זֶרַע. וַהֲלָכָה כְּרַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב לְכַתְּחִלָּה, אֲבָל בְּדִיעָבַד אִם נָשָׂא אֵין מוֹצִיאִין אוֹתָהּ מִמֶּנּוּ, וּבָנֶיהָ כְּשֵׁרִים אֲפִלּוּ לִהְיוֹת כֹּהֲנִים גְּדוֹלִים:",
+              "translation": "Il invoque Ézéchiel 44 : « de la descendance de la maison d’Israël ». Bartenoura indique que la halakha suit cet avis a priori ; si le mariage a eu lieu, on ne le dissout pas et les enfants sont aptes même à la grande prêtrise."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "La déclaration personnelle",
+          "text": "הָאַפּוֹטְרוֹפּוֹס, וְהַשָּׁלִיחַ, וְהָעֶבֶד, וְהָאִשָּׁה, וְטֻמְטוּם, וְאַנְדְּרוֹגִינוֹס — מְבִיאִין וְלֹא קוֹרִין, שֶׁאֵינָן יְכוֹלִין לוֹמַר (דברים כו, י): \"אֲשֶׁר־נָתַתָּה לִּי ה'\".",
+          "translation": [
+            "Le tuteur, le mandataire, l’esclave, la femme, le tumtum et l’androgynos apportent sans réciter, car ils ne peuvent dire « que Tu m’as donné, Éternel »."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "הָאַפּוֹטְרוֹפּוֹס. הַמְּמֻנֶּה עַל הַיְתוֹמִים, בֵּין שֶׁמִּנּוּהוּ בֵּית דִּין בֵּין שֶׁמִּנָּהוּ אֲבִי יְתוֹמִים. אַפּוֹטְרוֹפּוֹס אֲבִי הַקְּטַנִּים, בִּלְשׁוֹן רוֹמִי קוֹרִין לְאָב פאטי\"ר וְלִקְטַנִּים פו\"ס:",
+              "translation": "Le tuteur est chargé des orphelins par le tribunal ou leur père."
+            },
+            {
+              "text": "וְהַשָּׁלִיחַ. שֶׁלִּקְּטָן מִתְּחִלָּה לְשָׁלְחָן בְּיַד אַחֵר, אָז מָצֵי לְמִשְׁלְחִינְהוּ, אֲבָל לִקְּטָן לַהֲבִיאָן הוּא עַצְמוֹ לֹא מָצֵי לְמִשְׁלְחִינְהוּ, שֶׁכָּל בִּכּוּרִים שֶׁנִּרְאוּ לִקְרִיאָה אֵינָן נִתָּנִים אֶלָּא בִּקְרִיאָה:",
+              "translation": "Le mandataire peut apporter les fruits cueillis dès le départ pour être envoyés ; si le propriétaire les a cueillis pour les apporter lui-même, ils étaient destinés à la récitation."
+            },
+            {
+              "text": "וְהָאִשָּׁה. אֲבָל אִם יֵשׁ לָהּ בַּעַל, בַּעֲלָהּ מֵבִיא וְקוֹרֵא, דִּכְתִיב (דברים כו) אֲשֶׁר נָתַן לְךָ ה'‏ אֱלֹהֶיךָ וּלְבֵיתֶךָ, מְלַמֵּד שֶׁאָדָם מֵבִיא בִּכּוּרֵי אִשְׁתּוֹ וְקוֹרֵא:",
+              "translation": "Si la femme est mariée, son mari apporte ses Bikourim et récite, d’après « pour toi et pour ta maison »."
+            },
+            {
+              "text": "שֶׁאֵין יְכוֹלִין לוֹמַר אֲשֶׁר נָתַתָּ לִי. שֶׁלֹּא נִתְחַלְּקָה הָאָרֶץ לַנְּקֵבוֹת. וּכְתִיב (במדבר כו) אִישׁ לְפִי פְקֻדָיו, עַד שֶׁיִּהְיֶה וַדַּאי אִישׁ:",
+              "translation": "Bartenoura explique la règle à partir du mode de partage de la terre et du verset de Nombres 26."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le début traite de la filiation pour le mariage avec un Cohen.",
+        "Le tuteur et le mandataire apportent sans réciter.",
+        "La destination initiale des fruits conditionne l’envoi par mandataire."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quel est le statut du tuteur ?",
+          "options": [
+            "Il apporte sans réciter",
+            "Il n’apporte jamais",
+            "Il apporte et récite"
+          ],
+          "correct": 0,
+          "feedback": "Il fait partie de la liste de la Michna."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quand peut-on envoyer les Bikourim par un mandataire selon Bartenoura ?",
+          "options": [
+            "Seulement après avoir récité",
+            "Quand les fruits ont été cueillis dès le départ pour être envoyés",
+            "Uniquement après Soukkot"
+          ],
+          "correct": 1,
+          "feedback": "La destination initiale des fruits compte."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-6",
+      "name": "Michna 6 — Arbres et calendrier",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Deux arbres",
+          "text": "הַקּוֹנֶה שְׁנֵי אִילָנוֹת בְּתוֹךְ שֶׁל חֲבֵרוֹ, מֵבִיא וְאֵינוֹ קוֹרֵא; רַבִּי מֵאִיר אוֹמֵר: מֵבִיא וְקוֹרֵא.",
+          "translation": [
+            "Celui qui achète deux arbres dans le champ d’autrui apporte sans réciter. Rabbi Meïr dit : il apporte et récite."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "מֵבִיא וְאֵינוֹ קוֹרֵא. מְסַפְּקָא לֵיהּ לְתַנָּא קַמָּא אִי קָנָה קַרְקַע אִי לֹא, הִלְכָּךְ מֵבִיא מִסָּפֵק וְאֵינוֹ קוֹרֵא מִסָּפֵק. וְדַוְקָא שְׁתֵּי אִילָנוֹת, אֲבָל שְׁלֹשָׁה אִילָנוֹת כֻּלֵּי עַלְמָא מוֹדוּ דְּקָנָה קַרְקַע וּמֵבִיא וְקוֹרֵא, כְּדִתְנַן בְּסוֹף פִּרְקִין:",
+              "translation": "Le premier Tanna doute de l’acquisition du sol : apport par doute, sans récitation par doute. Trois arbres entraînent l’acquisition du sol."
+            },
+            {
+              "text": "רַבִּי מֵאִיר אוֹמֵר מֵבִיא וְקוֹרֵא. דְּסָבַר הַקּוֹנֶה שְׁנֵי אִילָנוֹת נַמִּי קָנָה קַרְקַע שֶׁתַּחְתֵּיהֶם וְחוּצָה לָהֶם כִּמְלֹא אוֹרֶה וְסַלּוֹ. וְאֵין הֲלָכָה כְּרַבִּי מֵאִיר:",
+              "translation": "Rabbi Meïr estime que deux arbres suffisent pour acquérir le sol nécessaire ; la halakha ne suit pas cet avis."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Source tarie ou arbre coupé",
+          "text": "יָבַשׁ הַמַּעְיָן, נִקְצַץ הָאִילָן, מֵבִיא וְאֵינוֹ קוֹרֵא; רַבִּי יְהוּדָה אוֹמֵר: מֵבִיא וְקוֹרֵא.",
+          "translation": [
+            "Si la source s’est tarie ou l’arbre a été coupé, il apporte sans réciter. Rabbi Yehouda dit : il apporte et récite."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "יָבַשׁ הַמַּעְיָן. שֶׁהָאִילָן חַי וְגָדֵל מִמֶּנּוּ:",
+              "translation": "Il s’agit de la source dont l’arbre tire sa vie et sa croissance."
+            },
+            {
+              "text": "וְנִקְצַץ הָאִילָן. וְהוּא שֶׁיָּבַשׁ וְנִקְצַץ קֹדֶם שֶׁהִפְרִישׁ בִּכּוּרִים, אֲבָל אִם הִפְרִישׁ קֹדֶם, הוֹאִיל וְנִרְאוּ לִקְרִיאָה וְנִדְחוּ, יֵרָקְבוּ:",
+              "translation": "Cela concerne une détérioration avant la séparation. Si les fruits étaient déjà séparés et aptes à la récitation puis ne le sont plus, on les laisse pourrir."
+            },
+            {
+              "text": "רַבִּי יְהוּדָה אוֹמֵר מֵבִיא וְקוֹרֵא. כֵּיוָן שֶׁהַקַּרְקַע קַיָּם לֹא חָיֵשׁ לָאִילָן. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:",
+              "translation": "Rabbi Yehouda considère que la terre demeure ; la halakha ne suit pas son avis."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Michna",
+          "title": "La saison",
+          "text": "מֵעֲצֶרֶת וְעַד הֶחָג, מֵבִיא וְקוֹרֵא. מִן הֶחָג וְעַד חֲנֻכָּה, מֵבִיא וְאֵינוֹ קוֹרֵא; רַבִּי יְהוּדָה בֶּן בְּתֵירָא אוֹמֵר: מֵבִיא וְקוֹרֵא.",
+          "translation": [
+            "De Chavouot à Soukkot, on apporte et récite. De Soukkot à Hanouka, on apporte sans réciter. Rabbi Yehouda ben Beteira dit : on apporte et récite."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "מִן הֶחָג וְעַד חֲנֻכָּה מֵבִיא וְאֵינוֹ קוֹרֵא. דִּכְתִיב בְּפָרָשַׁת בִּכּוּרִים (דברים כו) וְשָׂמַחְתָּ בְּכָל הַטּוֹב, אֵין קְרִיאָה אֶלָּא בִּזְמַן שִׂמְחָה, מֵעֲצֶרֶת וְעַד הֶחָג, שֶׁאָדָם מְלַקֵּט תְּבוּאָתוֹ וּפֵרוֹתָיו וְשָׂמֵחַ בָּהֶם. וּמֵהֶחָג וְאֵילָךְ, אַף עַל פִּי שֶׁהַרְבֵּה פֵּרוֹת נִלְקָטִים עַד חֲנֻכָּה, מִכָּל מָקוֹם שִׂמְחַת אוֹתָהּ שָׁנָה כְּבָר נִגְמְרָה בֶּחָג, הִלְכָּךְ מֵבִיא וְאֵינוֹ קוֹרֵא. וּמֵחֲנֻכָּה וְאֵילָךְ אֵינוֹ מֵבִיא כְּלָל, דִּכְתִיב (דברים כו) אֲשֶׁר תָּבִיא מֵאַרְצְךָ, כָּל זְמַן שֶׁמְּצוּיִין בְּאַרְצְךָ, וְעַד חֲנֻכָּה הֵן מְצוּיִין:",
+              "translation": "« Tu te réjouiras de tout le bien » : la récitation accompagne la joie de la récolte, de Chavouot à Soukkot. Jusqu’à Hanouka, apport seul ; après Hanouka, aucun apport car les fruits ne se trouvent plus normalement dans le pays."
+            },
+            {
+              "text": "רַבִּי יְהוּדָה אוֹמֵר מֵבִיא וְקוֹרֵא. דְלֹא דָרֵישׁ וְשָׂמַחְתָּ בִּזְמַן שִׂמְחָה. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:",
+              "translation": "Cet avis ne déduit pas la nécessité d’un temps de joie ; la halakha ne le suit pas."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Deux arbres : doute sur le sol selon le premier Tanna.",
+        "Source tarie ou arbre coupé avant séparation : apport seul.",
+        "Chavouot–Soukkot : apport et récitation ; Soukkot–Hanouka : apport seul."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Pourquoi le premier Tanna impose-t-il l’apport sans récitation pour deux arbres ?",
+          "options": [
+            "La récolte est forcément médiocre",
+            "Il doute que le terrain ait été acquis",
+            "Deux arbres donnent trop peu de fruits"
+          ],
+          "correct": 1,
+          "feedback": "La propriété du sol conditionne la déclaration."
+        },
+        {
+          "id": "q2",
+          "prompt": "Selon le premier avis, que fait-on de Soukkot à Hanouka ?",
+          "options": [
+            "On apporte sans réciter",
+            "On apporte et récite",
+            "On n’apporte pas"
+          ],
+          "correct": 0,
+          "feedback": "La période de joie de la récolte est terminée."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-7",
+      "name": "Michna 7 — La vente du champ",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Le vendeur",
+          "text": "הִפְרִישׁ בִּכּוּרָיו, וּמָכַר שָׂדֵהוּ — מֵבִיא וְאֵינוֹ קוֹרֵא.",
+          "translation": [
+            "Celui qui a séparé ses Bikourim puis vendu son champ apporte sans réciter."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "L’acheteur",
+          "text": "וְהַשֵּׁנִי, מֵאוֹתוֹ הַמִּין — אֵינוֹ מֵבִיא; מִמִּין אַחֵר — מֵבִיא וְקוֹרֵא. רַבִּי יְהוּדָה אוֹמֵר: אַף מֵאוֹתוֹ הַמִּין מֵבִיא וְקוֹרֵא.",
+          "translation": [
+            "Le second propriétaire n’apporte pas de la même espèce ; d’une autre espèce, il apporte et récite. Rabbi Yehouda permet l’apport et la récitation même de la même espèce."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "וְהַשֵּׁנִי מֵאוֹתוֹ הַמִּין אֵינוֹ מֵבִיא. הַקּוֹנֶה אֶת הַשָּׂדֶה אֵינוֹ מֵבִיא בִּכּוּרִים מֵאוֹתָהּ שָׂדֶה מֵאוֹתוֹ הַמִּין שֶׁהֵבִיא הַמּוֹכֵר, דִּכְתִיב (שם) הִגַּדְתִּי הַיּוֹם, פַּעַם אַחַת מַגִּיד וְאֵינוֹ מַגִּיד שְׁתֵּי פְעָמִים:",
+              "translation": "L’acheteur n’apporte pas de la même espèce du champ lorsque le vendeur l’a apportée : « J’ai déclaré aujourd’hui », une déclaration et non deux."
+            },
+            {
+              "text": "רַבִּי יְהוּדָה אוֹמֵר אַף מֵאוֹתוֹ הַמִּין מֵבִיא וְקוֹרֵא. דְּהָא דְּאָמְרָן פַּעַם אַחַת מַגִּיד וְאֵינוֹ מַגִּיד שְׁתֵּי פְעָמִים, הַנֵּי מִילֵי בְּאָדָם אֶחָד, אֲבָל בִּשְׁנֵי בְנֵי אָדָם מַגִּיד וְחוֹזֵר וּמַגִּיד. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:",
+              "translation": "Rabbi Yehouda limite cette règle à une même personne ; deux personnes peuvent déclarer successivement. La halakha ne suit pas cet avis."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le vendeur apporte sans réciter.",
+        "L’acheteur apporte et récite pour une autre espèce.",
+        "Rabbi Yehouda permet même la même espèce."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quel est le statut du vendeur après séparation puis vente ?",
+          "options": [
+            "Il apporte sans réciter",
+            "Il apporte et récite",
+            "Il n’apporte pas"
+          ],
+          "correct": 0,
+          "feedback": "Le terrain ne lui appartient plus."
+        },
+        {
+          "id": "q2",
+          "prompt": "Sur quoi porte le désaccord de Rabbi Yehouda ?",
+          "options": [
+            "Le nombre d’arbres",
+            "L’apport de la même espèce par l’acheteur",
+            "La date de Chavouot"
+          ],
+          "correct": 1,
+          "feedback": "Il distingue une personne de deux personnes successives."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-8",
+      "name": "Michna 8 — Bikourim perdus ou impurs",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Le remplacement",
+          "text": "הִפְרִישׁ בִּכּוּרָיו; נִבְזְזוּ, נָמַקּוּ, נִגְנְבוּ, אָבְדוּ, אוֹ שֶׁנִּטְמְאוּ — מֵבִיא אֲחֵרִים תַּחְתֵּיהֶם וְאֵינוֹ קוֹרֵא; וְהַשְּׁנִיִּים אֵינָם חַיָּבִים עֲלֵיהֶם חֹמֶשׁ.",
+          "translation": [
+            "S’ils ont été pillés, ont pourri, ont été volés, perdus ou rendus impurs après leur séparation, il en apporte d’autres sans réciter. Selon cette Michna, les seconds ne sont pas soumis au cinquième supplémentaire."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "נָמַקּוּ. נִרְקְבוּ וְנָמַסּוּ, כְּמוֹ אִתָּם יִמָּקּוּ (ויקרא כו):",
+              "translation": "Les fruits se sont décomposés et dissous."
+            },
+            {
+              "text": "נִבְזְזוּ. נִגְזְלוּ מִמֶּנּוּ, כְּמוֹ בָּזַזְנוּ לָנוּ (דברים ב):",
+              "translation": "Ils lui ont été dérobés."
+            },
+            {
+              "text": "אֵין חַיָּבִין עֲלֵיהֶם חֹמֶשׁ. זָר שֶׁאֲכָלָן אֵינוֹ מְשַׁלֵּם אֶת הַחֹמֶשׁ. וְהַךְ מַתְנִיתִין יְחִידָאָה הִיא וְאֵינָהּ הֲלָכָה, אֶלָּא הֲלָכָה שֶׁחַיָּבִים עֲלֵיהֶם חֹמֶשׁ:",
+              "translation": "Un non-Cohen qui les mange ne paie pas le cinquième selon cette Michna. Bartenoura précise qu’elle suit un avis isolé et que la halakha impose ce cinquième."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "L’impureté dans la cour",
+          "text": "נִטְמְאוּ בָּעֲזָרָה, נוֹפֵץ וְאֵינוֹ קוֹרֵא.",
+          "translation": [
+            "S’ils deviennent impurs dans la cour du Temple, il vide le panier et ne récite pas."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "נִטְמְאוּ בָעֲזָרָה נוֹפֵץ וְאֵינוֹ קוֹרֵא. גָּרְסִינַן, כְּלוֹמַר מְנַעֵר וּמֵרִיק הַסַּל מִן הַפֵּרוֹת כֵּיוָן שֶׁנִּטְמְאוּ, וְהַסַּל נִתָּן לַכֹּהֲנִים דִּכְתִיב (שם כו) וְלָקַח הַכֹּהֵן הַטֶּנֶא מִיָּדֶךָ, פְּעָמִים שֶׁאֵין הַכֹּהֵן לוֹקֵחַ אֶלָּא הַטֶּנֶא. וְאֵינוֹ חַיָּב לְהָבִיא בִּכּוּרִים אֲחֵרִים תַּחְתֵּיהֶן, דְּכֵיוָן שֶׁבָּאוּ לְהַר הַבַּיִת לֹא מִתְחַיֵּב תּוּ בְּאַחֲרָיוּתָן:",
+              "translation": "Il secoue et vide le panier des fruits impurs ; le panier revient aux Cohanim. Il n’a pas à remplacer les fruits : ils sont déjà arrivés au mont du Temple."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Avant l’arrivée, on remplace sans réciter.",
+        "Bartenoura ne retient pas l’exemption du cinquième pour les seconds fruits.",
+        "Dans la cour, on vide le panier sans remplacement."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Que fait celui dont les Bikourim ont été perdus avant l’arrivée ?",
+          "options": [
+            "Il apporte d’autres fruits sans réciter",
+            "Il ne fait rien",
+            "Il apporte et récite"
+          ],
+          "correct": 0,
+          "feedback": "Il reste responsable de l’apport."
+        },
+        {
+          "id": "q2",
+          "prompt": "Que devient le panier des fruits rendus impurs dans la cour selon Bartenoura ?",
+          "options": [
+            "Il reste au propriétaire",
+            "Il est donné aux Cohanim après avoir été vidé",
+            "Il est détruit avec les fruits"
+          ],
+          "correct": 1,
+          "feedback": "Le Cohen reçoit parfois seulement le panier."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-9",
+      "name": "Michna 9 — Responsabilité et récitation unique",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Le seuil de responsabilité",
+          "text": "וּמִנַּיִן שֶׁהוּא חַיָּב בְּאַחֲרָיוּתָן עַד שֶׁיָּבִיא לְהַר הַבַּיִת? שֶׁנֶּאֱמַר (שמות כג, יט): \"רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ תָּבִיא בֵּית ה' אֱלֹהֶיךָ\" — מְלַמֵּד שֶׁהוּא חַיָּב בְּאַחֲרָיוּתָם עַד שֶׁיָּבִיא לְהַר הַבַּיִת.",
+          "translation": [
+            "D’où sait-on qu’il reste responsable jusqu’au mont du Temple ? Du verset « Les prémices des premiers fruits de ta terre, tu les apporteras à la maison de l’Éternel ton Dieu ». Il en reste responsable jusqu’au mont du Temple."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Une seule déclaration",
+          "text": "הֲרֵי שֶׁהֵבִיא מִמִּין אֶחָד וְקָרָא, וְחָזַר וְהֵבִיא מִמִּין אַחֵר — אֵינוֹ קוֹרֵא.",
+          "translation": [
+            "S’il apporte une espèce et récite, puis apporte une autre espèce, il ne récite pas à nouveau."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "הֲרֵי שֶׁהֵבִיא מִמִּין אֶחָד וְקָרָא. לֹא נִצְרְכָה אֶלָּא לְרַבִּי יְהוּדָה, דְּאָמַר לְעֵיל מַגִּיד וְחוֹזֵר וּמַגִּיד, קָא מַשְׁמַע לָן דְּמוֹדֶה רַבִּי יְהוּדָה דְּאָדָם אֶחָד אֵינוֹ מַגִּיד וְחוֹזֵר וּמַגִּיד:",
+              "translation": "Même Rabbi Yehouda admet qu’une même personne ne récite pas deux fois ; son désaccord précédent concernait deux personnes."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Responsabilité jusqu’au mont du Temple.",
+        "Une seule déclaration pour une même personne, même pour plusieurs espèces."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Jusqu’où reste-t-on responsable ?",
+          "options": [
+            "Jusqu’au départ du champ",
+            "Jusqu’au mont du Temple",
+            "Jusqu’à la consommation par le Cohen"
+          ],
+          "correct": 1,
+          "feedback": "La Michna déduit ce seuil d’Exode 23,19."
+        },
+        {
+          "id": "q2",
+          "prompt": "Après avoir récité pour une espèce, que fait-on pour une autre ?",
+          "options": [
+            "On récite de nouveau",
+            "On ne récite pas de nouveau",
+            "On ne peut plus apporter"
+          ],
+          "correct": 1,
+          "feedback": "Une même personne ne répète pas la déclaration."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-10",
+      "name": "Michna 10 — Ceux qui apportent et récitent",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Période et qualité",
+          "text": "וְאֵלּוּ מְבִיאִין וְקוֹרִין: מִן הָעֲצֶרֶת וְעַד הֶחָג, מִשִּׁבְעַת הַמִּינִים, מִפֵּרוֹת שֶׁבֶּהָרִים, מִתְּמָרוֹת שֶׁבָּעֲמָקִים, וּמִזֵּיתֵי שֶׁמֶן, מֵעֵבֶר הַיַּרְדֵּן.",
+          "translation": [
+            "De Chavouot à Soukkot, on apporte et récite pour les sept espèces, les fruits des montagnes, les dattes des vallées, les olives à huile, et les fruits de Transjordanie."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "הָכִי גָרְסִינַן מִפֵּרוֹת שֶׁבֶּהָרִים וּמִתְּמָרוֹת שֶׁבָּעֲמָקִים וּמִזֵּיתֵי שֶׁמֶן מֵעֵבֶר הַיַּרְדֵּן, רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר אֵין מְבִיאִין בִּכּוּרִים מֵעֵבֶר הַיַּרְדֵּן שֶׁאֵינָהּ אֶרֶץ זָבַת חָלָב וּדְבַשׁ. וְהָכִי פֵּרוּשׁוֹ, פֵּרוֹת שֶׁבֶּהָרִים הֵם מֻטְעָמִים יוֹתֵר מִפֵּרוֹת שֶׁבָּעֲמָקִים, הִלְכָּךְ מְבִיאִים בִּכּוּרִים מִפֵּרוֹת שֶׁבֶּהָרִים. אֲבָל הַתְּמָרִים הֵם הֶפֶךְ זֶה, שֶׁהַתְּמָרִים שֶׁבָּעֲמָקִים הֵם יוֹתֵר מְלֵאִים מִדְּבַשׁ, וְהַנִּרְצֶה מֵהַתְּמָרִים הוּא הַדְּבַשׁ שֶׁבָּהֶם, שֶׁהֲרֵי הַתּוֹרָה קָרְאָה לַתְּמָרִים דְּבַשׁ, הִלְכָּךְ מְבִיאִין בִּכּוּרִים מִתְּמָרוֹת שֶׁבָּעֲמָקִים וְלֹא מִשֶּׁל הָרִים.",
+              "translation": "Les fruits des montagnes sont plus savoureux ; les dattes des vallées sont plus riches en miel. La Torah appelle les dattes « miel »."
+            },
+            {
+              "text": "וּמִזֵּיתֵי שֶׁמֶן. מִזֵּיתִים הָעוֹשִׂים שֶׁמֶן.",
+              "translation": "Il s’agit des olives qui produisent de l’huile."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "La Transjordanie",
+          "text": "רַבִּי יוֹסֵי הַגְּלִילִי אוֹמֵר: אֵין מְבִיאִין בִּכּוּרִים מֵעֵבֶר הַיַּרְדֵּן, שֶׁאֵינָהּ אֶרֶץ זָבַת חָלָב וּדְבָשׁ.",
+          "translation": [
+            "Rabbi Yossi le Galiléen dit : on n’apporte pas de Bikourim de Transjordanie, car ce n’est pas une terre où coulent le lait et le miel."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "מֵעֵבֶר הַיַּרְדֵּן. מִפֵּרוֹת שֶׁל עֵבֶר הַיַּרְדֵּן נַמִּי מְבִיאִים בִּכּוּרִים, אַף עַל פִּי שֶׁאֵינָהּ אֶרֶץ זָבַת חָלָב וּדְבַשׁ, שֶׁכֵּיוָן שֶׁנְּתָנָהּ הַקָּדוֹשׁ בָּרוּךְ הוּא לְיִשְׂרָאֵל קָרֵינָא בָהּ פְּרִי הָאֲדָמָה אֲשֶׁר נָתַתָּה לִּי. וּפָלֵיג רַבִּי יוֹסֵי הַגְּלִילִי וְאָמַר אֵין מְבִיאִין בִּכּוּרִים מֵעֵבֶר הַיַּרְדֵּן, וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי הַגְּלִילִי:",
+              "translation": "Le premier avis considère que Dieu a donné cette terre à Israël ; on peut donc dire « le fruit de la terre que Tu m’as donnée ». Bartenoura ne retient pas l’avis de Rabbi Yossi le Galiléen."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Fruits des montagnes, dattes des vallées.",
+        "Le premier avis permet les Bikourim de Transjordanie ; Rabbi Yossi le Galiléen les exclut."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quelles dattes sont recherchées ?",
+          "options": [
+            "Celles des montagnes",
+            "Celles des vallées",
+            "Toutes sans distinction"
+          ],
+          "correct": 1,
+          "feedback": "Celles des vallées sont plus riches en miel."
+        },
+        {
+          "id": "q2",
+          "prompt": "Pourquoi Rabbi Yossi le Galiléen exclut-il la Transjordanie ?",
+          "options": [
+            "Elle ne produit aucune des sept espèces",
+            "Elle n’est pas une terre où coulent le lait et le miel",
+            "Elle est trop loin du Temple"
+          ],
+          "correct": 1,
+          "feedback": "La Michna donne cette justification."
+        }
+      ]
+    },
+    {
+      "id": "bikourim-1-11",
+      "name": "Michna 11 — Acquisition des arbres et du sol",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Michna",
+          "title": "Trois arbres ou deux",
+          "text": "הַקּוֹנֶה שְׁלֹשָׁה אִילָנוֹת בְּתוֹךְ שֶׁל חֲבֵרוֹ, מֵבִיא וְקוֹרֵא. רַבִּי מֵאִיר אוֹמֵר: אֲפִלּוּ שְׁנַיִם.",
+          "translation": [
+            "Celui qui achète trois arbres dans le terrain d’autrui apporte et récite. Rabbi Meïr dit : même deux."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "הַקּוֹנֶה שְׁלֹשָׁה אִילָנוֹת. בִּסְתָם, וְלֹא פֵרֵשׁ אִם קָנָה קַרְקַע אִם לָאו:",
+              "translation": "Il achète sans préciser si le terrain est inclus."
+            },
+            {
+              "text": "מֵבִיא וְקוֹרֵא. דְּבִסְתָם קָנָה קַרְקַע שֶׁתַּחְתֵּיהֶן וְחוּצָה לָהֶן. אֲבָל פָּחוֹת מִשְּׁלֹשָׁה אִילָנוֹת בִּסְתָם לֹא קָנָה קַרְקַע. וְרַבִּי מֵאִיר פָּלֵיג וְאָמַר דְּאַף שְׁנֵי אִילָנוֹת נַמִּי קָנָה קַרְקַע, וְאֵין הֲלָכָה כְּרַבִּי מֵאִיר:",
+              "translation": "Trois arbres entraînent l’acquisition du sol sous les arbres et autour d’eux. Rabbi Meïr estime que deux suffisent ; la halakha ne suit pas cet avis."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Michna",
+          "title": "Le terrain et les exploitants",
+          "text": "קָנָה אִילָן וְקַרְקָעוֹ, מֵבִיא וְקוֹרֵא. רַבִּי יְהוּדָה אוֹמֵר: אַף בַּעֲלֵי אֲרִיסוּת וְחָכוֹרוֹת מְבִיאִין וְקוֹרִין.",
+          "translation": [
+            "S’il achète un arbre et son terrain, il apporte et récite. Rabbi Yehouda dit : même les métayers et les fermiers apportent et récitent."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "אַף בַּעֲלֵי אֲרִיסוּת וַחֲכִירוּת מְבִיאִים וְקוֹרְאִים. דְּסָבַר רַבִּי יְהוּדָה אָרִיס וְחוֹכֵר יֵשׁ לוֹ קִנְיָן בָּאָרֶץ כְּאִלּוּ יֵשׁ לוֹ חֵלֶק בָּהּ. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:",
+              "translation": "Rabbi Yehouda assimile les droits du métayer et du fermier à une part de propriété. Bartenoura ne retient pas cet avis."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Trois arbres acquis sans précision : apport et récitation.",
+        "Un arbre acquis avec son sol suffit.",
+        "Rabbi Yehouda inclut les métayers et fermiers."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Selon le premier avis, combien d’arbres acquis sans précision suffisent ?",
+          "options": [
+            "Un",
+            "Deux",
+            "Trois"
+          ],
+          "correct": 2,
+          "feedback": "Trois arbres emportent acquisition du terrain."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quel avis Rabbi Yehouda ajoute-t-il ?",
+          "options": [
+            "Les métayers et fermiers apportent et récitent",
+            "Les convertis n’apportent pas",
+            "Les fruits des montagnes sont exclus"
+          ],
+          "correct": 0,
+          "feedback": "Il assimile leurs droits à une part de propriété."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Michna Bikourim 1 — Kehati Mishna; Jerusalem, 2016",
+      "url": "https://www.sefaria.org/Mishnah_Bikkurim.1"
+    },
+    {
+      "name": "Bartenoura sur Bikourim 1 — Torat-Emet",
+      "url": "https://www.sefaria.org/Bartenura_on_Mishnah_Bikkurim.1"
+    }
+  ]
+}
