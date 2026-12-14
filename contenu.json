@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "title": "Berakhot 2a — Premières notions",
+  "title": "Araméen talmudique — Premières notions (Berakhot 2a)",
   "cards": [
     {
       "id": "v01",
@@ -199,24 +199,6 @@
       "note": "Le contexte fournit l’idée d’un enseignement antérieur, implicite dans la phrase.",
       "source": "Rachi, תנא היכא קאי",
       "rtl": true
-    },
-    {
-      "id": "r01",
-      "category": "RAIS",
-      "front": "Pourquoi la Guemara demande-t-elle תנא היכא קאי ?",
-      "back": "La Michna présuppose une obligation avant d’en préciser le moment.",
-      "note": "La première réponse renvoie à la Torah écrite.",
-      "source": "Berakhot 2a",
-      "rtl": false
-    },
-    {
-      "id": "r02",
-      "category": "RAIS",
-      "front": "Que fait la Guemara après אי הכי ?",
-      "back": "Elle soulève une objection à partir de ce qui vient d’être dit.",
-      "note": "Dans Berakhot 2a, l’ordre des bénédictions semble contredire l’ordre soir–matin.",
-      "source": "Berakhot 2a",
-      "rtl": false
     }
   ]
 }
