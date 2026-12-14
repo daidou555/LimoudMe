@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "title": "Berakhot 2a — Premières notions",
+  "cards": [
+    {
+      "id": "v01",
+      "category": "VOC",
+      "front": "נָמֵי",
+      "back": "Aussi, également",
+      "note": "Équivalent hébreu : גם.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "v02",
+      "category": "VOC",
+      "front": "הֵיכָא",
+      "back": "Où ?",
+      "note": "Selon le contexte : sur quoi ? Dans היכא קאי.",
+      "source": "Berakhot 2a, ouverture",
+      "rtl": true
+    },
+    {
+      "id": "v03",
+      "category": "VOC",
+      "front": "בְּרֵישָׁא",
+      "back": "En premier, au début",
+      "note": "À rapprocher de ראש.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "v04",
+      "category": "VOC",
+      "front": "וַהֲדַר",
+      "back": "Puis, ensuite",
+      "note": "Introduit l’étape suivante.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "v05",
+      "category": "VOC",
+      "front": "יְמָמָא",
+      "back": "Le jour (temps diurne)",
+      "note": "Dans יממא הוא : il fait jour.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "v06",
+      "category": "VOC",
+      "front": "מִקַּמֵּי הָכִי",
+      "back": "Avant cela",
+      "note": "Équivalent hébreu : לפני כן.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "g01",
+      "category": "GRAM",
+      "front": "קָרִינַן",
+      "back": "Nous lisons / nous appelons",
+      "note": "La terminaison ־ינן est un repère de la première personne du pluriel dans cette forme.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "g02",
+      "category": "GRAM",
+      "front": "בֵּיהּ",
+      "back": "En lui, dans celui-ci",
+      "note": "Préposition avec suffixe masculin singulier ; hébreu בו.",
+      "source": "Rachi, תנא היכא קאי",
+      "rtl": true
+    },
+    {
+      "id": "g03",
+      "category": "GRAM",
+      "front": "לֵיהּ",
+      "back": "À lui",
+      "note": "Hébreu לו ; exemple pédagogique.",
+      "source": "Fiche GRAM-002",
+      "rtl": true
+    },
+    {
+      "id": "g04",
+      "category": "GRAM",
+      "front": "דְּלָא",
+      "back": "Qui ne… pas / car ne… pas",
+      "note": "ד־ relie les propositions ; לא marque la négation.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "g05",
+      "category": "GRAM",
+      "front": "דִּשְׁכִיבָה",
+      "back": "Du coucher",
+      "note": "ד־ peut marquer une relation de dépendance, ici « de ».",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e01",
+      "category": "EXPR",
+      "front": "מַאי שְׁנָא",
+      "back": "Pourquoi cette différence ?",
+      "note": "Introduit une question sur un choix ou une distinction.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e02",
+      "category": "EXPR",
+      "front": "אִי הָכִי",
+      "back": "S’il en est ainsi…",
+      "note": "Introduit souvent une objection à partir de la réponse précédente.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e03",
+      "category": "EXPR",
+      "front": "דִּכְתִיב",
+      "back": "Car il est écrit",
+      "note": "Introduit un verset biblique.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e04",
+      "category": "EXPR",
+      "front": "וְאִי בָּעֵית אֵימָא",
+      "back": "Autre explication possible",
+      "note": "Littéralement : et si tu veux, dis…",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e05",
+      "category": "EXPR",
+      "front": "תְּנַן",
+      "back": "Nous avons appris dans une Michna",
+      "note": "À distinguer de תניא, qui introduit généralement une Baraïta.",
+      "source": "Fiche EXPR-002",
+      "rtl": true
+    },
+    {
+      "id": "e06",
+      "category": "EXPR",
+      "front": "וְהָכִי תַּנְיָא",
+      "back": "Et c’est ainsi qu’il est enseigné (dans une Baraïta)",
+      "note": "Rachi cite ici le Talmud de Jérusalem.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "s01",
+      "category": "SYNT",
+      "front": "דְּתָנָא בֵּיהּ",
+      "back": "Dans lequel il a enseigné",
+      "note": "ד־ introduit la relative ; ביה reprend le référent implicite (l’enseignement précédent).",
+      "source": "Rachi, תנא היכא קאי",
+      "rtl": true
+    },
+    {
+      "id": "s02",
+      "category": "SYNT",
+      "front": "וְלָא קָרִינַן בֵּיהּ בְּשָׁכְבְּךָ",
+      "back": "On ne peut pas lui appliquer « lorsque tu te couches ».",
+      "note": "Le sujet « nous » est dans קרינן ; ביה renvoie à la période de temps.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "s03",
+      "category": "SYNT",
+      "front": "וּמִקַּמֵּי הָכִי נָמֵי יְמָמָא הוּא",
+      "back": "Et avant cela également, il fait encore jour.",
+      "note": "Repère temporel + aussi + jour + pronom.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "s04",
+      "category": "SYNT",
+      "front": "תַּנָּא אַקְּרָא קָאֵי",
+      "back": "Le Tanna s’appuie sur le verset.",
+      "note": "קאי exprime ici le fait de se fonder sur un texte. אקרא = sur le verset.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "s05",
+      "category": "SYNT",
+      "front": "מֵהֵיכָא קָא סָלִיק",
+      "back": "De quel enseignement précédent vient-il ?",
+      "note": "Le contexte fournit l’idée d’un enseignement antérieur, implicite dans la phrase.",
+      "source": "Rachi, תנא היכא קאי",
+      "rtl": true
+    },
+    {
+      "id": "r01",
+      "category": "RAIS",
+      "front": "Pourquoi la Guemara demande-t-elle תנא היכא קאי ?",
+      "back": "La Michna présuppose une obligation avant d’en préciser le moment.",
+      "note": "La première réponse renvoie à la Torah écrite.",
+      "source": "Berakhot 2a",
+      "rtl": false
+    },
+    {
+      "id": "r02",
+      "category": "RAIS",
+      "front": "Que fait la Guemara après אי הכי ?",
+      "back": "Elle soulève une objection à partir de ce qui vient d’être dit.",
+      "note": "Dans Berakhot 2a, l’ordre des bénédictions semble contredire l’ordre soir–matin.",
+      "source": "Berakhot 2a",
+      "rtl": false
+    }
+  ]
+}
