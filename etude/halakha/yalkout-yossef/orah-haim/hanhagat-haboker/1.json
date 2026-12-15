@@ -178,7 +178,13 @@
             "Car, bien qu’on les voie courir et se hâter, c’est parce qu’ils ont tardé à se lever ; ils courent donc pour réussir à arriver à temps à la prière à la synagogue."
           ],
           "explanation": "Deux personnes peuvent courir vers la même mitsva pour des motifs différents. La préparation en amont distingue ici la diligence de l’urgence.",
-          "rashi": []
+          "rashi": [],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/halakha/zerizout.svg",
+            "alt": "Deux parcours vers la prière : à gauche, lever tardif, attente à la maison puis course pour rattraper le retard ; à droite, lever anticipé, préparation puis course par empressement pour la mitsva. Le geste final est semblable, mais son motif diffère.",
+            "caption": "Même course vers la prière, deux motivations différentes."
+          }
         },
         {
           "id": "p4",

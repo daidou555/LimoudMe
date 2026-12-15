@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 292" width="360" height="292" role="img" aria-labelledby="title desc">
+  <title id="title">Précipitation et véritable zerizout</title>
+  <desc id="desc">Deux suites d’actions : lever tardif, attente, course pour rattraper le retard ; lever anticipé, préparation, course par empressement pour la mitsva. Même geste final, motifs différents.</desc>
+  <!-- Schéma pédagogique original Limoud Me, adapté du Yalkout Yossef, Ora’h Haïm, siman 1, halakha 2. CC BY-NC-SA 2.5. -->
+  <rect x="1" y="1" width="358" height="290" rx="14" fill="#ffffff" stroke="#d6ded8"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#183b38">
+    <g font-size="16" font-weight="700">
+      <text x="92" y="28" fill="#854a31">Précipitation</text>
+      <text x="268" y="28" fill="#256b57">Zerizout</text>
+    </g>
+    <g fill="#fff5ed" stroke="#b37c60">
+      <rect x="11" y="41" width="162" height="40" rx="8"/>
+      <rect x="11" y="101" width="162" height="40" rx="8"/>
+      <rect x="11" y="161" width="162" height="62" rx="8"/>
+    </g>
+    <g fill="#eff7f1" stroke="#61947f">
+      <rect x="187" y="41" width="162" height="40" rx="8"/>
+      <rect x="187" y="101" width="162" height="40" rx="8"/>
+      <rect x="187" y="161" width="162" height="62" rx="8"/>
+    </g>
+    <g stroke="#854a31" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M92 82v16m-4-5 4 5 4-5M92 142v16m-4-5 4 5 4-5"/>
+    </g>
+    <g stroke="#256b57" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M268 82v16m-4-5 4 5 4-5M268 142v16m-4-5 4 5 4-5"/>
+    </g>
+    <g font-size="14">
+      <text x="92" y="66">Lever tardif</text>
+      <text x="268" y="66">Lever anticipé</text>
+      <text x="92" y="117"><tspan x="92">On s’attarde</tspan><tspan x="92" dy="16">à la maison</tspan></text>
+      <text x="268" y="125">On se prépare</text>
+      <text x="92" y="179"><tspan x="92" font-weight="700">Courir</tspan><tspan x="92" dy="16">pour rattraper</tspan><tspan x="92" dy="16">le retard</tspan></text>
+      <text x="268" y="179"><tspan x="268" font-weight="700">Courir</tspan><tspan x="268" dy="16">par empressement</tspan><tspan x="268" dy="16">pour la mitsva</tspan></text>
+    </g>
+    <rect x="11" y="239" width="338" height="42" rx="8" fill="#f3f5f2"/>
+    <text x="180" y="255" font-size="14">Même geste : courir vers la prière.</text>
+    <text x="180" y="273" font-size="14" font-weight="700">Ce qui change : le motif de la course.</text>
+  </g>
+</svg>
