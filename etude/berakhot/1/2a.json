@@ -73,7 +73,13 @@
           "Ce n’est pas le seul cas : chaque fois que les Sages disent « jusqu’à minuit », le délai fondamental de ces mitsvot s’étend jusqu’à l’aube."
         ],
         "explanation": "Le récit illustre le délai de l’aube et distingue le temps fondamental de la limite préventive.",
-        "rashi": []
+        "rashi": [],
+        "visualAid": {
+          "type": "image",
+          "src": "assets/visuals/berakhot/2a-delais-schema.svg",
+          "alt": "Frise de la nuit : Rabbi Eliézer jusqu’au premier tiers, les Sages jusqu’à minuit avec un délai fondamental jusqu’à l’aube, Rabban Gamliel jusqu’à l’aube. Les durées sont relatives, sans heures civiles.",
+          "caption": "Les trois délais du Chéma du soir selon la Michna"
+        }
       },
       {
         "id": "p5",
@@ -122,7 +128,33 @@
             "text": "כְּדֵי לְהַרְחִיק אָדָם מִן הָעֲבֵירָה – וַאֲסָרוּם בַּאֲכִילָה קוֹדֶם זְמַנָּן כְּדֵי שֶׁלֹּא יָבֹא לְאוֹכְלָן לְאַחַר עַמּוּד הַשַּׁחַר וְיִתְחַיֵּיב כָּרֵת וְכֵן בִּקְרִיאַת שְׁמַע לְזָרֵז אֶת הָאָדָם שֶׁלֹּא יֹאמַר יֵשׁ לִי עוֹד שְׁהוּת וּבְתוֹךְ כָּךְ יַעֲלֶה עַמּוּד הַשַּׁחַר וְעָבַר לוֹ הַזְּמַן. וְהֶקְטֵר חֲלָבִים דְּקָתָנֵי הָכָא לֹא אָמְרוּ בוֹ חֲכָמִים עַד חֲצוֹת כְּלָל וְלֹא נָקַט לְהוּ הָכָא אֶלָּא לְהוֹדִיעַ שֶׁכָּל דָּבָר הַנּוֹהֵג בַּלַּיְלָה כָּשֵׁר כָּל הַלַּיְלָה. וְהָכִי נָמֵי תְּנַן בְּפֶרֶק שֵׁנִי דִּמְגִילָּה (דַּף כ:) כָּל הַלַּיְלָה כָּשֵׁר לִקְצִירַת הָעוֹמֶר וּלְהֶקְטֵר חֲלָבִים וְאֵבָרִים:",
             "translation": "Les Sages anticipent la limite pour empêcher une consommation après l’aube, passible de karet, et pour encourager à réciter le Chéma avant qu’il ne soit trop tard. Ils n’ont fixé aucune limite de minuit pour la combustion des graisses : elle illustre le principe selon lequel une mitsva nocturne est valable toute la nuit, également enseigné dans Meguila 20b."
           }
-        ]
+        ],
+        "visualAid": {
+          "type": "table",
+          "caption": "La limite protectrice de minuit selon Rachi",
+          "headers": [
+            "Acte",
+            "Limite fixée",
+            "Délai fondamental"
+          ],
+          "rows": [
+            [
+              "Chéma du soir",
+              "Minuit (Sages)",
+              "Aube"
+            ],
+            [
+              "Manger les sacrifices consommables un jour",
+              "Minuit",
+              "Aube"
+            ],
+            [
+              "Brûler graisses et membres sur l’autel",
+              "Pas de limite à minuit",
+              "Aube"
+            ]
+          ]
+        }
       },
       {
         "id": "p6",
@@ -238,7 +270,13 @@
           "Comme l’enseigne une Baraïta : « Le soleil se couche et il est pur » — l’attente du coucher du soleil l’empêche de manger la Térouma, mais son sacrifice de purification ne l’en empêche pas."
         ],
         "explanation": "Un Cohen qui doit encore apporter un sacrifice le lendemain n’a pas à l’attendre pour manger la Térouma après la purification et la tombée de la nuit.",
-        "rashi": []
+        "rashi": [],
+        "visualAid": {
+          "type": "image",
+          "src": "assets/visuals/berakhot/2a-purification-schema.svg",
+          "alt": "Pour un Cohen dont l’impureté exige un sacrifice : immersion au septième jour, puis sortie des étoiles, à partir de laquelle la Térouma est permise. Le sacrifice du huitième jour reste dû mais ne retarde pas cette permission.",
+          "caption": "Les étapes de purification et le droit de manger la Térouma"
+        }
       },
       {
         "id": "p14",
