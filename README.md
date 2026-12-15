@@ -36,3 +36,84 @@ Aucune modification de code du lecteur n'est nécessaire pour ajouter un dossier
 - Rédiger les traductions françaises et les explications pédagogiques propres à Limoud Me à partir des textes classiques. Les distinguer du texte original et des commentaires historiques cités.
 - Ne pas reproduire, traduire intégralement ou adapter de manière suivie les commentaires d’éditions contemporaines sans autorisation. Ne pas supprimer une attribution requise par une licence.
 - Ne pas publier les photographies d’éditions ni les échanges personnels d’étude.
+
+## Contrat JSON des contenus (version 1)
+
+Le corpus est en UTF-8. Ajouter les contenus dans `etude/` et les référencer dans `bibliotheque.json` ; ne pas créer de pages HTML par ouvrage.
+
+Exemple minimal illustratif :
+
+```json
+{
+  "version": 1,
+  "domain": "Michna",
+  "commentary": "Bartenoura",
+  "tractate": {"id": "bikourim", "name": "Bikourim", "hebrew": "ביכורים"},
+  "chapter": {"id": "2", "name": "פרק ב"},
+  "units": [{
+    "id": "bikourim-2-4",
+    "name": "Michna 4 — משנה ד",
+    "passages": [{
+      "id": "p1",
+      "kind": "Michna",
+      "title": "La désignation des fruits",
+      "text": "שֶׁהַבִּכּוּרִים נִקְנִין בִּמְחֻבָּר לַקַּרְקַע",
+      "translation": ["Les Bikourim peuvent être désignés alors qu’ils sont encore attachés au sol."],
+      "explanation": "La désignation peut précéder la récolte.",
+      "rashi": []
+    }],
+    "summary": ["La désignation peut précéder la récolte."],
+    "quiz": [{
+      "id": "q1",
+      "prompt": "Peut-on désigner le fruit avant la récolte ?",
+      "options": ["Oui", "Non"],
+      "correct": 0,
+      "feedback": "Le fruit peut encore être attaché au sol."
+    }]
+  }],
+  "sources": [{"name": "Michna Bikourim 2:4", "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.4"}]
+}
+```
+
+- Racine : `version`, `tractate` (ouvrage ou traité), `chapter` (chapitre/perek/siman), `sources` (références), et soit `unit` (une unité), soit `units` (plusieurs unités). Indiquer `domain` (Michna, Guemara, Tanya, Halakha), `commentary` si pertinent ; les anciens fichiers sans domaine sont lus comme Guemara. `catalogNote`, `chapterSummary`, `commentaryTranslationLabel`, `commentaryExplanationLabel` sont facultatifs. Conserver les métadonnées existantes, notamment `license` si présente.
+- Unité : `id` unique dans toute la bibliothèque, `name`, `passages` ordonnés et non vides, `summary` (liste de chaînes), `quiz` non vide. `page` est une métadonnée facultative existante.
+- Passage : `id` unique dans son unité, `kind`, `title`, `text` (original hébreu/araméen), `translation` (liste de paragraphes), `explanation` (chaîne, éventuellement vide), `rashi` (liste, éventuellement vide). Le nom technique historique `rashi` sert aussi à Bartenoura et aux autres commentaires : ne pas le renommer. Chaque commentaire possède `text`, `translation`, `explanation` (chaînes). Les passages exclusivement explicatifs peuvent avoir `text` vide et doivent être identifiés comme tels.
+- QCM : `id` recommandé, `prompt`, `options` (au moins deux réponses distinctes), `correct` (index entier à partir de zéro), `feedback`.
+- Révisions linguistiques : `contenu.json` contient `version: 1`, `title` et `cards`. Chaque carte : `id` stable unique, `category` parmi VOC, GRAM, SYNT, EXPR, `front`, `back`, `note`, `source` (chaînes), `rtl` (booléen). Vérifier les doublons et conserver les archives.
+
+### Aides visuelles facultatives
+
+Ajouter au passage un unique objet `visualAid` uniquement s'il facilite réellement la compréhension. Il apparaît sous les commentaires, sans écran supplémentaire.
+
+Tableau comparatif (2 à 4 colonnes, cellules textuelles) :
+
+```json
+"visualAid": {
+  "type": "table",
+  "caption": "Les quatre rites associés aux Bikourim",
+  "headers": ["Rite", "Signification"],
+  "rows": [
+    ["Korban", "Sacrifice de chelamim"],
+    ["Chir", "Chant"],
+    ["Tenoufa", "Présentation avec balancement"],
+    ["Lina", "Nuit à Jérusalem jusqu’au matin"]
+  ]
+}
+```
+
+Schéma spatial, arbre logique, objet concret ou illustration pédagogique :
+
+```json
+"visualAid": {
+  "type": "image",
+  "src": "assets/visuals/bikourim/exemple.svg",
+  "alt": "Description textuelle des relations utiles à la compréhension.",
+  "caption": "Titre court du schéma"
+}
+```
+
+Le chemin du second exemple est illustratif : créer réellement le fichier avant de le référencer. Images locales uniquement sous `assets/visuals/`, en SVG, PNG, WebP ou JPEG, noms minuscules ASCII, chiffres, tirets ou underscores. Privilégier les SVG simples, lisibles sur téléphone, sans script, lien externe, police distante ni contenu actif. Aucun HTML ou Mermaid brut dans le corpus. Visuels originaux ou légalement réutilisables avec attribution si nécessaire. Texte alternatif informatif. Ne pas représenter comme certaine une hypothèse historique, spatiale ou halakhique. Le schéma complète l'explication, ne la remplace pas.
+
+## Travail des agents
+
+Lire [AGENTS.md](AGENTS.md) avant toute contribution au corpus. Ne pas inventer de champs non pris en charge sans accord de développement.
