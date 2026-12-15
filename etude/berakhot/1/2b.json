@@ -32,7 +32,33 @@
             "translation": "Peut-être l’apparition de sa lumière : que le soleil brille au huitième jour, que l’homme lui-même se purifie en apportant ses sacrifices, et qu’ensuite il mange.",
             "explanation": "Certaines impuretés nécessitent immersion au septième jour, attente de la nuit, puis sacrifice au huitième. La seconde lecture du verset ferait dépendre la consommation de la dernière étape."
           }
-        ]
+        ],
+        "visualAid": {
+          "type": "table",
+          "caption": "Deux lectures du verset — une seule sera retenue",
+          "headers": [
+            "Expression",
+            "Lecture retenue ensuite",
+            "Hypothèse discutée"
+          ],
+          "rows": [
+            [
+              "La venue du soleil",
+              "Coucher du soleil",
+              "Lever du 8e jour"
+            ],
+            [
+              "וְטָהֵר",
+              "Fin du jour",
+              "Purification de l’homme"
+            ],
+            [
+              "Térouma permise",
+              "Après la sortie des étoiles",
+              "Après les sacrifices du 8e jour"
+            ]
+          ]
+        }
       },
       {
         "id": "p2",
@@ -202,7 +228,13 @@
             "translation": "Viens entendre : « La nuit nous servait pour la garde ». Puisqu’il dit « et le jour pour le travail », il ressort que le temps qui s’est écoulé de l’aube jusqu’à la sortie des étoiles est le jour. Il y a un indice, car le verset appelle « jour » tout le temps du travail.",
             "explanation": "La deuxième citation précise le vocabulaire du récit : elle nomme jour la période de travail et nuit la garde. Rachi maintient la qualification d’indice."
           }
-        ]
+        ],
+        "visualAid": {
+          "type": "image",
+          "src": "assets/visuals/berakhot/2b-nehemie-schema.svg",
+          "alt": "Le premier verset situe le travail de l’aube à la sortie des étoiles. Selon l’objection, le jour pourrait ne durer que du lever au coucher du soleil, les travailleurs commençant tôt et terminant tard. Le second verset appelle leur temps de travail jour : indice, et non preuve formelle.",
+          "caption": "Pourquoi le deuxième verset de Néhémie est nécessaire"
+        }
       },
       {
         "id": "p11",
@@ -219,7 +251,13 @@
             "translation": "On supposait : la majorité des gens correspond aux pauvres ; c’est-à-dire que les gens les veilles de Chabbat et les pauvres les jours de semaine correspondent à un même moment.",
             "explanation": "Rachi précise quels groupes sont comparés. L’égalité entre ces horaires n’est qu’une hypothèse de départ."
           }
-        ]
+        ],
+        "visualAid": {
+          "type": "image",
+          "src": "assets/visuals/berakhot/2b-hypothese-schema.svg",
+          "alt": "Hypothèse de départ : repas du vendredi soir égal au repas du pauvre. Hypothèse examinée : repas du pauvre égal à l’heure de la Térouma. Si les deux étaient vraies, Rabbi Meïr et les Sages fixeraient le même début du Chéma. Au moins une hypothèse doit être réexaminée.",
+          "caption": "Deux égalités conduiraient à confondre deux avis"
+        }
       },
       {
         "id": "p12",
@@ -264,7 +302,37 @@
             "translation": "Entrent s’attabler : certains disent les jours de semaine et certains disent les Chabbatot ; en tout cas c’est plus tardif (que tous les autres).",
             "explanation": "Rachi rapporte deux lectures du contexte du repas. Dans les deux cas, ce repère est le plus tardif."
           }
-        ]
+        ],
+        "visualAid": {
+          "type": "table",
+          "caption": "Les cinq repères de la troisième Baraïta (ordre de citation)",
+          "headers": [
+            "Maître",
+            "Début du Chéma proposé"
+          ],
+          "rows": [
+            [
+              "Rabbi Eliézer",
+              "Sanctification du Chabbat : crépuscule"
+            ],
+            [
+              "Rabbi Yehochoua",
+              "Cohanim autorisés à manger la Térouma"
+            ],
+            [
+              "Rabbi Meïr",
+              "Immersion des Cohanim"
+            ],
+            [
+              "Rabbi Ḥanina",
+              "Repas du pauvre : pain et sel"
+            ],
+            [
+              "Rabbi Aḥaï / Rabbi Aḥa",
+              "Majorité des gens à table"
+            ]
+          ]
+        }
       },
       {
         "id": "p14",
@@ -349,7 +417,13 @@
             "translation": "Le crépuscule de Rabbi Yehouda est le temps d’un demi-mil de marche avant la sortie des étoiles ; celui de Rabbi Yossi est comme un clin d’œil avant la sortie des étoiles. Rabbi Meïr partage l’avis de Rabbi Yossi ; lorsqu’il s’immerge avant cela, c’est près de la tombée de la nuit et on peut appeler cela le temps du coucher.",
             "explanation": "Le même terme crépuscule recouvre ici deux définitions différentes. Rabbi Meïr ne place donc pas nécessairement son immersion aussi tôt que Rabbi Yehouda le supposait."
           }
-        ]
+        ],
+        "visualAid": {
+          "type": "image",
+          "src": "assets/visuals/berakhot/2b-crepuscule-schema.svg",
+          "alt": "Selon Rachi, Rabbi Yehouda place le crépuscule sur un demi-mil de marche avant la sortie des étoiles ; Rabbi Yossi le décrit comme un clin d’œil avant les étoiles. L’immersion précédant le crépuscule de Rabbi Yossi est ainsi proche de la nuit. Les durées sont symboliques.",
+          "caption": "Pourquoi Rabbi Meïr répond à Rabbi Yehouda"
+        }
       }
     ],
     "summary": [
