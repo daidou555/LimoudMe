@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "children": [
+    {
+      "id": "michna",
+      "label": "Michna",
+      "hebrew": "משנה",
+      "description": "Michna et Bartenoura",
+      "children": [
+        {
+          "id": "bikourim",
+          "label": "Bikourim",
+          "hebrew": "ביכורים",
+          "children": [
+            {
+              "id": "1",
+              "label": "Perek 1",
+              "courses": [
+                {
+                  "id": "bikourim",
+                  "file": "etude/michna/bikourim/1.json"
+                }
+              ]
+            },
+            {
+              "id": "2",
+              "label": "Perek 2",
+              "courses": [
+                {
+                  "id": "bikourim2",
+                  "file": "etude/michna/bikourim/2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guemara",
+      "label": "Guemara",
+      "hebrew": "גמרא",
+      "description": "Guemara et Rachi",
+      "children": [
+        {
+          "id": "berakhot",
+          "label": "Berakhot",
+          "hebrew": "ברכות",
+          "children": [
+            {
+              "id": "1",
+              "label": "Perek 1 — מאימתי",
+              "courses": [
+                {
+                  "id": "berakhot",
+                  "file": "etude/berakhot/1/2a.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tanya",
+      "label": "Tanya",
+      "hebrew": "תניא",
+      "children": [
+        {
+          "id": "likoutei-amarim",
+          "label": "Likoutei Amarim",
+          "hebrew": "ליקוטי אמרים",
+          "children": [
+            {
+              "id": "1",
+              "label": "Chapitre 1",
+              "courses": [
+                {
+                  "id": "tanya",
+                  "file": "etude/tanya/likoutei-amarim/1.json"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
