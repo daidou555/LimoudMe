@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "title": "Expressions et structures du Talmud — Berakhot 2a",
+  "title": "Expressions et structures du Talmud — Berakhot 2a–2b",
   "cards": [
     {
       "id": "v01",
@@ -207,6 +207,114 @@
       "back": "Et d’où sait-on que… ?",
       "note": "Demande ce qui justifie une interprétation ou une déduction. Exemple : וּמִמַּאי דְּהַאי… ? = Et d’où sait-on que ceci… ?",
       "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e12",
+      "category": "EXPR",
+      "front": "דִּילְמָא",
+      "back": "Peut-être que…",
+      "note": "Introduit une hypothèse alternative, souvent pour contester une déduction. Exemple : דִּילְמָא בִּיאַת אוֹרוֹ הוּא ? Peut-être s’agit-il du lever du soleil ?",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "e13",
+      "category": "EXPR",
+      "front": "וּרְמִינְהוּ",
+      "back": "On oppose à cela un autre enseignement",
+      "note": "Introduit une contradiction apparente entre deux sources, généralement une Michna ou une Baraïta. Il faut ensuite identifier exactement ce qui est contradictoire.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "e14",
+      "category": "EXPR",
+      "front": "תָּא שְׁמַע",
+      "back": "Viens entendre — examine cette preuve",
+      "note": "Introduit un texte destiné à éclairer ou à résoudre une question. Dans 2b, le second verset de Néhémie répond à une objection.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "e15",
+      "category": "EXPR",
+      "front": "שְׁמַע מִינַּהּ",
+      "back": "Déduis-en ; il en ressort que…",
+      "note": "Signale la conclusion d’une déduction. Lorsque l’expression est répétée en fin de discussion, elle marque souvent l’acceptation de cette conclusion.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "e16",
+      "category": "EXPR",
+      "front": "קָא סָלְקָא דַּעְתָּךְ",
+      "back": "On suppose d’abord que…",
+      "note": "Introduit une hypothèse provisoire du raisonnement, et non une conclusion définitive. Rachi emploie aussi l’abréviation קס״ד.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "e17",
+      "category": "EXPR",
+      "front": "מִסְתַּבְּרָא",
+      "back": "Il est raisonnable de penser que…",
+      "note": "Annonce la solution jugée la plus logique avant de présenter l’argument qui la justifie.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "e18",
+      "category": "EXPR",
+      "front": "אָמַר מָר",
+      "back": "Le maître a dit",
+      "note": "Reprend un passage d’un enseignement cité précédemment pour en examiner un détail. Ce n’est pas nécessairement un nouvel intervenant.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "s08",
+      "category": "SYNT",
+      "front": "וְכִי תֵּימָא … תָּא שְׁמַע",
+      "back": "Et si tu dis que… viens entendre…",
+      "note": "Anticipe une objection possible, puis introduit une source qui y répond. Exemple : si le travail du récit de Néhémie dépasse les limites du jour, le deuxième verset précise que le temps de travail est appelé jour.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "s09",
+      "category": "SYNT",
+      "front": "וְאִי אָמְרַתְּ … הַיְינוּ …",
+      "back": "Et si tu dis que… cela reviendrait au même que…",
+      "note": "Met à l’épreuve une hypothèse en montrant qu’elle rend deux avis identiques. Exemple : si le pauvre et le Cohen ont le même horaire, Rabbi Ḥanina serait identique à Rabbi Yehochoua.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "s10",
+      "category": "SYNT",
+      "front": "דִּילְמָא … וּמַאי …",
+      "back": "Peut-être que… et comment comprendre alors… ?",
+      "note": "Propose une autre lecture d’un texte puis réinterprète un mot ou une expression en conséquence. Exemple : דִּילְמָא בִּיאַת אוֹרוֹ הוּא, וּמַאי וְטָהֵר — טְהַר גַּבְרָא.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "s11",
+      "category": "SYNT",
+      "front": "מִי סָבְרַתְּ … אֲנָא … קָא אָמֵינָא",
+      "back": "Crois-tu que je parle de… ? Moi, je parle de…",
+      "note": "Corrige une prémisse erronée de l’interlocuteur. Rabbi Meïr explique qu’il parle du crépuscule de Rabbi Yossi et non de celui de Rabbi Yehouda.",
+      "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "s12",
+      "category": "SYNT",
+      "front": "מִדְּקָתָנֵי … שְׁמַע מִינַּהּ",
+      "back": "Puisqu’il est enseigné que… déduis-en que…",
+      "note": "Structure de déduction : le premier groupe introduit l’indice textuel, le second la conclusion qu’on en tire. Dans 2b, la sortie des étoiles confirme l’interprétation du verset.",
+      "source": "Berakhot 2b",
       "rtl": true
     }
   ],
