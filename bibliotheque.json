@@ -54,6 +54,10 @@
                 {
                   "id": "berakhot",
                   "file": "etude/berakhot/1/2a.json"
+                },
+                {
+                  "id": "berakhot2b",
+                  "file": "etude/berakhot/1/2b.json"
                 }
               ]
             }
