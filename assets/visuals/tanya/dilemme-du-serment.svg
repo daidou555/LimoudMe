@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 276" width="320" height="276" role="img" aria-labelledby="title desc">
+<title id="title">Les deux risques soulevés par le Tanya</title><desc id="desc">Se voir comme un Racha peut entraîner deux difficultés : l’affliction peut conduire à la tristesse et compromettre la joie du service divin ; l’absence totale d’affliction peut conduire à la légèreté. La réponse reste à découvrir.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#647b72"/></marker></defs>
+<rect width="320" height="276" rx="12" fill="#faf9f5"/>
+<rect x="62" y="10" width="196" height="50" rx="9" fill="#e8eee8" stroke="#81918a" stroke-width="1.2"/>
+<text x="160" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#183b38">Se voir comme</text>
+<text x="160" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#183b38">un Racha</text>
+<path d="M160 60 V76 H81 V92" fill="none" stroke="#647b72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M160 76 H239 V92" fill="none" stroke="#647b72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="7" y="94" width="148" height="48" rx="9" fill="#fff" stroke="#81918a" stroke-width="1.2"/>
+<text x="81" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#183b38">Cela m’afflige</text>
+<rect x="165" y="94" width="148" height="48" rx="9" fill="#fff" stroke="#81918a" stroke-width="1.2"/>
+<text x="239" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#183b38">Cela ne m’afflige</text>
+<text x="239" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#183b38">pas du tout</text>
+<path d="M81 142 V156" fill="none" stroke="#647b72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M239 142 V156" fill="none" stroke="#647b72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="7" y="158" width="148" height="66" rx="9" fill="#f5e8df" stroke="#b79a83" stroke-width="1.2"/>
+<text x="81" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#183b38">Tristesse</text>
+<text x="81" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#183b38">La joie du service</text>
+<text x="81" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#183b38">est compromise</text>
+<rect x="165" y="158" width="148" height="66" rx="9" fill="#f5e8df" stroke="#b79a83" stroke-width="1.2"/>
+<text x="239" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#183b38">Légèreté</text>
+<text x="239" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#183b38">Risque de ne plus</text>
+<text x="239" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#183b38">chercher à progresser</text>
+<path d="M81 224 V237 H160" fill="none" stroke="#647b72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M239 224 V237 H160" fill="none" stroke="#647b72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 237 V246" fill="none" stroke="#647b72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="160" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#183b38">Comment concilier les deux ?</text>
+</svg>

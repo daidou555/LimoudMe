@@ -158,7 +158,13 @@
               "translation": "Le raisonnement examine l’autre extrême : si le fait de se croire Racha ne suscite aucune réaction, il risque de devenir un prétexte pour ne plus se corriger. Le texte ne recommande donc ni l’abattement ni l’insouciance.",
               "explanation": ""
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/tanya/dilemme-du-serment.svg",
+            "alt": "Se voir comme un Racha peut entraîner deux difficultés : l’affliction peut conduire à la tristesse et compromettre la joie du service divin ; l’absence totale d’affliction peut conduire à la légèreté. La réponse reste à découvrir.",
+            "caption": "Les deux risques soulevés par le Tanya"
+          }
         },
         {
           "id": "p3",
@@ -255,7 +261,25 @@
             "Le Tanya confronte deux catégories du juste à la lecture intérieure du Zohar. Un premier repère consiste à distinguer le mal qui ne domine plus et le mal qui a été entièrement transformé. Le chapitre 10 précisera ces degrés."
           ],
           "explanation": "",
-          "rashi": []
+          "rashi": [],
+          "visualAid": {
+            "type": "table",
+            "caption": "Deux niveaux du Tsadik : lecture intérieure",
+            "headers": [
+              "Niveau",
+              "Rapport au mal intérieur"
+            ],
+            "rows": [
+              [
+                "Tsadik parfait (צדיק גמור)",
+                "Le mal a été entièrement transformé ; le bien demeure."
+              ],
+              [
+                "Tsadik imparfait (צדיק שאינו גמור)",
+                "Le mal subsiste, mais il est soumis au bien et ne domine pas."
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
@@ -601,7 +625,28 @@
               "translation": "שם המושאל signifie une appellation employée dans un sens emprunté. Un verdict favorable et la nature spirituelle de la personne sont deux questions distinctes. Comparer Devarim 25,1 et Kiddouchin 40b.",
               "explanation": ""
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Deux usages des appellations spirituelles",
+            "headers": [
+              "Contexte",
+              "Critère",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Jugement (שכר ועונש)",
+                "Bilan des actes",
+                "Majorité de mérites : Tsadik dans son jugement."
+              ],
+              [
+                "Niveau intérieur",
+                "Rapport intérieur au bien et au mal",
+                "La majorité des mérites ne suffit pas à définir le véritable Tsadik."
+              ]
+            ]
+          }
         }
       ],
       "summary": [
@@ -729,7 +774,13 @@
               "translation": "Le mot נפש ne se confond pas avec יצר, le penchant. Les chapitres suivants décrivent des facultés et des modes d’expression qui dépassent la seule opposition entre une bonne et une mauvaise impulsion.",
               "explanation": ""
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/tanya/deux-ames.svg",
+            "alt": "Selon le Tanya, chaque Juif possède deux âmes. L’âme divine comprend des facultés et de bonnes inclinations ; l’âme animale comprend des facultés et des inclinations, dont le mauvais penchant. Celui-ci n’est pas toute l’âme animale, qui peut aussi porter des qualités naturelles.",
+            "caption": "Deux âmes, et non seulement deux penchants"
+          }
         },
         {
           "id": "p3",
@@ -953,7 +1004,38 @@
               "translation": "La terre évoque la pesanteur et l’immobilité. Le texte rapproche ces images de la paresse et de la tristesse qui entravent l’action. Il ne fournit pas un diagnostic médical de la dépression.",
               "explanation": ""
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Les quatre éléments spirituels (pages 32–33)",
+            "headers": [
+              "Élément",
+              "Traits de caractère",
+              "Image explicative"
+            ],
+            "rows": [
+              [
+                "Feu — אש",
+                "Colère, orgueil",
+                "Chaleur, élévation"
+              ],
+              [
+                "Eau — מים",
+                "Désir des plaisirs",
+                "Croissance, plaisir"
+              ],
+              [
+                "Air — רוח",
+                "Frivolité, moquerie, vantardise, paroles futiles",
+                "Manque de substance"
+              ],
+              [
+                "Terre — עפר",
+                "Paresse, tristesse",
+                "Lourdeur, immobilité"
+              ]
+            ]
+          }
         },
         {
           "id": "p5",
@@ -987,7 +1069,13 @@
               "translation": "Les mots שיש בה גם כן טוב sont décisifs : cette Klipa contient également du bien. Il ne faut donc pas identifier toute l’âme animale au mauvais penchant. Le chapitre 7 approfondira la notion de Klipat Noga.",
               "explanation": ""
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/tanya/klipat-noga.svg",
+            "alt": "Dans le cadre du Tanya, l’âme animale décrite au chapitre 1 provient de la Klipat Noga. Cette même âme porte des qualités naturelles telles que compassion et bienfaisance, ainsi que des inclinations négatives. Le schéma indique la coexistence, pas une proportion.",
+            "caption": "La Klipat Noga contient aussi du bien"
+          }
         }
       ],
       "summary": [
