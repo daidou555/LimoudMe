@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "title": "Araméen talmudique — Premières notions (Berakhot 2a)",
+  "title": "Expressions et structures du Talmud — Berakhot 2a",
   "cards": [
     {
       "id": "v01",
-      "category": "VOC",
+      "category": "EXPR",
       "front": "נָמֵי",
       "back": "Aussi, également",
       "note": "Équivalent hébreu : גם.",
@@ -12,17 +12,8 @@
       "rtl": true
     },
     {
-      "id": "v02",
-      "category": "VOC",
-      "front": "הֵיכָא",
-      "back": "Où ?",
-      "note": "Selon le contexte : sur quoi ? Dans היכא קאי.",
-      "source": "Berakhot 2a, ouverture",
-      "rtl": true
-    },
-    {
       "id": "v03",
-      "category": "VOC",
+      "category": "EXPR",
       "front": "בְּרֵישָׁא",
       "back": "En premier, au début",
       "note": "À rapprocher de ראש.",
@@ -31,7 +22,7 @@
     },
     {
       "id": "v04",
-      "category": "VOC",
+      "category": "EXPR",
       "front": "וַהֲדַר",
       "back": "Puis, ensuite",
       "note": "Introduit l’étape suivante.",
@@ -39,66 +30,12 @@
       "rtl": true
     },
     {
-      "id": "v05",
-      "category": "VOC",
-      "front": "יְמָמָא",
-      "back": "Le jour (temps diurne)",
-      "note": "Dans יממא הוא : il fait jour.",
-      "source": "Rachi, עד סוף האשמורה הראשונה",
-      "rtl": true
-    },
-    {
       "id": "v06",
-      "category": "VOC",
+      "category": "EXPR",
       "front": "מִקַּמֵּי הָכִי",
       "back": "Avant cela",
       "note": "Équivalent hébreu : לפני כן.",
       "source": "Rachi, עד סוף האשמורה הראשונה",
-      "rtl": true
-    },
-    {
-      "id": "g01",
-      "category": "GRAM",
-      "front": "קָרִינַן",
-      "back": "Nous lisons / nous appelons",
-      "note": "La terminaison ־ינן est un repère de la première personne du pluriel dans cette forme.",
-      "source": "Rachi, עד סוף האשמורה הראשונה",
-      "rtl": true
-    },
-    {
-      "id": "g02",
-      "category": "GRAM",
-      "front": "בֵּיהּ",
-      "back": "En lui, dans celui-ci",
-      "note": "Préposition avec suffixe masculin singulier ; hébreu בו.",
-      "source": "Rachi, תנא היכא קאי",
-      "rtl": true
-    },
-    {
-      "id": "g03",
-      "category": "GRAM",
-      "front": "לֵיהּ",
-      "back": "À lui",
-      "note": "Hébreu לו ; exemple pédagogique.",
-      "source": "Fiche GRAM-002",
-      "rtl": true
-    },
-    {
-      "id": "g04",
-      "category": "GRAM",
-      "front": "דְּלָא",
-      "back": "Qui ne… pas / car ne… pas",
-      "note": "ד־ relie les propositions ; לא marque la négation.",
-      "source": "Rachi, עד סוף האשמורה הראשונה",
-      "rtl": true
-    },
-    {
-      "id": "g05",
-      "category": "GRAM",
-      "front": "דִּשְׁכִיבָה",
-      "back": "Du coucher",
-      "note": "ד־ peut marquer une relation de dépendance, ici « de ».",
-      "source": "Berakhot 2a",
       "rtl": true
     },
     {
@@ -174,15 +111,6 @@
       "rtl": true
     },
     {
-      "id": "s03",
-      "category": "SYNT",
-      "front": "וּמִקַּמֵּי הָכִי נָמֵי יְמָמָא הוּא",
-      "back": "Et avant cela également, il fait encore jour.",
-      "note": "Repère temporel + aussi + jour + pronom.",
-      "source": "Rachi, עד סוף האשמורה הראשונה",
-      "rtl": true
-    },
-    {
       "id": "s04",
       "category": "SYNT",
       "front": "תַּנָּא אַקְּרָא קָאֵי",
@@ -201,26 +129,8 @@
       "rtl": true
     },
     {
-      "id": "v07",
-      "category": "VOC",
-      "front": "אֵימַת",
-      "back": "Quand ? À quel moment ?",
-      "note": "Équivalent hébreu : מָתַי. À distinguer de מֵאֵימָתַי = depuis quand / à partir de quand. Exemple : אֵימַת קָא אָכְלִי ? Quand mangent-ils ?",
-      "source": "Berakhot 2a",
-      "rtl": true
-    },
-    {
-      "id": "v08",
-      "category": "VOC",
-      "front": "א־כ־ל : אֲכַל · אָכֵיל · אָכְלִי · לְמֵיכַל",
-      "back": "Manger — racine א־כ־ל",
-      "note": "Formes principales : אֲכַל = il a mangé (Berakhot 42a) ; אָכֵיל = il mange (Nedarim 62a) ; אָכְלִי = ils mangent (Berakhot 2a) ; לְמֵיכַל = manger, infinitif (Tamid 32b) ; אָכֵילְנָא = je mange / je mangerai selon le contexte (Shevouot 20a). Hébreu : לֶאֱכוֹל. קָא אָכְלִי = ils mangent. Le présent peut aussi exprimer une habitude ; il ne signifie pas nécessairement « en train de ».",
-      "source": "Berakhot 2a ; Nedarim 62a ; Berakhot 42a ; Tamid 32b ; Shevouot 20a",
-      "rtl": true
-    },
-    {
       "id": "v09",
-      "category": "VOC",
+      "category": "EXPR",
       "front": "מִשְּׁעַת",
       "back": "À partir du moment de…",
       "note": "מִן (à partir de) + שְׁעַת (moment de, état construit de שָׁעָה). Exemple : מִשְּׁעַת צֵאת הַכּוֹכָבִים = à partir de la sortie des étoiles.",
@@ -228,31 +138,13 @@
       "rtl": true
     },
     {
-      "id": "v10",
-      "category": "VOC",
-      "front": "ת־נ־י : תְּנָא · תָּנֵי · לִתְנֵי · לְמִיתְנֵי",
-      "back": "Enseigner, réciter une tradition",
-      "note": "תְּנָא = il a enseigné ; תָּנֵי = il enseigne ; לִתְנֵי = qu’il enseigne (forme de troisième personne à valeur injonctive) ; לְמִיתְנֵי = enseigner (infinitif). תַּנָּא, avec redoublement du noun, est aussi le nom du maître de la tradition. Ne pas confondre לִתְנֵי avec l’infinitif.",
-      "source": "Berakhot 2a ; formes pédagogiques de la racine תני",
-      "rtl": true
-    },
-    {
       "id": "g06",
-      "category": "GRAM",
-      "front": "קָא + participe",
-      "back": "Particule verbale de mise en relief ou d’aspect imperfectif",
+      "category": "SYNT",
+      "front": "קָא אָכְלִי",
+      "back": "Ils mangent — construction verbale avec קָא",
       "note": "קָא précède un participe ; elle peut signaler une action en cours ou une activité habituelle dans son contexte, sans traduction autonome obligatoire. Exemples : קָא אָכֵיל = il mange ; קָא אָכְלִי = ils mangent ; קָא סָלִיק = il monte / vient ; קָא תָנֵי (קָתָנֵי) = il enseigne. Elle ne marque pas le pluriel et ne suffit pas à fixer le temps de traduction.",
       "source": "Berakhot 2a ; Rachi, היכא קאי ; Nedarim 62a",
       "rtl": true
-    },
-    {
-      "id": "g07",
-      "category": "GRAM",
-      "front": "Participe masculin pluriel en ־ִי",
-      "back": "La terminaison ־ִי est fréquente au participe masculin pluriel babylonien",
-      "note": "Comparer אָכֵיל (il mange) → אָכְלִי (ils mangent), אָמְרִי (ils disent), יָדְעִי (ils savent), עָבְדִי (ils font). Le ־ִי correspond souvent au ־ִים de l’hébreu. Ce n’est pas une règle universelle pour toutes les formes verbales.",
-      "source": "Berakhot 2a ; exemples de morphologie araméenne",
-      "rtl": false
     },
     {
       "id": "e07",
@@ -275,11 +167,158 @@
     {
       "id": "s07",
       "category": "SYNT",
-      "front": "מִכְּדִי + question + réponse connue + objection",
+      "front": "מִכְּדִי … לִתְנֵי",
       "back": "Construction d’une objection à partir d’un fait admis",
       "note": "Exemple : מִכְּדִי כֹּהֲנִים אֵימַת קָא אָכְלִי תְּרוּמָה ? — מִשְּׁעַת צֵאת הַכּוֹכָבִים, לִתְנֵי מִשְּׁעַת צֵאת הַכּוֹכָבִים ! La question prépare le fait admis ; la réponse sert de prémisse ; לִתְנֵי introduit la formulation alternative proposée. La carte porte sur le mécanisme de lecture, pas sur la mémorisation de la halakha.",
       "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e08",
+      "category": "EXPR",
+      "front": "וְתוּ",
+      "back": "Et de plus ; autre difficulté",
+      "note": "Introduit un argument ou une question supplémentaire. Exemple : וְתוּ מַאי שְׁנָא… = Et de plus, pourquoi cette différence ?",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e09",
+      "category": "EXPR",
+      "front": "קָמַשְׁמַע לַן",
+      "back": "Cela vient nous enseigner que…",
+      "note": "Présente l’enseignement supplémentaire que l’on doit déduire d’une formulation. Exemple : וְהָא קָמַשְׁמַע לַן דְּ… = Et cela nous enseigne que…",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e10",
+      "category": "EXPR",
+      "front": "אַגַּב אוֹרְחֵיהּ",
+      "back": "Au passage, incidemment",
+      "note": "Introduit une information enseignée au passage, alors que le texte traite principalement d’un autre sujet. Exemple : מִלְּתָא אַגַּב אוֹרְחֵיהּ קָמַשְׁמַע לַן.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "e11",
+      "category": "EXPR",
+      "front": "וּמִמַּאי דְּ…",
+      "back": "Et d’où sait-on que… ?",
+      "note": "Demande ce qui justifie une interprétation ou une déduction. Exemple : וּמִמַּאי דְּהַאי… ? = Et d’où sait-on que ceci… ?",
+      "source": "Berakhot 2a",
+      "rtl": true
+    }
+  ],
+  "archivedCards": [
+    {
+      "id": "v02",
+      "category": "VOC",
+      "front": "הֵיכָא",
+      "back": "Où ?",
+      "note": "Selon le contexte : sur quoi ? Dans היכא קאי.",
+      "source": "Berakhot 2a, ouverture",
+      "rtl": true
+    },
+    {
+      "id": "v05",
+      "category": "VOC",
+      "front": "יְמָמָא",
+      "back": "Le jour (temps diurne)",
+      "note": "Dans יממא הוא : il fait jour.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "g01",
+      "category": "GRAM",
+      "front": "קָרִינַן",
+      "back": "Nous lisons / nous appelons",
+      "note": "La terminaison ־ינן est un repère de la première personne du pluriel dans cette forme.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "g02",
+      "category": "GRAM",
+      "front": "בֵּיהּ",
+      "back": "En lui, dans celui-ci",
+      "note": "Préposition avec suffixe masculin singulier ; hébreu בו.",
+      "source": "Rachi, תנא היכא קאי",
+      "rtl": true
+    },
+    {
+      "id": "g03",
+      "category": "GRAM",
+      "front": "לֵיהּ",
+      "back": "À lui",
+      "note": "Hébreu לו ; exemple pédagogique.",
+      "source": "Fiche GRAM-002",
+      "rtl": true
+    },
+    {
+      "id": "g04",
+      "category": "GRAM",
+      "front": "דְּלָא",
+      "back": "Qui ne… pas / car ne… pas",
+      "note": "ד־ relie les propositions ; לא marque la négation.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "g05",
+      "category": "GRAM",
+      "front": "דִּשְׁכִיבָה",
+      "back": "Du coucher",
+      "note": "ד־ peut marquer une relation de dépendance, ici « de ».",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "s03",
+      "category": "SYNT",
+      "front": "וּמִקַּמֵּי הָכִי נָמֵי יְמָמָא הוּא",
+      "back": "Et avant cela également, il fait encore jour.",
+      "note": "Repère temporel + aussi + jour + pronom.",
+      "source": "Rachi, עד סוף האשמורה הראשונה",
+      "rtl": true
+    },
+    {
+      "id": "v07",
+      "category": "VOC",
+      "front": "אֵימַת",
+      "back": "Quand ? À quel moment ?",
+      "note": "Équivalent hébreu : מָתַי. À distinguer de מֵאֵימָתַי = depuis quand / à partir de quand. Exemple : אֵימַת קָא אָכְלִי ? Quand mangent-ils ?",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "v08",
+      "category": "VOC",
+      "front": "א־כ־ל : אֲכַל · אָכֵיל · אָכְלִי · לְמֵיכַל",
+      "back": "Manger — racine א־כ־ל",
+      "note": "Formes principales : אֲכַל = il a mangé (Berakhot 42a) ; אָכֵיל = il mange (Nedarim 62a) ; אָכְלִי = ils mangent (Berakhot 2a) ; לְמֵיכַל = manger, infinitif (Tamid 32b) ; אָכֵילְנָא = je mange / je mangerai selon le contexte (Shevouot 20a). Hébreu : לֶאֱכוֹל. קָא אָכְלִי = ils mangent. Le présent peut aussi exprimer une habitude ; il ne signifie pas nécessairement « en train de ».",
+      "source": "Berakhot 2a ; Nedarim 62a ; Berakhot 42a ; Tamid 32b ; Shevouot 20a",
+      "rtl": true
+    },
+    {
+      "id": "v10",
+      "category": "VOC",
+      "front": "ת־נ־י : תְּנָא · תָּנֵי · לִתְנֵי · לְמִיתְנֵי",
+      "back": "Enseigner, réciter une tradition",
+      "note": "תְּנָא = il a enseigné ; תָּנֵי = il enseigne ; לִתְנֵי = qu’il enseigne (forme de troisième personne à valeur injonctive) ; לְמִיתְנֵי = enseigner (infinitif). תַּנָּא, avec redoublement du noun, est aussi le nom du maître de la tradition. Ne pas confondre לִתְנֵי avec l’infinitif.",
+      "source": "Berakhot 2a ; formes pédagogiques de la racine תני",
+      "rtl": true
+    },
+    {
+      "id": "g07",
+      "category": "GRAM",
+      "front": "Participe masculin pluriel en ־ִי",
+      "back": "La terminaison ־ִי est fréquente au participe masculin pluriel babylonien",
+      "note": "Comparer אָכֵיל (il mange) → אָכְלִי (ils mangent), אָמְרִי (ils disent), יָדְעִי (ils savent), עָבְדִי (ils font). Le ־ִי correspond souvent au ־ִים de l’hébreu. Ce n’est pas une règle universelle pour toutes les formes verbales.",
+      "source": "Berakhot 2a ; exemples de morphologie araméenne",
       "rtl": false
     }
-  ]
+  ],
+  "archiveNote": "Fiches lexicales et grammaticales hors du parcours actif. Conservées pour référence et pour préserver les identifiants historiques."
 }
