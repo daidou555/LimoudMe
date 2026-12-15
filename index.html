@@ -56,7 +56,7 @@ async function showLibrary(){
   const rows=$('libraryRows'),status=$('libraryStatus'),crumbs=$('libraryCrumbs'),back=$('libraryBack');
   rows.replaceChildren();crumbs.replaceChildren();crumbs.hidden=true;back.hidden=true;status.textContent='Chargement…';
   let path=[];
-  try{if(location.hash)path=location.hash.replace(/^#\\/?/,'').split('/').filter(Boolean).map(decodeURIComponent)}catch(error){status.textContent='Chemin de dossier invalide.';return}
+  try{if(location.hash)path=location.hash.slice(1).split('/').filter(Boolean).map(decodeURIComponent)}catch(error){status.textContent='Chemin de dossier invalide.';return}
   const nested=path.length>0;
   $('portalIntro').hidden=nested;$('revisionPanel').hidden=nested;$('libraryIntro').hidden=nested;$('libraryTitle').textContent=nested?'Bibliothèque':'Étudier';
   try{
