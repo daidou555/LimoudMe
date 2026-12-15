@@ -430,7 +430,33 @@
               "translation": "Et la lina. Qu’il passe à Jérusalem toute la nuit qui suit le jour où il a apporté les Bikourim, car il est écrit (Deutéronome 16) : « Tu te tourneras au matin et tu retourneras à tes tentes. » Tous les départs ne doivent donc avoir lieu que le matin.",
               "explanation": "L’apport ne se termine pas simplement lorsque le panier est remis au Cohen. La lina prolonge la présence à Jérusalem jusqu’au lendemain matin. Le verset est interprété comme imposant cette attente avant de repartir."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Les quatre rites associés aux Bikourim, selon Bartenoura",
+            "headers": [
+              "Rite",
+              "Signification"
+            ],
+            "rows": [
+              [
+                "קָרְבָּן — Korban",
+                "Sacrifice de chelamim"
+              ],
+              [
+                "שִׁיר — Chir",
+                "Chant"
+              ],
+              [
+                "תְּנוּפָה — Tenoufa",
+                "Présentation avec balancement"
+              ],
+              [
+                "לִינָה — Lina",
+                "Nuit à Jérusalem jusqu’au matin"
+              ]
+            ]
+          }
         }
       ],
       "summary": [
