@@ -49,7 +49,13 @@
               "translation": "Et il a marcotté sur le terrain d’un particulier. Il a creusé une fosse, y a enfoui un rameau d’arbre, l’a recouvert de terre et en a fait ressortir l’extrémité dans le champ de son prochain ou dans le domaine public. De même, si la plantation se trouve sur le terrain d’autrui ou dans le domaine public et qu’il a fait ressortir le rameau dans son propre terrain, il n’apporte pas, comme il est expliqué ci-après, parce que toute la croissance ne provient pas de sa terre.",
               "explanation": "Le marcottage permet de faire prendre racine à une branche encore liée à l’arbre. Bartenoura explique pourquoi il ne suffit pas que les fruits soient récoltés dans son propre champ : il faut aussi considérer le terrain qui nourrit la plante. Le verset de la Michna suivante impose que toute cette croissance provienne de sa terre."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/bikourim/marcottage.svg",
+            "alt": "Une branche encore reliée à l’arbre traverse le sol et ressort sur un autre terrain. Dans les deux sens, pas d’apport de Bikourim.",
+            "caption": "Marcottage entre deux propriétés"
+          }
         },
         {
           "id": "p3",
@@ -71,7 +77,13 @@
               "translation": "Dans un tel cas, il apporte. Puisqu’il a l’autorisation d’agir ainsi, car il est permis d’aménager un espace sous le domaine public lorsqu’on ne cause aucun dommage au public, on peut lui appliquer le terme « ta terre ». Néanmoins, Rabbi Yehouda estime que, bien qu’il apporte, il ne récite pas. La halakha ne suit pas Rabbi Yehouda.",
               "explanation": "Rabbi Yehouda distingue la propriété du terrain du droit légitime de l’utiliser : ce dernier suffit, selon lui, pour apporter les fruits, mais pas pour prononcer la déclaration. Bartenoura précise ainsi une limite de l’avis de Rabbi Yehouda et indique que ce n’est pas l’avis retenu."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/bikourim/chemin.svg",
+            "alt": "Le rameau passe sous le chemin entre deux terrains du même propriétaire. Premier avis : pas d’apport ; Rabbi Yehouda : apport sans déclaration si le passage est autorisé. Le premier avis est retenu.",
+            "caption": "Deux jardins séparés par un chemin"
+          }
         }
       ],
       "summary": [
@@ -286,7 +298,38 @@
               "translation": "Parce qu’il ne peut pas dire « qu’Il a juré à nos pères de nous donner ». Ses ancêtres ne sont pas issus d’Israël, et les convertis n’ont pas reçu de part dans la terre. Mais le Rambam a écrit que la halakha ne suit pas cette Michna : le converti apporte et récite, et il peut dire « à nos pères pour nous donner », parce que la terre a été donnée à Abraham, qui est le père des convertis comme d’Israël. Il est écrit (Genèse 17) : « Car Je t’ai établi père d’une multitude de nations » ; et nous en déduisons (Berakhot 13a) : auparavant tu étais le père d’Aram, maintenant tu es le père du monde entier. De même, lorsqu’il prie, seul ou à la synagogue, il dit « Dieu de nos pères », même si sa mère n’est pas issue d’Israël.",
               "explanation": "Il faut absolument séparer deux positions. La Michna raisonne sur le partage ancestral du pays ; le Rambam, cité par Bartenoura, rattache la promesse à Abraham, père spirituel des convertis. Cette différence change à la fois la récitation des Bikourim et la formule de la prière. Ce n’est donc pas une simple exception de vocabulaire, mais une autre compréhension de l’appartenance à l’alliance."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Converti : deux lectures de la promesse à nos pères",
+            "headers": [
+              "Situation",
+              "Avis de la Michna",
+              "Rambam cité"
+            ],
+            "rows": [
+              [
+                "Apport",
+                "Oui",
+                "Oui"
+              ],
+              [
+                "Déclaration",
+                "Non (sauf mère issue d’Israël)",
+                "Oui"
+              ],
+              [
+                "Prière seul",
+                "Dieu des pères d’Israël",
+                "Dieu de nos pères"
+              ],
+              [
+                "Prière publique",
+                "Dieu de vos pères",
+                "Dieu de nos pères"
+              ]
+            ]
+          }
         }
       ],
       "summary": [
@@ -454,7 +497,25 @@
               "translation": "Rabbi Yehouda dit : il apporte et récite. Puisque la terre subsiste, il ne tient pas compte de l’arbre. La halakha ne suit pas Rabbi Yehouda.",
               "explanation": "Le désaccord concerne la condition de récitation : pour Rabbi Yehouda, la permanence du terrain suffit même si l’arbre ou sa source a disparu. Le premier avis prend également en considération cette disparition."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Source tarie ou arbre coupé : moment du changement",
+            "headers": [
+              "Moment du défaut",
+              "Premier avis retenu"
+            ],
+            "rows": [
+              [
+                "Avant la séparation",
+                "Apporte sans réciter"
+              ],
+              [
+                "Après la séparation",
+                "Les fruits doivent pourrir"
+              ]
+            ]
+          }
         },
         {
           "id": "p3",
@@ -476,7 +537,13 @@
               "translation": "Rabbi Yehouda dit : il apporte et récite. Car il n’interprète pas « tu te réjouiras » comme exigeant un temps de joie. La halakha ne suit pas Rabbi Yehouda.",
               "explanation": "Cet avis ne conteste pas l’existence de la période d’apport, mais le fait que la récitation soit limitée à la saison de joie. La Michna nomme ici Rabbi Yehouda ben Beteira ; le commentaire abrège son nom."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/bikourim/calendrier.svg",
+            "alt": "De Chavouot à Soukkot : apport et déclaration. De Soukkot à Hanouka : apport seul. À partir de Hanouka : plus d’apport. Selon l’avis retenu par Bartenoura.",
+            "caption": "Les trois périodes des Bikourim"
+          }
         }
       ],
       "summary": [
@@ -544,7 +611,28 @@
               "translation": "Rabbi Yehouda dit : même de la même espèce, il apporte et récite. Car ce que nous avons dit, qu’on déclare une fois et non deux fois, concerne une seule personne ; mais pour deux personnes, l’une déclare et l’autre déclare à nouveau. La halakha ne suit pas Rabbi Yehouda.",
               "explanation": "Rabbi Yehouda interprète la limitation comme personnelle : le vendeur et l’acheteur étant deux personnes différentes, chacun pourrait faire sa déclaration. Cela prépare la Michna 9, où il reconnaît néanmoins qu’une même personne ne la répète pas."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Le second propriétaire, après un premier apport du vendeur",
+            "headers": [
+              "Espèce",
+              "Premier avis retenu",
+              "Rabbi Yehouda"
+            ],
+            "rows": [
+              [
+                "Même espèce",
+                "N’apporte pas",
+                "Apporte et récite"
+              ],
+              [
+                "Autre espèce",
+                "Apporte et récite",
+                "Apporte et récite"
+              ]
+            ]
+          }
         }
       ],
       "summary": [
@@ -623,7 +711,25 @@
               "translation": "S’ils sont devenus impurs dans la cour, il vide le panier et ne récite pas. Telle est la lecture du texte : il secoue et vide le panier de ses fruits puisqu’ils sont devenus impurs, et le panier est donné aux Cohanim, comme il est écrit (Deutéronome 26) : « Le Cohen prendra le panier de ta main ». Parfois, le Cohen ne prend que le panier. Il n’est pas tenu d’apporter d’autres Bikourim à leur place, car une fois arrivés au mont du Temple, il n’en est plus responsable.",
               "explanation": "Il faut distinguer le sort des fruits, celui du panier et l’obligation du propriétaire. Les fruits sont devenus impropres, le panier peut néanmoins être remis au Cohen, et le propriétaire n’a pas à recommencer l’apport. La raison est le seuil de responsabilité atteint au mont du Temple, précisé dans la Michna suivante."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Responsabilité et lieu de l’incident",
+            "headers": [
+              "Situation",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Perte ou impureté avant le mont du Temple",
+                "Remplacer les fruits, sans réciter"
+              ],
+              [
+                "Impureté dans la cour du Temple",
+                "Vider les fruits ; panier au Cohen ; pas de remplacement ni de récitation"
+              ]
+            ]
+          }
         }
       ],
       "summary": [
@@ -815,7 +921,28 @@
               "translation": "Il apporte et récite. Car sans précision il acquiert le terrain situé sous eux et autour d’eux. Mais avec moins de trois arbres, sans précision, il n’acquiert pas le terrain. Rabbi Meïr conteste et dit que même pour deux arbres il acquiert le terrain. La halakha ne suit pas Rabbi Meïr.",
               "explanation": "La règle de trois arbres explique la distinction avec les deux arbres de la Michna 6. Bartenoura présente ici le principe de propriété implicite ; la déclaration des Bikourim en dépend. Il ne faut pas confondre l’achat des arbres eux-mêmes avec celui de la terre."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Vente d’arbres sans précision sur le sol",
+            "headers": [
+              "Nombre",
+              "Premier avis retenu",
+              "Rabbi Meïr"
+            ],
+            "rows": [
+              [
+                "Deux",
+                "Apport sans déclaration (doute sur le sol)",
+                "Apport et déclaration"
+              ],
+              [
+                "Trois",
+                "Apport et déclaration",
+                "Apport et déclaration"
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
