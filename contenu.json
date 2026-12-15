@@ -199,6 +199,87 @@
       "note": "Le contexte fournit l’idée d’un enseignement antérieur, implicite dans la phrase.",
       "source": "Rachi, תנא היכא קאי",
       "rtl": true
+    },
+    {
+      "id": "v07",
+      "category": "VOC",
+      "front": "אֵימַת",
+      "back": "Quand ? À quel moment ?",
+      "note": "Équivalent hébreu : מָתַי. À distinguer de מֵאֵימָתַי = depuis quand / à partir de quand. Exemple : אֵימַת קָא אָכְלִי ? Quand mangent-ils ?",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "v08",
+      "category": "VOC",
+      "front": "א־כ־ל : אֲכַל · אָכֵיל · אָכְלִי · לְמֵיכַל",
+      "back": "Manger — racine א־כ־ל",
+      "note": "Formes principales : אֲכַל = il a mangé (Berakhot 42a) ; אָכֵיל = il mange (Nedarim 62a) ; אָכְלִי = ils mangent (Berakhot 2a) ; לְמֵיכַל = manger, infinitif (Tamid 32b) ; אָכֵילְנָא = je mange / je mangerai selon le contexte (Shevouot 20a). Hébreu : לֶאֱכוֹל. קָא אָכְלִי = ils mangent. Le présent peut aussi exprimer une habitude ; il ne signifie pas nécessairement « en train de ».",
+      "source": "Berakhot 2a ; Nedarim 62a ; Berakhot 42a ; Tamid 32b ; Shevouot 20a",
+      "rtl": true
+    },
+    {
+      "id": "v09",
+      "category": "VOC",
+      "front": "מִשְּׁעַת",
+      "back": "À partir du moment de…",
+      "note": "מִן (à partir de) + שְׁעַת (moment de, état construit de שָׁעָה). Exemple : מִשְּׁעַת צֵאת הַכּוֹכָבִים = à partir de la sortie des étoiles.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "v10",
+      "category": "VOC",
+      "front": "ת־נ־י : תְּנָא · תָּנֵי · לִתְנֵי · לְמִיתְנֵי",
+      "back": "Enseigner, réciter une tradition",
+      "note": "תְּנָא = il a enseigné ; תָּנֵי = il enseigne ; לִתְנֵי = qu’il enseigne (forme de troisième personne à valeur injonctive) ; לְמִיתְנֵי = enseigner (infinitif). תַּנָּא, avec redoublement du noun, est aussi le nom du maître de la tradition. Ne pas confondre לִתְנֵי avec l’infinitif.",
+      "source": "Berakhot 2a ; formes pédagogiques de la racine תני",
+      "rtl": true
+    },
+    {
+      "id": "g06",
+      "category": "GRAM",
+      "front": "קָא + participe",
+      "back": "Particule verbale de mise en relief ou d’aspect imperfectif",
+      "note": "קָא précède un participe ; elle peut signaler une action en cours ou une activité habituelle dans son contexte, sans traduction autonome obligatoire. Exemples : קָא אָכֵיל = il mange ; קָא אָכְלִי = ils mangent ; קָא סָלִיק = il monte / vient ; קָא תָנֵי (קָתָנֵי) = il enseigne. Elle ne marque pas le pluriel et ne suffit pas à fixer le temps de traduction.",
+      "source": "Berakhot 2a ; Rachi, היכא קאי ; Nedarim 62a",
+      "rtl": true
+    },
+    {
+      "id": "g07",
+      "category": "GRAM",
+      "front": "Participe masculin pluriel en ־ִי",
+      "back": "La terminaison ־ִי est fréquente au participe masculin pluriel babylonien",
+      "note": "Comparer אָכֵיל (il mange) → אָכְלִי (ils mangent), אָמְרִי (ils disent), יָדְעִי (ils savent), עָבְדִי (ils font). Le ־ִי correspond souvent au ־ִים de l’hébreu. Ce n’est pas une règle universelle pour toutes les formes verbales.",
+      "source": "Berakhot 2a ; exemples de morphologie araméenne",
+      "rtl": false
+    },
+    {
+      "id": "e07",
+      "category": "EXPR",
+      "front": "מִכְּדִי",
+      "back": "Or, étant donné que, puisque…",
+      "note": "Introduit un fait admis ou une question préparatoire dont la réponse est connue, afin de construire un raisonnement, souvent une objection. Ne pas traduire mécaniquement par « puisque » si la proposition suivante est interrogative.",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "s06",
+      "category": "SYNT",
+      "front": "כֹּהֲנִים אֵימַת קָא אָכְלִי תְּרוּמָה?",
+      "back": "Quand les Cohanim mangent-ils la Térouma ?",
+      "note": "Structure : sujet כֹּהֲנִים + interrogatif אֵימַת + particule קָא + participe masculin pluriel אָכְלִי + complément תְּרוּמָה. Le sujet peut être placé avant le mot interrogatif. Hébreu : הַכֹּהֲנִים, מָתַי הֵם אוֹכְלִים תְּרוּמָה ?",
+      "source": "Berakhot 2a",
+      "rtl": true
+    },
+    {
+      "id": "s07",
+      "category": "SYNT",
+      "front": "מִכְּדִי + question + réponse connue + objection",
+      "back": "Construction d’une objection à partir d’un fait admis",
+      "note": "Exemple : מִכְּדִי כֹּהֲנִים אֵימַת קָא אָכְלִי תְּרוּמָה ? — מִשְּׁעַת צֵאת הַכּוֹכָבִים, לִתְנֵי מִשְּׁעַת צֵאת הַכּוֹכָבִים ! La question prépare le fait admis ; la réponse sert de prémisse ; לִתְנֵי introduit la formulation alternative proposée. La carte porte sur le mécanisme de lecture, pas sur la mémorisation de la halakha.",
+      "source": "Berakhot 2a",
+      "rtl": false
     }
   ]
 }
