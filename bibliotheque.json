@@ -84,6 +84,46 @@
           ]
         }
       ]
+    },
+    {
+      "id": "halakha",
+      "label": "Halakha",
+      "hebrew": "הלכה",
+      "description": "Étude des lois juives",
+      "children": [
+        {
+          "id": "yalkout-yossef",
+          "label": "Yalkout Yossef",
+          "hebrew": "ילקוט יוסף",
+          "children": [
+            {
+              "id": "orah-haim",
+              "label": "Ora’h Haïm",
+              "hebrew": "אורח חיים",
+              "children": [
+                {
+                  "id": "hanhagat-haboker",
+                  "label": "Conduite du matin",
+                  "hebrew": "הנהגת הבוקר",
+                  "children": [
+                    {
+                      "id": "1",
+                      "label": "Siman 1 — Lois du lever matinal",
+                      "hebrew": "הלכות השכמת הבוקר",
+                      "courses": [
+                        {
+                          "id": "yalkout-yossef-oc-1",
+                          "file": "etude/halakha/yalkout-yossef/orah-haim/hanhagat-haboker/1.json"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

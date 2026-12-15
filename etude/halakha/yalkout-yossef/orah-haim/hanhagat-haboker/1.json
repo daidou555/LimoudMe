@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "domain": "Halakha",
+  "localImport": true,
+  "commentary": "Explications de Limoud Me",
+  "tractate": {
+    "id": "yalkout-yossef",
+    "name": "Yalkout Yossef — Ora’h Haïm",
+    "hebrew": "ילקוט יוסף — אורח חיים"
+  },
+  "chapter": {
+    "id": "1",
+    "name": "Siman 1 — הלכות השכמת הבוקר"
+  },
+  "catalogNote": "Fiches de révision originales, non substitutives au texte de référence. Le texte intégral et sa traduction suivie peuvent être importés pour l’étude personnelle ; ils restent dans ce navigateur.",
+  "units": [
+    {
+      "id": "yalkout-yossef-oc-1-1",
+      "name": "Halakha 1 — א — Les quatre qualités du service divin",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Les quatre qualités du service divin",
+          "text": "",
+          "translation": [
+            "Lire Pirkei Avot 5,20, puis le premier paragraphe du siman. Repérer les quatre images et leurs applications."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Le courage face aux moqueries",
+          "text": "",
+          "translation": [
+            "Exemple : conserver une pratique religieuse malgré une remarque désobligeante, tout en restant respectueux."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "La maîtrise du regard",
+          "text": "",
+          "translation": [
+            "Réfléchir à la façon dont on peut éviter une tentation avant qu’elle ne s’installe."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Courir vers le bien",
+          "text": "",
+          "translation": [
+            "Choisir une bonne action à accomplir sans la remettre au lendemain."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "La force du cœur",
+          "text": "",
+          "translation": [
+            "Identifier une résistance personnelle à surmonter plutôt que chercher à dominer autrui."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p6",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Prendre l’initiative le matin",
+          "text": "",
+          "translation": [
+            "Préparer la veille les affaires nécessaires à la prière."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p7",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Respecter les heures limites",
+          "text": "",
+          "translation": [
+            "Consulter les horaires halakhiques locaux du Chema et de la prière ; ne pas les confondre."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p8",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Le combat intérieur",
+          "text": "",
+          "translation": [
+            "Se demander quelle petite décision du matin permet de progresser dans la maîtrise de soi."
+          ],
+          "explanation": "",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "Les qualités évoquées dans Avot orientent les choix quotidiens.",
+        "La préparation du matin aide à respecter les échéances religieuses."
+      ],
+      "quiz": [
+        {
+          "prompt": "Que représente le lion ?",
+          "options": [
+            "La maîtrise de soi",
+            "La richesse",
+            "La vitesse"
+          ],
+          "correct": 0,
+          "feedback": "La force est avant tout intérieure."
+        },
+        {
+          "prompt": "Quels horaires faut-il distinguer ?",
+          "options": [
+            "Les repas",
+            "Le Chema et la prière",
+            "Les loisirs"
+          ],
+          "correct": 1,
+          "feedback": "Il existe deux échéances."
+        },
+        {
+          "prompt": "Quelle attitude adopter face aux moqueries ?",
+          "options": [
+            "Se venger",
+            "Renoncer systématiquement",
+            "Rester fidèle à la mitsva avec respect"
+          ],
+          "correct": 2,
+          "feedback": "Le courage n’exige pas l’agressivité."
+        }
+      ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-2",
+      "name": "Halakha 2 — ב — La véritable Zerizout",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Faire de la diligence une habitude",
+          "text": "",
+          "translation": [
+            "Fixer une routine stable autour d’une mitsva."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Une course qui ne suffit pas",
+          "text": "",
+          "translation": [
+            "Comparer le comportement d’une personne bien préparée et celui d’une personne qui doit rattraper un retard."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "L’origine de la précipitation",
+          "text": "",
+          "translation": [
+            "Identifier ce qui, dans la préparation du matin, aurait pu éviter l’urgence."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "La priorité à la prière et à la Torah",
+          "text": "",
+          "translation": [
+            "Prévoir des créneaux d’étude et de prière compatibles avec le repos nécessaire."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Repère pédagogique — Limoud Me",
+          "title": "Ce qui demeure",
+          "text": "",
+          "translation": [
+            "Réfléchir à l’équilibre entre les obligations matérielles et les engagements spirituels."
+          ],
+          "explanation": "",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "La diligence se prépare avant l’action.",
+        "Organiser sa journée permet de préserver la place des mitsvot."
+      ],
+      "quiz": [
+        {
+          "prompt": "Que favorise la diligence ?",
+          "options": [
+            "Le retard",
+            "L’anticipation",
+            "La compétition"
+          ],
+          "correct": 1,
+          "feedback": "L’organisation est une composante de la diligence."
+        },
+        {
+          "prompt": "Quelles activités préserver ?",
+          "options": [
+            "Les achats",
+            "Les distractions",
+            "La prière et la Torah"
+          ],
+          "correct": 2,
+          "feedback": "Prévoir leur place dans la journée."
+        },
+        {
+          "prompt": "Que doit devenir la diligence ?",
+          "options": [
+            "Une habitude",
+            "Une exception",
+            "Une urgence"
+          ],
+          "correct": 0,
+          "feedback": "Elle se cultive quotidiennement."
+        }
+      ]
+    }
+  ],
+  "chapterSummary": [
+    "Halakha 1 : travailler la maîtrise de soi.",
+    "Halakha 2 : cultiver l’anticipation."
+  ],
+  "sources": [
+    {
+      "name": "Yalkout Yossef — Siman 1, texte de référence (édition citée 5764, p. 57 et 62)",
+      "url": "https://www.yalkut.info/2020/07/12/סימן-א-הלכות-השכמת-הבוקר/"
+    },
+    {
+      "name": "Pirkei Avot 5,20",
+      "url": "https://www.sefaria.org/Pirkei_Avot.5.20"
+    }
+  ]
+}
