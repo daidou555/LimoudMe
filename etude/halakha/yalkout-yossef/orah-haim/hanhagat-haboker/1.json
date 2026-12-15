@@ -1,7 +1,6 @@
 {
   "version": 1,
   "domain": "Halakha",
-  "localImport": true,
   "commentary": "Explications de Limoud Me",
   "tractate": {
     "id": "yalkout-yossef",
@@ -12,7 +11,7 @@
     "id": "1",
     "name": "Siman 1 — הלכות השכמת הבוקר"
   },
-  "catalogNote": "Fiches de révision originales, non substitutives au texte de référence. Le texte intégral et sa traduction suivie peuvent être importés pour l’étude personnelle ; ils restent dans ce navigateur.",
+  "catalogNote": "Rav Its’hak Yossef, Kitzour Yalkout Yossef, Ora’h Haïm, siman 1. Texte hébreu du lecteur, normalisé et segmenté ; édition numérique de référence Torat Emet (תורת אמת). Traductions et explications originales de Limoud Me. Contenu non commercial, CC BY-NC-SA 2.5.",
   "units": [
     {
       "id": "yalkout-yossef-oc-1-1",
@@ -20,90 +19,90 @@
       "passages": [
         {
           "id": "p1",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Les quatre qualités du service divin",
-          "text": "",
+          "text": "שָׁנִינוּ בְּמַסֶּכֶת אָבוֹת׃ \"יְהוּדָה בֶן־תֵּימָא אוֹמֵר׃ הֱוֵי עַז כַּנָּמֵר, וְקַל כַּנֶּשֶׁר, וְרָץ כַּצְּבִי, וְגִבּוֹר כָּאֲרִי, לַעֲשׂוֹת רְצוֹן אָבִיךָ שֶׁבַּשָּׁמַיִם\". וְלָמְדוּ מִכָּאן אַרְבָּעָה דְבָרִים בַּעֲבוֹדַת הַבּוֹרֵא׃",
           "translation": [
-            "Lire Pirkei Avot 5,20, puis le premier paragraphe du siman. Repérer les quatre images et leurs applications."
+            "Nous avons appris dans le traité Avot : « Yehouda ben Tema dit : sois audacieux comme le léopard, léger comme l’aigle, rapide comme la gazelle et fort comme le lion, pour accomplir la volonté de ton Père qui est aux Cieux. » On en a déduit quatre principes dans le service du Créateur."
           ],
-          "explanation": "",
+          "explanation": "La Michna de Pirkei Avot 5,20 présente quatre qualités à mettre au service d’Hachem.",
           "rashi": []
         },
         {
           "id": "p2",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Le courage face aux moqueries",
-          "text": "",
+          "text": "\"הֱוֵי עַז כַּנָּמֵר\", כִּי כַּאֲשֶׁר יַעֲשֶׂה אָדָם מִצְוָה לֹא יִתְבַּיֵּשׁ מִפְּנֵי הַמַּלְעִיגִים עָלָיו.",
           "translation": [
-            "Exemple : conserver une pratique religieuse malgré une remarque désobligeante, tout en restant respectueux."
+            "« Sois audacieux comme le léopard » : lorsqu’une personne accomplit une mitsva, qu’elle n’ait pas honte devant ceux qui se moquent d’elle."
           ],
-          "explanation": "",
+          "explanation": "Le courage demandé concerne la fidélité à la mitsva, non l’agressivité envers autrui.",
           "rashi": []
         },
         {
           "id": "p3",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "La maîtrise du regard",
-          "text": "",
+          "text": "\"וְקַל כַּנֶּשֶׁר\", לְמַהֵר לַעֲצֹם עֵינָיו מֵרְאוֹת בְּרַע, כִּי רְאִיַּת הָעֵינַיִם הִיא תְּחִלַּת הָעֲבֵרָה.",
           "translation": [
-            "Réfléchir à la façon dont on peut éviter une tentation avant qu’elle ne s’installe."
+            "« Et léger comme l’aigle » : s’empresser de fermer les yeux pour ne pas regarder le mal, car le regard des yeux est le commencement de la transgression."
           ],
-          "explanation": "",
+          "explanation": "L’idée est d’intervenir dès le début de la tentation plutôt que d’attendre qu’elle se renforce.",
           "rashi": []
         },
         {
           "id": "p4",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Courir vers le bien",
-          "text": "",
+          "text": "\"וְרָץ כַּצְּבִי\", שֶׁהָרַגְלַיִם יָרוּצוּ לְדָבָר טוֹב.",
           "translation": [
-            "Choisir une bonne action à accomplir sans la remettre au lendemain."
+            "« Et rapide comme la gazelle » : que les jambes courent vers une bonne action."
           ],
-          "explanation": "",
+          "explanation": "Cette image évoque l’empressement concret à accomplir une mitsva.",
           "rashi": []
         },
         {
           "id": "p5",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "La force du cœur",
-          "text": "",
+          "text": "\"וְגִבּוֹר כָּאֲרִי\", זוֹ גְּבוּרַת הַלֵּב לְנַצֵּחַ הַיֵּצֶר.",
           "translation": [
-            "Identifier une résistance personnelle à surmonter plutôt que chercher à dominer autrui."
+            "« Et fort comme le lion » : c’est la force du cœur qui permet de vaincre le penchant."
           ],
-          "explanation": "",
+          "explanation": "Le Yetser désigne ici l’inclination qui détourne du service divin.",
           "rashi": []
         },
         {
           "id": "p6",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Prendre l’initiative le matin",
-          "text": "",
+          "text": "וְלָכֵן יִתְגַּבֵּר כָּאֲרִי לַעֲמֹד בַּבֹּקֶר לַעֲבוֹדַת בּוֹרְאוֹ, שֶׁיְּהֵא הוּא מְעוֹרֵר הַשַּׁחַר.",
           "translation": [
-            "Préparer la veille les affaires nécessaires à la prière."
+            "C’est pourquoi il se montrera fort comme un lion pour se lever le matin au service de son Créateur, de telle sorte que ce soit lui qui réveille l’aurore."
           ],
-          "explanation": "",
+          "explanation": "L’image de l’aurore exprime une attitude d’initiative.",
           "rashi": []
         },
         {
           "id": "p7",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Respecter les heures limites",
-          "text": "",
+          "text": "וְעַל כָּל־פָּנִים לֹא יְאַחֵר זְמַן תְּפִלָּה וּקְרִיאַת שְׁמַע.",
           "translation": [
-            "Consulter les horaires halakhiques locaux du Chema et de la prière ; ne pas les confondre."
+            "Dans tous les cas, il ne dépassera pas le temps prescrit pour la prière et la récitation du Chema."
           ],
-          "explanation": "",
+          "explanation": "Il faut distinguer l’idéal du lever matinal et le respect des deux échéances halakhiques, qui ne sont pas identiques.",
           "rashi": []
         },
         {
           "id": "p8",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Le combat intérieur",
-          "text": "",
+          "text": "[וְעִקַּר הַגְּבוּרָה הוּא בַּלֵּב, לְהִתְגַּבֵּר עַל יִצְרוֹ לְנַצְּחוֹ, כְּגִבּוֹר הַמִּתְגַּבֵּר עַל שׂוֹנְאוֹ לְנַצְּחוֹ וּלְהַפִּילוֹ לָאָרֶץ. וְכָךְ צָרִיךְ כָּל־אָדָם לְהִתְגַּבֵּר עַל יִצְרוֹ כָּאֲרִי לָקוּם מִשְּׁנָתוֹ לַעֲבוֹדַת בּוֹרְאוֹ]. [ילקו״י הלכות השכמת הבוקר, מהדורת תשס״ד, עמוד נז. וילקו״י שארית יוסף חלק א׳ עמוד א׳].",
           "translation": [
-            "Se demander quelle petite décision du matin permet de progresser dans la maîtrise de soi."
+            "[L’essentiel de la force réside dans le cœur, pour maîtriser son penchant et le vaincre, comme un guerrier qui prend le dessus sur son ennemi afin de le vaincre et de le jeter à terre. Ainsi, chaque personne doit dominer son penchant comme un lion pour se lever de son sommeil au service de son Créateur.] [Yalkout Yossef, lois du lever matinal, édition 5764, p. 57 ; Chéérit Yossef, tome I, p. 1.]"
           ],
-          "explanation": "",
+          "explanation": "La comparaison guerrière décrit la lutte contre sa propre résistance, et non contre une autre personne.",
           "rashi": []
         }
       ],
@@ -150,57 +149,57 @@
       "passages": [
         {
           "id": "p1",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Faire de la diligence une habitude",
-          "text": "",
+          "text": "צָרִיךְ הָאָדָם שֶׁיִּהְיֶה אֶצְלוֹ בְּטֶבַע וְהֶרְגֵּל תְּמִידִי לָרוּץ לִדְבַר מִצְוָה.",
           "translation": [
-            "Fixer une routine stable autour d’une mitsva."
+            "L’homme doit faire en sorte que courir vers une mitsva devienne chez lui une disposition naturelle et une habitude constante."
           ],
-          "explanation": "",
+          "explanation": "La זריזות (zerizout) se cultive par la répétition ; elle n’est pas une simple réaction à une urgence.",
           "rashi": []
         },
         {
           "id": "p2",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Une course qui ne suffit pas",
-          "text": "",
+          "text": "וְיֵשׁ הַמְאַחֲרִים בִּשְׁנָתָם, וּמִתְעַכְּבִים בְּבֵיתָם, וְאַחַר־כָּךְ רָצִים לְבֵית־הַכְּנֶסֶת, וְאֵין זוֹ מִדַּת הַזְּרִיזוּת,",
           "translation": [
-            "Comparer le comportement d’une personne bien préparée et celui d’une personne qui doit rattraper un retard."
+            "Certains tardent à se lever, s’attardent chez eux, puis courent à la synagogue ; ce n’est pas là la qualité de diligence."
           ],
           "explanation": "",
           "rashi": []
         },
         {
           "id": "p3",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "L’origine de la précipitation",
-          "text": "",
+          "text": "דְּאַף שֶׁרוֹאִים אוֹתָם רָצִים וּמִזְדָּרְזִים, זֶה מִפְּנֵי שֶׁאֵחֲרוּ לְהַשְׁכִּים קוּם, וְלָכֵן רָצִים לְהַסְפִּיק לְהַגִּיעַ לַתְּפִלָּה בְּבֵית־הַכְּנֶסֶת.",
           "translation": [
-            "Identifier ce qui, dans la préparation du matin, aurait pu éviter l’urgence."
+            "Car, bien qu’on les voie courir et se hâter, c’est parce qu’ils ont tardé à se lever ; ils courent donc pour réussir à arriver à temps à la prière à la synagogue."
           ],
-          "explanation": "",
+          "explanation": "Deux personnes peuvent courir vers la même mitsva pour des motifs différents. La préparation en amont distingue ici la diligence de l’urgence.",
           "rashi": []
         },
         {
           "id": "p4",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "La priorité à la prière et à la Torah",
-          "text": "",
+          "text": "וּלְעוֹלָם יְהֵא אָדָם זָרִיז לַתְּפִלָּה וְלַתּוֹרָה, וְאַל יִמָּשֵׁךְ אַחַר הַשֵּׁנָה וְהַתַּעֲנוּגוֹת,",
           "translation": [
-            "Prévoir des créneaux d’étude et de prière compatibles avec le repos nécessaire."
+            "Que l’homme soit toujours diligent pour la prière et la Torah, et qu’il ne se laisse pas entraîner par le sommeil et les plaisirs."
           ],
-          "explanation": "",
+          "explanation": "Il ne s’agit pas de supprimer le repos nécessaire, mais de ne pas laisser les habitudes de confort écarter ses obligations.",
           "rashi": []
         },
         {
           "id": "p5",
-          "kind": "Repère pédagogique — Limoud Me",
+          "kind": "Yalkout Yossef — texte original",
           "title": "Ce qui demeure",
-          "text": "",
+          "text": "וְאַל יְפַתֵּהוּ יִצְרוֹ לְהִתְרַשֵּׁל בִּגְלַל עָשְׁרוֹ וּנְכָסָיו, שֶׁהַכֹּל חוֹלֵף וְאָבֵד, וְאִלּוּ תּוֹרָה וּשְׂכָרָהּ עוֹמְדִים לָעַד. [ילקו״י הלכות השכמת הבוקר עמ׳ סב. וְשָׁם בְּעִנְיַן הַזְּרִיזוּת לְקִיּוּם הַמִּצְוֹת].",
           "translation": [
-            "Réfléchir à l’équilibre entre les obligations matérielles et les engagements spirituels."
+            "Que son penchant ne le séduise pas en l’incitant à se relâcher à cause de sa richesse et de ses biens, car tout passe et disparaît, tandis que la Torah et sa récompense demeurent à jamais. [Yalkout Yossef, lois du lever matinal, p. 62, voir également le développement sur l’empressement dans l’accomplissement des mitsvot.]"
           ],
-          "explanation": "",
+          "explanation": "L’argument oppose la valeur durable de l’étude à la fragilité des possessions matérielles.",
           "rashi": []
         }
       ],
@@ -248,12 +247,26 @@
   ],
   "sources": [
     {
-      "name": "Yalkout Yossef — Siman 1, texte de référence (édition citée 5764, p. 57 et 62)",
-      "url": "https://www.yalkut.info/2020/07/12/סימן-א-הלכות-השכמת-הבוקר/"
+      "name": "Rav Its’hak Yossef — Kitzour Yalkout Yossef, Torat Emet (תורת אמת)",
+      "url": "https://www.toratemetfreeware.com/online/f_01355_part_2.html"
+    },
+    {
+      "name": "Torat Emet — conditions de redistribution",
+      "url": "https://www.toratemetfreeware.com/contents/copyrights2.html"
+    },
+    {
+      "name": "Licence CC BY-NC-SA 2.5 — texte, traduction et adaptation de ce chapitre",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/2.5/"
     },
     {
       "name": "Pirkei Avot 5,20",
       "url": "https://www.sefaria.org/Pirkei_Avot.5.20"
     }
-  ]
+  ],
+  "license": {
+    "id": "CC-BY-NC-SA-2.5",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Rav Its’hak Yossef — קיצור ש״ע ילקוט יוסף ; מאגר תורת אמת ; traduction et segmentation Limoud Me",
+    "modifications": "Vocalisation fournie par le lecteur, normalisation typographique, découpage, traduction et explications françaises."
+  }
 }
