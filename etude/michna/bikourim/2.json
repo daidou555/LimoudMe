@@ -42,7 +42,29 @@
               "translation": "Et ils sont interdits aux non-Cohanim. Cette précision semble enseignée inutilement : puisqu’ils entraînent la mort et le cinquième, il est évident qu’ils sont interdits aux non-Cohanim. Mais selon Rabbi Yoḥanan, qui dit qu’une quantité inférieure au seuil est interdite par la Torah, nous pouvons expliquer que l’interdiction aux non-Cohanim vise cette quantité inférieure au seuil, interdite par la Torah mais n’entraînant ni mort ni cinquième.",
               "explanation": "Le commentaire repère une apparente redondance. Il distingue le principe de l’interdiction du seuil à partir duquel une sanction est applicable. Selon l’explication proposée au nom de Rabbi Yoḥanan, une petite quantité reste interdite même si les sanctions mentionnées précédemment ne s’appliquent pas."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Consommation par un non-Cohen : interdiction et sanctions",
+            "headers": [
+              "Cas",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Volontaire, seuil atteint",
+                "Mort par le Ciel"
+              ],
+              [
+                "Involontaire, seuil atteint",
+                "Principal au propriétaire + cinquième à un Cohen"
+              ],
+              [
+                "Quantité sous le seuil",
+                "Interdite, mais ni mort ni cinquième selon l’explication de Rabbi Yoḥanan"
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
@@ -213,7 +235,25 @@
               "translation": "De les manger à Jérusalem. C’est-à-dire : si le Maasser chéni ou les Bikourim se sont mélangés alors qu’ils sont à Jérusalem, ils rendent leur mélange interdit en toute quantité à la consommation en tant que produits profanes, parce qu’il s’agit d’une chose qui a un moyen de devenir permise, puisqu’on peut manger tout le mélange à son emplacement. Mais s’ils se sont mélangés aux produits profanes hors de Jérusalem, ils ne rendent pas le mélange interdit en toute quantité, car, étant donné l’effort nécessaire pour les faire monter, cela n’est pas appelé une chose qui a un moyen de devenir permise.",
               "explanation": "Le principe davar chéyech lo matirin évite de recourir à l’annulation lorsque le mélange peut être consommé selon les règles de son statut. À Jérusalem, ce moyen est disponible sur place : pour les Bikourim, par les Cohanim habilités ; pour le Maasser, selon ses propres conditions. Hors de Jérusalem, Bartenoura tient compte de l’effort de transport. La différence de lieu résout l’apparente contradiction avec la Michna précédente."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Le lieu du mélange change la règle",
+            "headers": [
+              "Lieu du mélange",
+              "Maasser chéni ou Bikourim"
+            ],
+            "rows": [
+              [
+                "À Jérusalem",
+                "Même une quantité infime conserve les restrictions du mélange"
+              ],
+              [
+                "Hors de Jérusalem",
+                "Pas d’interdiction en toute quantité selon ce principe : l’acheminement exige un effort"
+              ]
+            ]
+          }
         },
         {
           "id": "p4",
@@ -245,7 +285,29 @@
               "translation": "Ce qui n’est pas le cas de la Térouma. Car toutes ces règles ne s’appliquent pas à la Térouma.",
               "explanation": "La phrase clôt la comparaison. Elle renvoie précisément aux règles énumérées dans cette Michna, notamment l’apport à Jérusalem et le régime particulier des mélanges. Elle ne signifie pas que la Térouma est dépourvue de restrictions ; ses propres règles viennent d’être exposées dans la Michna précédente."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Restrictions du mélange et des pousses à Jérusalem",
+            "headers": [
+              "Produit",
+              "Restriction liée au destinataire"
+            ],
+            "rows": [
+              [
+                "Bikourim",
+                "Interdit aux non-Cohanim"
+              ],
+              [
+                "Maasser chéni",
+                "Interdit aux animaux"
+              ],
+              [
+                "Pousses selon Rabbi Chimon",
+                "Permises ; il reconnaît néanmoins la règle du mélange initial"
+              ]
+            ]
+          }
         }
       ],
       "summary": [
@@ -319,7 +381,33 @@
               "translation": "Et ils s’appliquent à tous les fruits. D’après les Sages ; les Bikourim ne sont apportés que des sept espèces.",
               "explanation": "Il faut tenir compte du niveau de l’obligation : Bartenoura précise ici que l’extension à tous les fruits est rabbinique. Les Bikourim restent réservés aux sept espèces par lesquelles la terre d’Israël est louée, conformément au chapitre 1."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Effets du prélèvement sur la récolte",
+            "headers": [
+              "Critère",
+              "Térouma / Maasser",
+              "Bikourim"
+            ],
+            "rows": [
+              [
+                "Avant prélèvement",
+                "Récolte interdite (tével)",
+                "Pas de tével du seul fait des Bikourim"
+              ],
+              [
+                "Quantité",
+                "Mesure définie",
+                "Pas de mesure prescrite ici"
+              ],
+              [
+                "Espèces",
+                "Tous les fruits selon les Sages",
+                "Sept espèces"
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
@@ -508,7 +596,28 @@
               "translation": "Elle est prélevée du pur pour l’impur. La raison pour laquelle la Térouma n’est pas prélevée du pur pour l’impur est que nous exigeons la proximité et craignons qu’il ne les rapproche pas, de peur que le pur ne touche l’impur. Mais on ne peut invoquer cette raison ici, puisqu’elle est prélevée sans obligation de proximité.",
               "explanation": "Le risque expliqué est celui d’un contact entre les produits purs et impurs lorsqu’on les rapproche. La Téroumat Maasser n’exigeant pas min hamoukaf, cette difficulté disparaît : il est possible de prélever une part pure pour des produits impurs sans les réunir. L’autorisation repose ainsi sur la différence de procédure."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Pourquoi la proximité change la possibilité du prélèvement",
+            "headers": [
+              "Prélèvement",
+              "Proximité requise ?",
+              "Du pur pour l’impur ?"
+            ],
+            "rows": [
+              [
+                "Térouma",
+                "Oui",
+                "Non : risque de contact"
+              ],
+              [
+                "Téroumat Maasser",
+                "Non",
+                "Oui"
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
@@ -576,7 +685,13 @@
               "translation": "Il est comparable à un arbre. Car nous suivons la formation du fruit (hanata) et comptons pour l’orla les trois années d’après le moment de la formation du fruit. Il en va de même pour la quatrième année et pour la septième : s’il s’est formé en sixième année et a achevé sa croissance en septième, il est permis. Néanmoins, il est exempt de Maasser, car pour le Maasser nous suivons la cueillette comme pour un légume ; puisqu’il a été cueilli en septième année, il est exempt de Maasser.",
               "explanation": "Le même étrog peut être rattaché à deux années différentes selon la règle examinée. Pour orla, revai et chemita, Bartenoura explique le critère de formation du fruit ; pour le Maasser selon Rabban Gamliel, il retient la date de cueillette. Exemple du commentaire : formé en année six mais cueilli en année sept, il est traité selon l’année six pour la première comparaison et selon l’année sept pour le Maasser. Ce passage expose le raisonnement de la Michna et du commentaire, sans prétendre résumer toutes les décisions pratiques ultérieures."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/bikourim/etrog.svg",
+            "alt": "Étrog formé en sixième année, cueilli en septième : pour la chemita, statut de la sixième année ; pour le Maasser, statut de la septième et exemption, selon Rabban Gamliel.",
+            "caption": "Un étrog, deux dates de référence"
+          }
         }
       ],
       "summary": [
@@ -637,7 +752,13 @@
               "translation": "Et le sang du chérets. C’est-à-dire que le sang de ceux qui marchent sur deux [jambes] ressemble au sang du chérets, pour lequel on n’est pas passible de sanction au titre du sang. C’est précisément lorsqu’on a adressé un avertissement au titre du sang qu’on n’est pas passible de sanction pour le sang du chérets ; mais si on l’a averti au titre du chérets, il est passible de coups, car le sang du chérets est comme sa chair.",
               "explanation": "Bartenoura distingue deux fondements juridiques possibles de la sanction. L’absence de responsabilité au titre de l’interdiction du sang ne signifie pas que la consommation est permise sous tous les rapports. Pour le chérets, le sang est assimilé à sa chair et peut donc relever de l’interdiction propre au chérets."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/bikourim/hechcher.svg",
+            "alt": "Dans cet exemple, les graines non encore aptes deviennent aptes par le contact avec du sang humain répondant aux conditions halakhiques. Un contact impur répondant aux conditions requises est ensuite nécessaire pour les rendre effectivement impures.",
+            "caption": "De l’aptitude à l’impureté effective"
+          }
         }
       ],
       "summary": [
@@ -744,7 +865,29 @@
               "translation": "Et on ne l’abat pas à Yom Tov. Parce qu’il est interdit de couvrir son sang, et bien que la cendre du foyer ait été préparée, elle est préparée pour un cas certain et non pour un cas douteux.",
               "explanation": "Le problème vient de la couverture du sang pendant la fête. Une matière préparée pour couvrir le sang lorsqu’une obligation certaine existe n’est pas considérée comme préparée pour cette obligation douteuse. Le commentaire explique pourquoi la possibilité de couvrir le sang en semaine ne se transpose pas directement à Yom Tov."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Couverture du sang du koy : jour ordinaire ou fête",
+            "headers": [
+              "Moment",
+              "Règle"
+            ],
+            "rows": [
+              [
+                "Jour ordinaire après abattage",
+                "Couvrir, sans bénédiction"
+              ],
+              [
+                "Yom Tov",
+                "Ne pas abattre le koy"
+              ],
+              [
+                "Abattu malgré tout à Yom Tov",
+                "Ne pas couvrir son sang"
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
@@ -766,7 +909,29 @@
               "translation": "Et on ne rachète pas avec lui le premier-né de l’ânesse. Car il est peut-être une haya, et la Torah a dit (Exode 34) : « Tu rachèteras le premier-né de l’âne avec un seh. » Or celui-ci est peut-être un seh, peut-être une gazelle.",
               "explanation": "Le rachat requiert un animal qui remplit la définition de seh. On ne peut garantir que le koy y corresponde. Contrairement à la couverture du sang, où un geste supplémentaire peut répondre au doute, employer ici un animal douteux ne garantit pas la réalisation de la mitsva."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Graisse de nevela : impureté et classification",
+            "headers": [
+              "Animal",
+              "Impureté de la graisse visée"
+            ],
+            "rows": [
+              [
+                "Behema pure",
+                "Ne transmet pas l’impureté de nevela"
+              ],
+              [
+                "Haya",
+                "Transmet l’impureté de nevela"
+              ],
+              [
+                "Koy",
+                "Doute sur l’impureté"
+              ]
+            ]
+          }
         }
       ],
       "summary": [
@@ -850,7 +1015,25 @@
               "translation": "Car celui qui veut obtenir un bien de son prochain doit en apporter la preuve. Le propriétaire de l’animal dit au Cohen : « Apporte la preuve qu’il est de l’espèce behema et prends [les dons]. » La halakha suit Rabbi Eliézer.",
               "explanation": "Le principe hamotsi meḥavero alav hareaya place la charge de la preuve sur celui qui réclame un bien détenu par autrui. Rabbi Eliézer considère que le doute ne suffit pas à obliger le propriétaire à remettre les dons. Cela diffère des interdictions alimentaires, où la prudence peut imposer de s’abstenir."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Dons au Cohen : deux avis",
+            "headers": [
+              "Avis",
+              "Dons du bras, mâchoires et caillette"
+            ],
+            "rows": [
+              [
+                "Premier avis",
+                "Obligatoires (inclusion par le verset)"
+              ],
+              [
+                "Rabbi Eliézer, retenu",
+                "Exempt tant que le Cohen ne prouve pas qu’il s’agit d’une behema"
+              ]
+            ]
+          }
         }
       ],
       "summary": [
@@ -902,7 +1085,33 @@
               "translation": "Il ne lui a pas attribué le koy. Bien qu’il lui ait attribué les deux [catégories], son intention ne portait que sur les behema certaines ou les haya certaines. Le Rambam a expliqué que s’il lui a attribué seulement ses behema, il n’a pas acquis le koy, car nous lui disons : « Apporte la preuve que c’est une behema » ; s’il lui a attribué seulement ses haya, nous lui disons : « Apporte la preuve que c’est une haya. » Il ressort de ses paroles que s’il lui a attribué les deux, il l’a acquis dans tous les cas.",
               "explanation": "Deux interprétations sont présentées. Selon la première, un acte de donation visant les deux catégories peut néanmoins exclure les animaux de statut incertain. Selon la lecture du Rambam que propose Bartenoura, donner une seule catégorie laisse une question de preuve, mais donner les deux inclut le koy quelle que soit sa classification. Il faut retenir la différence entre le sens du contrat et l’incertitude sur l’espèce."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Donation au fils : le koy est-il inclus ?",
+            "headers": [
+              "Biens donnés",
+              "Première lecture",
+              "Lecture du Rambam"
+            ],
+            "rows": [
+              [
+                "Haya seules",
+                "Non établi",
+                "Non sans preuve"
+              ],
+              [
+                "Behema seules",
+                "Non établi",
+                "Non sans preuve"
+              ],
+              [
+                "Haya et behema",
+                "Non",
+                "Oui"
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
