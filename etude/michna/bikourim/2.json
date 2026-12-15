@@ -590,12 +590,12 @@
             "La Téroumat Maasser est semblable aux Bikourim sur deux points et à la Térouma sur deux points :",
             "elle est prélevée à partir de produits rituellement purs pour des produits rituellement impurs, et sans obligation de réunir les produits à proximité les uns des autres, comme les Bikourim."
           ],
-          "explanation": "Définitions : תְּרוּמָה גְּדוֹלָה — premier prélèvement de la récolte destiné au Cohen ; מַעֲשֵׂר רִאשׁוֹן — dixième de la récolte restante, destiné au Lévi ; תְּרוּמַת מַעֲשֵׂר — dixième de ce premier Maasser, destiné au Cohen. La Torah appelle ce dernier prélèvement מַעֲשֵׂר מִן הַמַּעֲשֵׂר, « un dixième du dixième » (Bamidbar 18,26-28). Par exemple, sur 100 kg restant après la Térouma Guedola, 10 kg constituent le Maasser Richon ; 1 kg de ces 10 kg est la Téroumat Maasser destinée au Cohen. Il reste 9 kg de Maasser au Lévi. Le Lévi a normalement cette obligation, mais le propriétaire peut aussi effectuer le prélèvement (Rambam, Hilkhot Teroumot 3,12). טָהוֹר et טָמֵא désignent des statuts de pureté et d’impureté rituelles, non la propreté matérielle. מִן הַמֻּקָּף désigne un prélèvement effectué sur des produits réunis à proximité selon les règles de la halakha ; שֶׁלֹּא מִן הַמֻּקָּף signifie que cette proximité n’est pas exigée. La Michna annonce quatre ressemblances : deux avec les Bikourim, expliquées ici, et deux avec la Térouma, dans le passage suivant.",
+          "explanation": "Les deux ressemblances avec les Bikourim concernent la manière de prélever. Les définitions et les exemples illustrés se trouvent à la fin de la Michna.",
           "rashi": [
             {
               "text": "נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא. דְּהָא דְאֵין תְּרוּמָה נִטֶּלֶת מִן הַטָּהוֹר עַל הַטָּמֵא הַיְנוּ טַעֲמָא מִשּׁוּם דְּבָעִינַן מֻקָּף וְחָיְשִׁינַן דִּלְמָא לֹא מַקִּיף דְּמִסְתְּפֵי דִּלְמָא נָגַע הַטָּהוֹר בַּטָּמֵא. וְהַאי טַעֲמָא לֵיכָּא לְמֵימַר הָכָא, דְּהָא נִתְרֶמֶת שֶׁלֹּא מִן הַמֻּקָּף:",
               "translation": "Elle est prélevée du pur pour l’impur. Voici pourquoi la Térouma n’est pas prélevée du pur pour l’impur : nous exigeons que les produits soient réunis à proximité, et nous craignons qu’il ne les réunisse pas, de peur que le pur ne touche l’impur. Mais cette raison ne peut être invoquée ici, puisque la Téroumat Maasser est prélevée sans obligation de proximité.",
-              "explanation": "Bartenoura relie les deux ressemblances énoncées par la Michna. Pour la Térouma ordinaire, il faut rapprocher la part que l’on prélève et les produits pour lesquels on prélève. Si l’un des lots est pur et l’autre impur, le propriétaire pourrait craindre un contact transmettant l’impureté et omettre de respecter cette obligation de proximité. Pour la Téroumat Maasser, il n’est pas nécessaire de rapprocher les lots : cette difficulté disparaît. Exemple pédagogique : un Lévi possède 10 kg de Maasser Richon, dont 2 kg purs et 8 kg impurs, dans deux lieux distincts. Il peut, dans les conditions prévues par la halakha, désigner 1 kg du lot pur comme Téroumat Maasser pour l’ensemble des 10 kg, sans rapprocher les deux lots. La séparation ne purifie pas les 8 kg impurs : elle règle l’obligation de prélèvement, non le statut de pureté."
+              "explanation": "Pour la Térouma ordinaire, Bartenoura craint que l’on n’ose pas rapprocher les produits purs et impurs, de peur d’un contact. La Téroumat Maasser n’exige pas cette proximité : les deux règles sont donc liées. L’exemple illustré figure dans l’approfondissement."
             }
           ],
           "visualAid": {
@@ -628,12 +628,12 @@
           "translation": [
             "Et elle rend interdite la récolte de l’aire de battage [tant qu’elle n’a pas été prélevée], et elle possède une mesure fixée, comme la Térouma."
           ],
-          "explanation": "גֹּרֶן — aire de battage, désigne ici la récolte soumise aux prélèvements. טֶבֶל — produits encore interdits à la consommation parce que les prélèvements requis n’ont pas été effectués. Même si la Térouma Guedola et le Maasser Richon ont été séparés, le Maasser Richon demeure tével tant que sa Téroumat Maasser n’a pas été prélevée. שִׁעוּר — mesure ou proportion prescrite. La Téroumat Maasser est exactement un dixième du Maasser Richon ; la Térouma Guedola possède, elle, une mesure rabbinique habituelle d’un cinquantième (2 %), rappelée par Bartenoura. La comparaison porte sur l’existence d’une mesure, pas sur l’égalité des proportions.",
+          "explanation": "Les deux ressemblances avec la Térouma concernent l’interdiction de consommer avant prélèvement et l’existence d’une mesure fixée.",
           "rashi": [
             {
               "text": "וְיֵשׁ לָהּ שִׁעוּר כַּתְּרוּמָה. שֶׁהַתְּרוּמָה נָתְנוּ בָהּ חֲכָמִים שִׁעוּר, תְּרֵי מִמֵּאָה:",
               "translation": "Et elle a une mesure comme la Térouma. Les Sages ont fixé à la Térouma une mesure de deux pour cent.",
-              "explanation": "Le cinquantième (2 %) évoqué par Bartenoura est la mesure rabbinique moyenne de la Térouma Guedola, et non le taux de Téroumat Maasser. La Torah ne fixe pas de proportion minimale pour la Térouma Guedola ; les Sages ont établi des mesures usuelles (voir Rambam, Hilkhot Teroumot 3,1). En revanche, la Torah fixe la Téroumat Maasser à un dixième du premier Maasser (Bamidbar 18,26). Le point commun étudié est donc la présence d’un chiour, contrairement aux Bikourim dans la comparaison de la Michna précédente."
+              "explanation": "Bartenoura compare l’existence d’une mesure, non son taux : la mesure rabbinique moyenne de la Térouma Guedola est de 2 %, tandis que la Téroumat Maasser représente exactement 10 % du Maasser Richon."
             }
           ],
           "visualAid": {
@@ -661,6 +661,50 @@
                 "1 kg prélevé sur ces 10 kg"
               ]
             ]
+          }
+        },
+        {
+          "id": "approfondissement-prelevements",
+          "kind": "Approfondissement — définitions",
+          "title": "Comprendre les trois prélèvements",
+          "text": "",
+          "translation": [
+            "Térouma Guedola — תְּרוּמָה גְּדוֹלָה : premier prélèvement de la récolte, destiné au Cohen. La Torah ne fixe pas de proportion ; la mesure rabbinique moyenne est d’un cinquantième (2 %).",
+            "Maasser Richon — מַעֲשֵׂר רִאשׁוֹן : un dixième de la récolte restant après la Térouma Guedola, destiné au Lévi.",
+            "Téroumat Maasser — תְּרוּמַת מַעֲשֵׂר : un dixième du Maasser Richon, destiné au Cohen. La Torah l’appelle מַעֲשֵׂר מִן הַמַּעֲשֵׂר, « un dixième du dixième » (Bamidbar 18,26–28). Le Lévi doit normalement le prélever ; le propriétaire peut aussi le faire (Rambam, Hilkhot Teroumot 3,12).",
+            "Exemple : sur 100 kg après la Térouma Guedola, 10 kg constituent le Maasser Richon. On prélève 1 kg de ces 10 kg pour le Cohen ; 9 kg restent au Lévi.",
+            "Tével — טֶבֶל : produits interdits à la consommation tant que les prélèvements requis n’ont pas été effectués. Le Maasser Richon reste tével tant que sa Téroumat Maasser n’a pas été séparée.",
+            "Goren — גֹּרֶן : aire de battage ; ici, la récolte soumise aux prélèvements. Chiour — שִׁעוּר : mesure ou proportion prescrite. La Téroumat Maasser possède une mesure fixée par la Torah, contrairement à la Térouma Guedola dont les mesures usuelles sont rabbiniques (Rambam, Hilkhot Teroumot 3,1)."
+          ],
+          "explanation": "Le schéma représente uniquement les prélèvements étudiés ici, et non l’ensemble des prélèvements agricoles.",
+          "rashi": [],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/bikourim/teroumat-maasser.svg",
+            "alt": "Sur 100 kg après la Térouma Guedola, 10 kg de Maasser Richon se répartissent en 9 kg pour le Lévi et 1 kg de Téroumat Maasser pour le Cohen.",
+            "caption": "Un dixième du dixième"
+          }
+        },
+        {
+          "id": "approfondissement-proximite",
+          "kind": "Approfondissement — exemple",
+          "title": "Prélever du pur pour l’impur",
+          "text": "",
+          "translation": [
+            "Tahor — טָהוֹר : rituellement pur. Tamé — טָמֵא : rituellement impur. Ces termes ne désignent pas la propreté matérielle.",
+            "Min hamoukaf — מִן הַמֻּקָּף : prélèvement sur des produits réunis à proximité selon les règles de la halakha. Chelo min hamoukaf — שֶׁלֹּא מִן הַמֻּקָּף : sans obligation de cette proximité.",
+            "Pour la Térouma ordinaire, cette proximité est exigée. Bartenoura explique que l’on pourrait craindre de transmettre l’impureté au lot pur en rapprochant les deux lots, et donc ne pas respecter l’obligation de proximité.",
+            "Pour la Téroumat Maasser, cette proximité n’est pas requise : on peut prélever du pur pour l’impur sans réunir les produits.",
+            "Exemple pédagogique : un Lévi possède 2 kg de Maasser Richon pur dans un lieu et 8 kg de Maasser Richon impur dans un autre. Dans les conditions prévues par la halakha, il peut prélever 1 kg du lot pur comme Téroumat Maasser pour l’ensemble des 10 kg.",
+            "La séparation règle l’obligation de prélèvement ; elle ne purifie pas les 8 kg impurs."
+          ],
+          "explanation": "Les deux ressemblances avec les Bikourim sont ainsi liées : l’absence d’obligation de proximité explique la possibilité de prélever du pur pour l’impur.",
+          "rashi": [],
+          "visualAid": {
+            "type": "image",
+            "src": "assets/visuals/bikourim/teroumat-maasser-purete.svg",
+            "alt": "Deux lots séparés de Maasser Richon, 2 kg purs et 8 kg impurs. Un kilogramme est prélevé du lot pur pour les 10 kg au total, sans rapprocher les lots. Le lot impur reste impur.",
+            "caption": "Deux lots séparés, un prélèvement"
           }
         }
       ],
