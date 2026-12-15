@@ -1,0 +1,1044 @@
+{
+  "version": 1,
+  "domain": "Tanya",
+  "commentary": "Hassidout Mevoueret — explications reformulées",
+  "tractate": {
+    "id": "tanya",
+    "name": "Likoutei Amarim",
+    "hebrew": "ליקוטי אמרים"
+  },
+  "chapter": {
+    "id": "1",
+    "name": "Chapitre 1 — פרק א׳"
+  },
+  "catalogNote": "10 pages étudiées (23–28, 30–33) dans l’édition תניא עם פירוש חסידות מבוארת. Page 29 à compléter ; reprise page 34. Texte original vocalisé selon Sefaria, pagination selon les photos ; les explications françaises sont reformulées, non une transcription intégrale de l’édition.",
+  "units": [
+    {
+      "id": "tanya-1-page-23",
+      "page": 23,
+      "name": "Page 23 — כ״ג — Le serment et ses paradoxes",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Introduction : le Livre des Benonim",
+          "text": "",
+          "translation": [
+            "L’édition introduit le projet du Tanya : expliquer le niveau du Benoni et les voies du service divin qui concernent chacun. Le classement par majorité de mérites ou de fautes ne suffit pas à définir la nature spirituelle."
+          ],
+          "explanation": "Le chapitre 14 est annoncé ; le chapitre 12 abordera la définition du Benoni.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "Le serment avant la naissance",
+          "text": "תַּנְיָא [בְּסוֹף פֶּרֶק ג׳ דְּנִדָּה]: ״מַשְׁבִּיעִים אוֹתוֹ, תְּהִי צַדִּיק וְאַל תְּהִי רָשָׁע.",
+          "translation": [
+            "Il est enseigné à la fin de Nida 3 : on lui fait prêter serment : sois Tsadik et ne sois pas Racha."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Le serment est adressé à l’âme avant la naissance.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "Le regard sur soi-même",
+          "text": "וַאֲפִילוּ כָּל הָעוֹלָם כּוּלּוֹ אוֹמְרִים לְךָ צַדִּיק אַתָּה – הֱיֵה בְעֵינֶיךָ כְּרָשָׁע״.",
+          "translation": [
+            "Même si le monde entier te dit : tu es Tsadik, sois à tes propres yeux comme un Racha."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Le texte pose une exigence de lucidité qui ne peut se réduire à une fausse modestie.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Tanya — texte original",
+          "title": "La contradiction avec Avot",
+          "text": "וְצָרִיךְ לְהָבִין, דְּהָא תְּנַן [אָבוֹת פֶּרֶק ב׳]: ״וְאַל תְּהִי רָשָׁע בִּפְנֵי עַצְמֶךָ״.",
+          "translation": [
+            "Il faut comprendre : la Michna d’Avot 2 enseigne : ne sois pas Racha à tes propres yeux."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Bartenoura, au nom du Rambam, explique que l’on ne doit pas se considérer comme Racha. Comment concilier les deux sources ?",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "Tanya — texte original",
+          "title": "La joie du service divin",
+          "text": "וְגַם, אִם יִהְיֶה בְעֵינָיו כְּרָשָׁע – יֵרַע לְבָבוֹ וְיִהְיֶה עָצֵב, וְלֹא יוּכַל לַעֲבוֹד ה׳ בְּשִׂמְחָה וּבְטוּב לֵבָב,",
+          "translation": [
+            "De plus, s’il se voit comme Racha, son cœur s’afflige, il devient triste et ne peut servir Hachem avec joie et un cœur heureux."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Le commentaire souligne que même de grands efforts pourraient sembler vains si l’homme se juge constamment mauvais. La suite est à la page 24.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le Tanya cherche à définir le Benoni.",
+        "Le serment semble contredire Avot et menacer la joie du service divin."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quel paradoxe ouvre le chapitre ?",
+          "options": [
+            "Se considérer comme Racha tout en ne se considérant pas ainsi",
+            "Ne jamais étudier",
+            "Opposer les deux Tsadikim"
+          ],
+          "correct": 0,
+          "feedback": "Nida et Avot semblent donner des instructions opposées."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quel risque le Tanya identifie-t-il ?",
+          "options": [
+            "La tristesse qui entrave le service divin",
+            "Le repos physique",
+            "La connaissance des textes"
+          ],
+          "correct": 0,
+          "feedback": "La joie est une dimension essentielle du service divin."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-24",
+      "page": 24,
+      "name": "Page 24 — כ״ד — Les cinq catégories",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Suite : vérité et joie",
+          "text": "",
+          "translation": [
+            "Le commentaire poursuit l’objection : la Torah est vérité ; elle ne demande pas une fiction destinée à prévenir l’orgueil. Si l’homme pense ses efforts inutiles, il perd la joie nécessaire au service d’Hachem (Tehilim 100,2 ; Devarim 28,47)."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "Le risque inverse : l’indifférence",
+          "text": "וְאִם לֹא יֵרַע לְבָבוֹ כְּלָל מִזֶּה, יָכוֹל לָבוֹא לִידֵי קַלּוּת, חַס וְשָׁלוֹם.",
+          "translation": [
+            "Et si son cœur ne s’en afflige absolument pas, il risque de tomber dans la légèreté, à Dieu ne plaise."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "L’indifférence au mal intérieur risque de faire cesser les efforts pour le combattre. Les deux réactions posent problème.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "Les cinq catégories",
+          "text": "אַךְ הָעִנְיָן, כִּי הִנֵּה מָצִינוּ בַּגְּמָרָא ה׳ חֲלוּקּוֹת: צַדִּיק וְטוֹב לוֹ, צַדִּיק וְרַע לוֹ, רָשָׁע וְטוֹב לוֹ, רָשָׁע וְרַע לוֹ, וּבֵינוֹנִי.",
+          "translation": [
+            "La Guemara distingue cinq catégories : Tsadik vétov lo, Tsadik véra lo, Racha vétov lo, Racha véra lo et Benoni."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "L’édition expose d’abord leur sens apparent : bien ou mal qui arrive à la personne en ce monde ; la lecture intérieure suit.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Tanya — texte original",
+          "title": "Deux niveaux de Tsadik",
+          "text": "וּפֵירְשׁוּ בַּגְּמָרָא: ״צַדִּיק וְטוֹב לוֹ – צַדִּיק גָּמוּר, צַדִּיק וְרַע לוֹ – צַדִּיק שֶׁאֵינוֹ גָמוּר״.",
+          "translation": [
+            "La Guemara explique : Tsadik vétov lo est le Tsadik parfait, Tsadik véra lo le Tsadik imparfait."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Berakhot 7a relie ces appellations aux différences de niveau. Le commentaire présente la lecture talmudique avant celle du Zohar.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "Tanya — texte original",
+          "title": "La lecture du Zohar",
+          "text": "וּבְרַעְיָא מְהֵימְנָא פָּרָשַׁת מִשְׁפָּטִים פֵּירַשׁ: צַדִּיק וְרַע לוֹ – שֶׁהָרָע שֶׁבּוֹ כָּפוּף לַטּוֹב וְכוּ׳,",
+          "translation": [
+            "Dans le Raaya Mehemna, Michpatim : le Tsadik véra lo est celui dont le mal intérieur est soumis au bien."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "On passe de la situation extérieure au rapport intérieur entre bien et mal. Suite page 25.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "La tristesse et l’indifférence peuvent toutes deux entraver le service divin.",
+        "Le Zohar interprète le mal du Tsadik comme du mal intérieur soumis au bien."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Combien de catégories sont citées ?",
+          "options": [
+            "Cinq",
+            "Trois",
+            "Deux"
+          ],
+          "correct": 0,
+          "feedback": "Le Tanya distingue deux Tsadikim, deux Rechaïm et le Benoni."
+        },
+        {
+          "id": "q2",
+          "prompt": "Que signifie Tsadik véra lo selon le Zohar ?",
+          "options": [
+            "Le mal en lui est soumis au bien",
+            "Il commet nécessairement beaucoup de fautes",
+            "Il ne connaît aucune épreuve"
+          ],
+          "correct": 0,
+          "feedback": "La lecture porte sur son intériorité."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-25",
+      "page": 25,
+      "name": "Page 25 — כ״ה — Les penchants et Iyov",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Suite du Zohar : deux Tsadikim",
+          "text": "",
+          "translation": [
+            "L’édition distingue le Tsadik parfait, dont le mal est annulé, du Tsadik imparfait, dont le mal demeure mais est entièrement soumis au bien. Tous deux ne commettent aucune faute dans cette définition."
+          ],
+          "explanation": "La différence est intérieure, non comptable.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "Les penchants comme juges",
+          "text": "וּבַגְּמָרָא סוֹף פֶּרֶק ט׳ דִּבְרָכוֹת: ״צַדִּיקִים – יֵצֶר טוֹב שׁוֹפְטָן כוּ׳, רְשָׁעִים – יֵצֶר הָרָע שׁוֹפְטָן, בֵּינוֹנִים – זֶה וָזֶה שׁוֹפְטָן וְכוּ׳.",
+          "translation": [
+            "À la fin de Berakhot 9 : le bon penchant juge les Tsadikim ; le mauvais penchant juge les Rechaïm ; les deux jugent les Benonim."
+          ],
+          "explanation": "Piste : être juge n’est pas nécessairement avoir le dernier mot ; la suite du Tanya précisera cela.",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "La Guemara distingue les catégories selon le ou les penchants qui jouent le rôle de juge.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "Rabba et Abayé",
+          "text": "אָמַר רַבָּה: כְּגוֹן אֲנָא בֵּינוֹנִי. אָמַר לֵיהּ אַבַּיֵּי: לֹא שָׁבִיק מַר חַיֵּי לְכָל בִּרְיָּה וְכוּ׳״.",
+          "translation": [
+            "Rabba dit : un Benoni, c’est quelqu’un comme moi. Abayé lui répond : Maître, tu ne laisses aucune créature vivre !"
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Rachi explique que si Rabba est Benoni, personne ne pourrait être un Tsadik parfait. L’assiduité de Rabba rend la définition comptable problématique.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Tanya — texte original",
+          "title": "Comprendre toutes ces définitions",
+          "text": "וּלְהָבִין כָּל זֶה בַּאֵר הֵיטֵב,",
+          "translation": [
+            "Il faut comprendre tout cela de manière approfondie."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Il faut concilier les définitions du Tsadik, du Racha et du Benoni données par la Guemara et le Zohar.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "Tanya — texte original",
+          "title": "Iyov et le libre arbitre",
+          "text": "וְגַם לְהָבִין מַה שֶּׁאָמַר אִיּוֹב [בָּבָא בַּתְרָא פֶּרֶק א׳]: ״רִבּוֹנוֹ שֶׁל עוֹלָם, בָּרָאתָ צַדִּיקִים בָּרָאתָ רְשָׁעִים כוּ׳״, וְהָא ‘צַדִּיק׳ וְ׳רָשָׁע׳ לֹא קָאָמַר!",
+          "translation": [
+            "Il faut aussi comprendre les paroles d’Iyov : Maître du monde, Tu as créé des Tsadikim et des Rechaïm. Pourtant, il n’est pas décrété Tsadik ou Racha !"
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Baba Batra 16a : Iyov cherche à soustraire l’humanité au jugement en invoquant une contrainte divine ; Nida 16b affirme qu’aucun décret ne fixe la conduite morale.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le mal soumis et le mal annulé sont deux états différents.",
+        "Les deux penchants jugent le Benoni.",
+        "Iyov pose la question de la responsabilité et du libre arbitre."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Qui juge le Benoni ?",
+          "options": [
+            "Les deux penchants",
+            "Seulement le bon penchant",
+            "Aucun penchant"
+          ],
+          "correct": 0,
+          "feedback": "Berakhot 61b."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quel problème soulève Iyov ?",
+          "options": [
+            "Comment juger si la conduite est déterminée à la création ?",
+            "Comment compter les pages ?",
+            "Pourquoi le sang circule ?"
+          ],
+          "correct": 0,
+          "feedback": "Le Tanya confronte l’objection à Nida 16b."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-26",
+      "page": 26,
+      "name": "Page 26 — כ״ו — Rabba et l’humilité",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Suite : choix et circonstances",
+          "text": "",
+          "translation": [
+            "Le commentaire explique qu’Iyov invoque la contrainte si le comportement est déterminé par Hachem. Or le Rambam (Techouva 5,3) affirme le libre arbitre ; Nida 16b distingue les conditions de naissance du choix d’être Tsadik ou Racha. L’objection d’Iyov reste ouverte."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "La nature du Benoni",
+          "text": "וְגַם לְהָבִין מַהוּת מַדְרֵגַת הַבֵּינוֹנִי, שֶׁבְּוַדַּאי אֵינוֹ מֶחֱצָה זְכֻיּוֹת וּמֶחֱצָה עֲוֹנוֹת,",
+          "translation": [
+            "Il faut également comprendre la nature du niveau du Benoni, qui n’est certainement pas moitié de mérites et moitié de fautes."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "La définition apparente des Sages doit être distinguée de la nature réelle de ce niveau.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "La preuve par Rabba",
+          "text": "שֶׁאִם כֵּן, אֵיךְ טָעָה רַבָּה בְּעַצְמוֹ לוֹמַר שֶׁהוּא בֵּינוֹנִי, וְנוֹדָע דְּלָא פָסִיק פּוּמֵיהּ מִגִּירְסָא, עַד שֶׁאֲפִילוּ מַלְאַךְ הַמָּוֶת לֹא הָיָה יָכוֹל לִשְׁלוֹט בּוֹ, וְאֵיךְ הָיָה יָכוֹל לִטְעוֹת בְּמֶחֱצָה עֲוֹנוֹת חַס וְשָׁלוֹם?",
+          "translation": [
+            "Si c’était le cas, comment Rabba aurait-il pu se croire Benoni ? Sa bouche ne cessait d’étudier, au point que même l’ange de la mort ne pouvait dominer sur lui ; comment aurait-il pu penser avoir moitié de fautes ?"
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "L’édition distingue la quantité de son étude et sa qualité spirituelle. Rabba connaissait sa propre assiduité.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "La véritable humilité",
+          "text": "",
+          "translation": [
+            "L’humilité authentique n’est pas une fausse dévalorisation. Rabba pouvait sous-estimer son degré spirituel ou juger sévèrement une faiblesse, mais ne pouvait ignorer des faits observables au point de se croire auteur de moitié de fautes."
+          ],
+          "explanation": "",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "Le libre arbitre est un principe fondamental.",
+        "Rabba réfute la définition comptable du Benoni.",
+        "L’humilité ne repose pas sur le mensonge."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Pourquoi Rabba constitue-t-il une preuve ?",
+          "options": [
+            "Son assiduité rend impossible la définition moitié fautes",
+            "Il ignorait la Torah",
+            "Il ne voulait pas étudier"
+          ],
+          "correct": 0,
+          "feedback": "Le commentaire distingue quantité et qualité de l’étude."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-27",
+      "page": 27,
+      "name": "Page 27 — כ״ז — Faute et Techouva",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Tanya — texte original",
+          "title": "Le moment de la faute",
+          "text": "וְעוֹד, שֶׁהֲרֵי בְּשָׁעָה שֶׁעוֹשֶׂה עֲוֹנוֹת נִקְרָא רָשָׁע גָּמוּר",
+          "translation": [
+            "De plus, au moment où il commet des fautes, il est appelé Racha complet."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "La qualification de Racha s’applique à la faute elle-même ; elle ne dépend pas seulement d’un bilan général.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "Le retour par la Techouva",
+          "text": "[וְאִם אַחַר־כָּךְ עָשָׂה תְּשׁוּבָה – נִקְרָא צַדִּיק גָּמוּר],",
+          "translation": [
+            "Et si ensuite il fait Techouva, il est appelé Tsadik complet."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Kiddouchin 49b : une consécration conditionnée à la qualité de Tsadik est valable dans le doute, car l’homme a pu penser à la Techouva. Cette appellation ne tranche pas encore son état intérieur.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "Même un interdit léger",
+          "text": "וַאֲפִילוּ הָעוֹבֵר עַל אִיסּוּר קַל שֶׁל דִּבְרֵי סוֹפְרִים – מִקְרֵי רָשָׁע, כִּדְאִיתָא בְּפֶרֶק ב׳ דִּיבָמוֹת וּבְפֶרֶק קַמָּא דְנִדָּה.",
+          "translation": [
+            "Même celui qui transgresse un interdit léger des Sages est appelé Racha, comme dans Yevamot 2 et Nida 1."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Yevamot 20a et Nida 12a : la qualification s’étend aux interdits rabbiniques.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Tanya — texte original",
+          "title": "Le devoir de protester",
+          "text": "וַאֲפִילוּ מִי שֶׁיֵּשׁ בְּיָדוֹ לִמְחוֹת וְלֹא מִיחָה נִקְרָא רָשָׁע [בְּפֶרֶק ו׳ דִּשְׁבוּעוֹת].",
+          "translation": [
+            "Même celui qui peut protester et ne proteste pas est appelé Racha (Chevouot 6)."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Chevouot distingue les sanctions des personnes qui n’ont pas protesté, mais les appelle toutes Rechaïm. Il s’agit du cas où la protestation est possible et requise.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "Tanya — texte original",
+          "title": "Début de la démonstration suivante",
+          "text": "וְכָל שֶׁכֵּן וְקַל וָחֹמֶר, בִּמְבַטֵּל אֵיזוֹ מִצְוַת",
+          "translation": [
+            "À plus forte raison, celui qui néglige un certain commandement…"
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "La phrase continue à la page 28.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "La faute et la Techouva modifient la qualification liée à la conduite.",
+        "Le Benoni n’est pas défini par moitié de fautes.",
+        "Les interdits légers et certaines omissions comptent également."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Que montre l’exemple de Kiddouchin ?",
+          "options": [
+            "Une Techouva sincère peut modifier la qualification",
+            "Le Benoni doit avoir moitié de fautes",
+            "Le jugement est impossible"
+          ],
+          "correct": 0,
+          "feedback": "La qualification n’équivaut pas nécessairement à la transformation totale de l’âme."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-28",
+      "page": 28,
+      "name": "Page 28 — כ״ח — Jugement et niveau intérieur",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Tanya — texte original",
+          "title": "Suite : la négligence d’un commandement",
+          "text": "עֲשֵׂה שֶׁאֶפְשָׁר לוֹ לְקַיְּימָהּ, כְּמוֹ כָּל שֶׁאֶפְשָׁר לוֹ לַעֲסוֹק בַּתּוֹרָה וְאֵינוֹ עוֹסֵק, שֶׁעָלָיו דָּרְשׁוּ רַבּוֹתֵינוּ־זִכְרוֹנָם־לִבְרָכָה: ״כִּי דְּבַר ה׳ בָּזָה וְגוֹ׳ הִכָּרֵת תִּכָּרֵת וְגוֹ׳״. וּפְשִׁיטָא דְּמִקְרֵי רָשָׁע טְפֵי מֵעוֹבֵר אִיסּוּר דְּרַבָּנָן.",
+          "translation": [
+            "…positif qu’il peut accomplir, comme celui qui peut étudier la Torah mais ne le fait pas, à propos duquel les Sages appliquent « car il a méprisé la parole d’Hachem… il sera retranché… ». Il est évident qu’il est appelé Racha davantage que celui qui transgresse un interdit rabbinique."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Le raisonnement a fortiori porte ici sur une obligation de la Torah, même omise passivement. Le texte précise que l’accomplissement est possible.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "Le Benoni et le bitoul Torah",
+          "text": "וְאִם כֵּן, עַל כָּרְחֲךָ הַבֵּינוֹנִי אֵין בּוֹ אֲפִילוּ עֲוֹן בִּיטּוּל תּוֹרָה, וּמִשּׁוּם הָכֵי טָעָה רַבָּה בְּעַצְמוֹ לוֹמַר שֶׁהוּא בֵּינוֹנִי",
+          "translation": [
+            "Le Benoni n’a donc même pas la faute de négliger l’étude de la Torah ; c’est pourquoi Rabba s’est cru Benoni."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "L’édition conclut que le Tsadik et le Benoni sont exempts de fautes dans leur conduite ; leur différence est plus intérieure. La glose marginale est annoncée pour la fin du chapitre.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "Une appellation empruntée",
+          "text": "וְהָא דְּאָמְרִינָן בְּעָלְמָא, דְּמֶחֱצָה עַל מֶחֱצָה מִקְרֵי בֵּינוֹנִי, וְרוֹב זְכֻיּוֹת מִקְרֵי צַדִּיק, הוּא שֵׁם הַמּוּשְׁאָל לְעִנְיַן שָׂכָר וְעוֹנֶשׁ, לְפִי שֶׁנִּדּוֹן אַחַר רוּבּוֹ, וּמִקְרֵי צַדִּיק בְּדִינוֹ מֵאַחַר שֶׁזּוֹכֶה בַּדִּין,",
+          "translation": [
+            "Dire que moitié-moitié est Benoni et majorité de mérites Tsadik est une appellation empruntée relative à la récompense et à la sanction : l’homme est jugé selon la majorité et appelé Tsadik dans son jugement lorsqu’il obtient un verdict favorable."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Le commentaire compare ce sens à un tribunal qui déclare quelqu’un dans son droit (Devarim 25,1). Le verdict ne définit pas la nature spirituelle entière.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le Benoni ne néglige pas non plus ses obligations positives.",
+        "Le bilan des mérites concerne le jugement ; il ne définit pas la nature spirituelle.",
+        "La page 29 de cette édition reste à fournir."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Que signifie שם המושאל ?",
+          "options": [
+            "Une appellation empruntée au contexte du jugement",
+            "Le nom d’une âme",
+            "La suppression du libre arbitre"
+          ],
+          "correct": 0,
+          "feedback": "Un verdict favorable n’est pas une définition de l’intériorité."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-30",
+      "page": 30,
+      "name": "Page 30 — ל׳ — Le travail du Benoni et les deux âmes",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Fin du développement de la page précédente",
+          "text": "",
+          "translation": [
+            "Atteindre le niveau du Benoni est difficile, mais son travail et sa lutte intérieure concernent chacun. Le chapitre 27 dit « Puisse-t-il être Benoni » ; les chapitres 12 et 14 préciseront ce service."
+          ],
+          "explanation": "Le niveau atteint et le travail à entreprendre ne sont pas la même chose. La page 29 n’a pas encore été étudiée dans ce carnet.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "La Hassidout et le travail intérieur",
+          "text": "",
+          "translation": [
+            "Le commentaire explique que la Hassidout veut orienter les actes, les paroles et les pensées selon la Torah, mais aussi transformer les facultés intellectuelles et les sentiments afin que les Mitsvot soient imprégnées de vitalité, d’amour et de crainte d’Hachem."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Pourquoi étudier la structure de l’homme ?",
+          "text": "",
+          "translation": [
+            "Pour définir les cinq catégories, il faut comprendre la nature des deux âmes, leurs facultés et leur fonctionnement. C’est le programme des chapitres suivants."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Tanya — texte original",
+          "title": "Chaque Juif possède deux âmes",
+          "text": "אַךְ בֵּיאוּר הָעִנְיָן, עַל פִּי מַה שֶּׁכָּתַב הָרַב חַיִּים וִיטַאל זִכְרוֹנוֹ לִבְרָכָה בְּשַׁעַר הַקְּדוּשָּׁה [וּבְעֵץ חַיִּים שַׁעַר נ׳ פֶּרֶק ב׳], דִּלְכָל אִישׁ יִשְׂרָאֵל, אֶחָד צַדִּיק וְאֶחָד רָשָׁע, יֵשׁ שְׁתֵּי נְשָׁמוֹת, דִכְתִיב: ״וּנְשָׁמוֹת אֲנִי עָשִׂיתִי״,",
+          "translation": [
+            "Mais voici l’explication d’après Rabbi Haïm Vital, dans Chaaré Hakédoucha et Ets Haïm, porte 50 chapitre 2 : chaque Juif, Tsadik ou Racha, possède deux âmes, comme il est écrit : « Et les âmes, c’est Moi qui les ai faites. »"
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "L’édition distingue l’âme animale, du côté de la Klipa, de l’âme divine, dont la nature sera développée au chapitre 2.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le travail du Benoni concerne chacun, même avant d’atteindre son niveau.",
+        "La Hassidout vise aussi une transformation intérieure.",
+        "Le Tanya introduit deux âmes, présentes chez le Tsadik comme chez le Racha."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Qu’est-ce qui concerne chacun ?",
+          "options": [
+            "Le travail intérieur du Benoni",
+            "L’affirmation d’avoir déjà atteint le niveau",
+            "L’absence totale de combat"
+          ],
+          "correct": 0,
+          "feedback": "Le commentaire distingue מדרגה et עבודה."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-31",
+      "page": 31,
+      "name": "Page 31 — ל״א — Deux âmes, Klipa et vitalité",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Suite du verset",
+          "text": "",
+          "translation": [
+            "Le pluriel נשמות renvoie aux deux âmes dans le cadre de l’interprétation du Tanya."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "Deux âmes complètes",
+          "text": "שֶׁהֵן שְׁתֵּי נְפָשׁוֹת –",
+          "translation": [
+            "Ce sont deux âmes."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Chacune possède ses propres facultés. Le Yétser est une inclination de l’âme, non l’âme entière.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Une lutte plus profonde que les penchants",
+          "text": "",
+          "translation": [
+            "Le commentaire distingue un conflit de comportements d’un conflit sur l’orientation de toute la vie. L’âme divine aspire au divin ; l’âme animale à satisfaire ses besoins et aspirations naturels."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Tanya — texte original",
+          "title": "Klipa et Sitra A’hra",
+          "text": "נֶפֶשׁ אַחַת מִצַּד הַקְּלִיפָּה וְסִטְרָא אָחֳרָא,",
+          "translation": [
+            "Une âme provient du côté de la Klipa et de la Sitra A’hra."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Klipa signifie écorce : elle voile la lumière divine comme l’écorce dissimule le fruit. Sitra A’hra signifie l’autre côté, distinct du côté de la sainteté.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "Tanya — texte original",
+          "title": "L’âme animale donne vie au corps",
+          "text": "וְהִיא הַמִּתְלַבֶּשֶׁת בְּדַם הָאָדָם לְהַחֲיוֹת הַגּוּף, וּכְדִכְתִיב: ״כִּי נֶפֶשׁ הַבָּשָׂר בַּדָּם הִיא״,",
+          "translation": [
+            "Elle se revêt du sang de l’homme pour donner vie au corps, comme il est écrit : « Car la vie de la chair est dans le sang. »"
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Dans le cadre spirituel du Tanya, l’âme animale est aussi l’âme vitale, non uniquement la source des mauvaises inclinations.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Une âme est davantage qu’un penchant.",
+        "Le conflit touche l’orientation de l’existence.",
+        "Klipa signifie voilement ; l’âme animale est liée à la vitalité corporelle."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Le mauvais penchant est-il toute l’âme animale ?",
+          "options": [
+            "Non, c’est une de ses inclinations",
+            "Oui, sans aucune autre faculté",
+            "Il est l’âme divine"
+          ],
+          "correct": 0,
+          "feedback": "Le commentaire distingue נפש et יצר."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-32",
+      "page": 32,
+      "name": "Page 32 — ל״ב — L’âme vitale et le feu",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Suite : la vitalité corporelle",
+          "text": "",
+          "translation": [
+            "L’édition appelle cette âme נפש החיונית, âme vitale, liée au sang et à la vie corporelle dans le cadre théologique du texte. Elle porte faim, soif, fatigue et autres besoins naturels."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Pourquoi âme animale ?",
+          "text": "",
+          "translation": [
+            "Sa vie propre est orientée vers la satisfaction des besoins naturels du corps, comme celle d’un animal. Ce nom n’est pas une insulte ; les besoins eux-mêmes ne sont pas nécessairement fautifs."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "Les racines des mauvais traits",
+          "text": "וּמִמֶּנָּה בָּאוֹת כָּל הַמִּדּוֹת רָעוֹת, מֵאַרְבַּע יְסוֹדוֹת רָעִים שֶׁבָּהּ,",
+          "translation": [
+            "Et c’est d’elle que viennent tous les mauvais traits de caractère, des quatre éléments négatifs qu’elle contient."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Les traits négatifs ne sont pas une force entièrement extérieure à l’âme vitale : ils trouvent leurs racines dans ses éléments.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Quatre éléments spirituels",
+          "text": "",
+          "translation": [
+            "Le commentaire reprend la classification traditionnelle feu, air, eau, terre. Dans le domaine spirituel, ces éléments sont des qualités immatérielles, et non une théorie scientifique de la matière."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Tanya — texte original",
+          "title": "Le feu : colère et orgueil",
+          "text": "דְּהַיְינוּ: כַּעַס וְגַאֲוָה – מִיסוֹד הָאֵשׁ שֶׁנִּגְבָּהּ לְמַעְלָה,",
+          "translation": [
+            "À savoir : colère et orgueil, provenant de l’élément du feu qui s’élève."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "La chaleur et l’effervescence symbolisent la colère. L’élévation du feu symbolise l’orgueil ; le commentaire se poursuit page 33.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "L’âme vitale porte les besoins corporels.",
+        "Les quatre éléments sont des qualités spirituelles.",
+        "Le feu correspond à la colère et à l’orgueil."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quels traits sont associés au feu ?",
+          "options": [
+            "Colère et orgueil",
+            "Paresse et tristesse",
+            "Compassion et bonté"
+          ],
+          "correct": 0,
+          "feedback": "Le feu chauffe et s’élève."
+        }
+      ]
+    },
+    {
+      "id": "tanya-1-page-33",
+      "page": 33,
+      "name": "Page 33 — ל״ג — Les quatre éléments et Klipat Noga",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Commentaire de l’édition — suite",
+          "title": "Fin du commentaire du feu",
+          "text": "",
+          "translation": [
+            "Le feu tend vers le haut ; l’orgueilleux tend à se placer au-dessus d’autrui."
+          ],
+          "explanation": "",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Tanya — texte original",
+          "title": "L’eau : désir des plaisirs",
+          "text": "וְתַאֲוַת הַתַּעֲנוּגִים – מִיסוֹד הַמַּיִם, כִּי הַמַּיִם מַצְמִיחִים כָּל מִינֵי תַּעֲנוּג,",
+          "translation": [
+            "Le désir des plaisirs provient de l’eau, car l’eau fait croître toutes sortes de plaisirs."
+          ],
+          "explanation": "Le plaisir lui-même et la recherche du plaisir comme finalité dominante sont à distinguer.",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Le commentaire compare la croissance des fruits et leur douceur, dépendantes de l’eau, à l’attirance pour les plaisirs matériels. Le passage flou de la photo a été résumé dans le carnet.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Tanya — texte original",
+          "title": "L’air : frivolité et paroles vides",
+          "text": "וְהוֹלֵלוּת וְלֵיצָנוּת וְהִתְפָּאֲרוּת וּדְבָרִים בְּטֵלִים – מִיסוֹד הָרוּחַ,",
+          "translation": [
+            "La frivolité, la moquerie, la vantardise et les paroles futiles proviennent de l’air."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Le commentaire les rapproche de l’absence de consistance tangible de l’air. Il s’agit d’une analogie spirituelle.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Tanya — texte original",
+          "title": "La terre : paresse et tristesse",
+          "text": "וְעַצְלוּת וְעַצְבוּת – מִיסוֹד הֶעָפָר.",
+          "translation": [
+            "La paresse et la tristesse proviennent de la terre."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Lourdeur, manque de vitalité et immobilité sont rapprochés de la terre. Cette lecture spirituelle ne constitue pas un diagnostic médical.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "Tanya — texte original",
+          "title": "La bonté naturelle",
+          "text": "וְגַם מִדּוֹת טוֹבוֹת שֶׁבְּטֶבַע כָּל יִשְׂרָאֵל בְּתוֹלְדוֹתָם, כְּמוֹ רַחֲמָנוּת וּגְמִילוּת חֲסָדִים – בָּאוֹת מִמֶּנָּה.",
+          "translation": [
+            "Les bonnes qualités présentes naturellement chez Israël dès la naissance, comme la compassion et la bienfaisance, proviennent aussi d’elle."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "Yevamot 79a cite compassion, pudeur et bienfaisance. L’édition rattache ces dispositions naturelles à l’âme vitale. Il s’agit du cadre théologique du texte, non d’un jugement empirique sur d’autres peuples.",
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "Tanya — texte original",
+          "title": "La Klipat Noga",
+          "text": "כִּי בְּיִשְׂרָאֵל נֶפֶשׁ זוֹ דִּקְלִיפָּה, הִיא מִקְּלִיפַּת נוֹגַהּ, שֶׁיֵּשׁ בָּהּ גַּם כֵּן טוֹב,",
+          "translation": [
+            "Car chez Israël, cette âme issue de la Klipa est de la Klipat Noga, qui contient également du bien."
+          ],
+          "explanation": "",
+          "rashi": [
+            {
+              "text": "",
+              "translation": "L’édition soulève la contradiction entre la provenance de la Klipa et les bonnes qualités, puis introduit une classification des Klipot qui continue à la page 34.",
+              "explanation": ""
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Feu : colère et orgueil ; eau : désir des plaisirs ; air : frivolité et paroles vides ; terre : paresse et tristesse.",
+        "L’âme animale est aussi source de qualités naturelles.",
+        "La Klipat Noga contient également du bien."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Que contient la Klipat Noga ?",
+          "options": [
+            "Du bien également",
+            "Uniquement du mal",
+            "Seulement du feu"
+          ],
+          "correct": 0,
+          "feedback": "Le Tanya explique ainsi les qualités naturelles provenant de l’âme vitale."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quels traits sont liés à la terre ?",
+          "options": [
+            "Paresse et tristesse",
+            "Orgueil et colère",
+            "Vantardise et moquerie"
+          ],
+          "correct": 0,
+          "feedback": "L’analogie est la lourdeur."
+        }
+      ]
+    }
+  ],
+  "chapterSummary": [
+    "Le serment avant la naissance (Nida 30b) pose le paradoxe de se considérer comme Racha sans perdre la joie ni sombrer dans l’indifférence (Avot 2,13).",
+    "Les cinq catégories : Tsadik parfait et imparfait, Benoni, deux niveaux de Racha. Le Zohar distingue le mal annulé du mal soumis au bien.",
+    "Rabba se croit Benoni : une preuve que le Benoni n’est pas une personne ayant moitié de fautes. L’humilité véritable ne repose pas sur le mensonge.",
+    "Iyov soulève la question du libre arbitre ; Nida 16b distingue les conditions de naissance de la conduite morale. La réponse complète reste ouverte.",
+    "La faute et la Techouva changent les qualifications liées à la conduite. Le Benoni ne commet aucune faute, y compris les manquements légers et les obligations positives qu’il peut accomplir.",
+    "שם המושאל : le classement selon le bilan des actes concerne la récompense et la sanction, non la véritable nature du niveau spirituel.",
+    "Le niveau du Benoni est exigeant ; son travail intérieur concerne chacun. La Hassidout vise également la transformation de l’esprit et du cœur.",
+    "Deux âmes complètes, נפש אלקית et נפש בהמית ; les penchants ne sont qu’une partie de leurs facultés. La Klipa voile la sainteté.",
+    "L’âme animale est l’âme vitale : besoins naturels et quatre éléments spirituels (feu : colère et orgueil ; eau : désir des plaisirs ; air : frivolité et paroles vides ; terre : paresse et tristesse).",
+    "Klipat Noga contient aussi du bien : le Tanya rattache les qualités naturelles de compassion et de bienfaisance à l’âme vitale.",
+    "Questions ouvertes : sens précis du serment, différence intérieure du Benoni et du Tsadik imparfait, libre arbitre, interaction des deux âmes, responsabilité et persistance du combat intérieur.",
+    "Page 29 non disponible dans le carnet ; reprise de l’étude page 34. Le chapitre n’est pas terminé."
+  ],
+  "sources": [
+    {
+      "name": "Tanya, Likoutei Amarim 1 — texte hébreu vocalisé (Sefaria, Kehot)",
+      "url": "https://www.sefaria.org/Tanya%2C_Part_I%3B_Likkutei_Amarim.1"
+    }
+  ]
+}
