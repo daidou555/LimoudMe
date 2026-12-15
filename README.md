@@ -29,3 +29,10 @@ Le lecteur conserve la lecture passage par passage, les commentaires, les synth�
 Pour tester : servir les fichiers via HTTP (par exemple `python -m http.server 8000`), ouvrir l'accueil, naviguer dans chaque domaine, ouvrir une unité, reprendre un passage, puis revenir au dossier. Vérifier également l'ouverture d'un ancien lien sans paramètre `unite`.
 
 Aucune modification de code du lecteur n'est nécessaire pour ajouter un dossier ou un contenu conforme au format existant.
+
+## Règles éditoriales — contenus publics
+
+- Publier uniquement les textes classiques dont la version utilisée autorise la diffusion, avec les références nécessaires.
+- Rédiger les traductions françaises et les explications pédagogiques propres à Limoud Me à partir des textes classiques. Les distinguer du texte original et des commentaires historiques cités.
+- Ne pas reproduire, traduire intégralement ou adapter de manière suivie les commentaires d’éditions contemporaines sans autorisation. Ne pas supprimer une attribution requise par une licence.
+- Ne pas publier les photographies d’éditions ni les échanges personnels d’étude.
