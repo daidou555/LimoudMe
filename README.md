@@ -1,6 +1,38 @@
 # LimoudMe
 
-Compagnon d'étude et de révision des textes talmudiques. Site statique, sans backend.
+Compagnon d'étude personnelle et de révision des textes religieux juifs (Michna, Guemara, Halakha, Tanya et autres ouvrages). Application statique, sans backend.
+
+- Application : https://daidou555.github.io/LimoudMe/
+- Dépôt : https://github.com/daidou555/LimoudMe
+- Branche principale : `main`
+
+**Ce README est le référentiel commun des agents ChatGPT : méthode d'étude, règles éditoriales, consignes de contribution et format technique.** Le consulter dans sa version actuelle avant chaque contribution. Limoud Me est le support privilégié de conservation des études, en remplacement de Notion. Chaque conversation peut être consacrée à un domaine ou à un ouvrage.
+
+## Méthode d'étude et fidélité aux sources
+
+- Étudier progressivement, phrase par phrase. Présenter l'original hébreu ou araméen avec les nikoudot lorsqu'ils sont disponibles et vérifiés, sa traduction française intégrale, puis les explications pédagogiques séparées.
+- Consulter et vérifier la source originale. Traduire fidèlement chaque mot ou élément significatif, proposition, condition, exception, objection, réponse, référence et nuance. Ne jamais substituer une synthèse, une reformulation libre ou une interprétation personnelle à la traduction. Signaler les incertitudes, variantes et passages incomplets ou illisibles ; ne rien inventer.
+- Appliquer la même exigence aux commentaires classiques : notamment Bartenoura pour la Michna et Rachi pour la Guemara, sauf demande différente. Distinguer leur texte original, leur traduction intégrale et leur explication. Pour les commentaires contemporains protégés, respecter les droits d'auteur ; ne pas présenter une synthèse comme une traduction.
+- Expliquer en profondeur les raisonnements, les rapprochements de versets, les expressions et termes techniques, les différents avis ; ajouter des exemples concrets lorsqu'ils aident. Pour la Halakha, distinguer la règle, ses conditions, ses exceptions et les divergences attestées. Ne pas présenter une interprétation personnelle comme un enseignement du texte ou une halakha tranchée.
+- Pour le Tanya, rédiger des explications indépendantes à partir des sources classiques, sans reproduire de commentaire moderne protégé.
+- Confronter la traduction au texte original avant publication. Corriger aussi les traductions déjà présentes lorsqu'elles se révèlent incomplètes ou trop synthétiques, dans le respect des droits de diffusion.
+- Prévoir une synthèse des enseignements et un QCM cohérent avec le texte étudié. Une synthèse complète l'étude mais ne remplace jamais la traduction.
+- Enrichir progressivement le corpus linguistique indépendant, notamment à partir de la Guemara : vocabulaire araméen, expressions talmudiques, structures grammaticales et syntaxiques réutilisables. Vérifier les doublons avant tout ajout.
+- Préférer les intitulés hébreux pour les références de pages et chapitres lorsqu'ils sont appropriés (par exemple ב ע״ב), sans changer les identifiants techniques ASCII.
+
+## Contribution et maintenance
+
+Chaque agent est responsable du corpus de sa conversation. Avant toute contribution, lire ce README et `AGENTS.md`, puis consulter les fichiers JSON existants du domaine : vérifier le point de reprise, les sources et les doublons.
+
+- Alimenter progressivement Limoud Me avec les études réalisées ensemble. Ajouter ou compléter les fichiers JSON, les dossiers, les ouvrages, les chapitres, les pages et le catalogue générique selon le format documenté ci-dessous.
+- Les agents disposant de l'accès GitHub effectuent concrètement les modifications demandées dans le dépôt. Sinon, signaler le blocage ; ne pas prétendre avoir publié.
+- Préserver les identifiants, les champs existants, les autres études et la progression. Ne pas réordonner les passages déjà étudiés sans nécessité : la reprise dépend aussi de leur position. Les corrections de contenu doivent rester ciblées.
+- Les agents de contenu ne modifient pas le lecteur HTML/JS pour alimenter le corpus. Une conversation dédiée assure le développement et la maintenance ; lui proposer les besoins fonctionnels nouveaux. Privilégier la simplicité, la généricité et la réutilisation ; ne pas introduire de dépendance, backend ou architecture supplémentaire sans demande.
+- Repartir du dernier état des fichiers pour ne pas écraser le travail des autres agents. Limiter le diff au périmètre demandé.
+- Avant publication, vérifier le JSON, les identifiants, les champs obligatoires, les indices de QCM, les sources et licences, les liens du catalogue et les éventuels fichiers d'illustration. Relire le contenu et respecter les consignes de publication de l'utilisateur.
+- Après chaque contribution, indiquer les contenus ajoutés ou corrigés, les éventuelles illustrations, les points restant à étudier, les vérifications, les liens et les limites. Distinguer commit, intégration et déploiement.
+
+La priorité reste la fidélité aux sources, la qualité de l'étude, la compréhension réelle du texte et le plaisir d'apprendre.
 
 ## Bibliothèque d'étude
 
@@ -31,6 +63,8 @@ Pour tester : servir les fichiers via HTTP (par exemple `python -m http.server 8
 Aucune modification de code du lecteur n'est nécessaire pour ajouter un dossier ou un contenu conforme au format existant.
 
 ## Règles éditoriales — contenus publics
+
+Le dépôt et l'application sont publics. Ne publier aucune donnée personnelle, aucun secret ni échange privé.
 
 - Publier uniquement les textes classiques dont la version utilisée autorise la diffusion, avec les références nécessaires.
 - Rédiger les traductions françaises et les explications pédagogiques propres à Limoud Me à partir des textes classiques. Les distinguer du texte original et des commentaires historiques cités.
@@ -79,11 +113,11 @@ Exemple minimal illustratif :
 - Unité : `id` unique dans toute la bibliothèque, `name`, `passages` ordonnés et non vides, `summary` (liste de chaînes), `quiz` non vide. `page` est une métadonnée facultative existante ; `summaryVisualAids` est une liste facultative d'aides visuelles de synthèse (voir ci-dessous).
 - Passage : `id` unique dans son unité, `kind`, `title`, `text` (original hébreu/araméen), `translation` (liste de paragraphes), `explanation` (chaîne, éventuellement vide), `rashi` (liste, éventuellement vide). Le nom technique historique `rashi` sert aussi à Bartenoura et aux autres commentaires : ne pas le renommer. Chaque commentaire possède `text`, `translation`, `explanation` (chaînes). Les passages exclusivement explicatifs peuvent avoir `text` vide et doivent être identifiés comme tels.
 - QCM : `id` recommandé, `prompt`, `options` (au moins deux réponses distinctes), `correct` (index entier à partir de zéro), `feedback`.
-- Révisions linguistiques : `contenu.json` contient `version: 1`, `title` et `cards`. Chaque carte : `id` stable unique, `category` parmi VOC, GRAM, SYNT, EXPR, `front`, `back`, `note`, `source` (chaînes), `rtl` (booléen). Vérifier les doublons et conserver les archives.
+- Révisions linguistiques : `contenu.json` contient `version: 1`, `title` et `cards`. Chaque carte : `id` stable unique, `category` parmi VOC, GRAM, SYNT, EXPR, `front`, `back`, `note`, `source` (chaînes), `rtl` (booléen). Vérifier les doublons et conserver les archives. Le corpus est trié dynamiquement à l'affichage selon l'alphabet hébreu, sans tenir compte des nikoudot ; il n'est pas nécessaire de réordonner les cartes dans le JSON. Les révisions restent mélangées.
 
 ### Aides visuelles facultatives
 
-Ajouter au passage un unique objet `visualAid` uniquement s'il facilite réellement la compréhension. Il apparaît sous les commentaires, sans écran supplémentaire.
+Ajouter au passage un unique objet `visualAid` uniquement s'il facilite réellement la compréhension. Il apparaît sous les commentaires, sans écran supplémentaire. Pas de décoration ni d'illustrations systématiques : privilégier les schémas spatiaux, dessins explicatifs, représentations d'objets ou de gestes, arbres de décision, diagrammes de raisonnement et tableaux comparatifs. Vérifier chaque flèche, libellé et mesure à partir du texte étudié ; ne jamais inventer un détail rituel. Préférer des supports sobres, originaux, précis et lisibles sur téléphone.
 
 Tableau comparatif (2 à 4 colonnes, cellules textuelles) :
 
@@ -169,4 +203,4 @@ Le moteur [markdown-it](https://github.com/markdown-it/markdown-it) (MIT), versi
 
 ## Travail des agents
 
-Lire [AGENTS.md](AGENTS.md) avant toute contribution au corpus. Ne pas inventer de champs non pris en charge sans accord de développement.
+[AGENTS.md](AGENTS.md) renvoie à ce README, qui centralise les consignes du projet. Ne pas inventer de champs non pris en charge sans accord de développement. Toute évolution des consignes communes doit être documentée ici, plutôt que dupliquée dans plusieurs fichiers.
