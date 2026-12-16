@@ -214,8 +214,8 @@
       "category": "EXPR",
       "front": "דִּילְמָא",
       "back": "Peut-être que…",
-      "note": "Introduit une hypothèse alternative, souvent pour contester une déduction. Exemple : דִּילְמָא בִּיאַת אוֹרוֹ הוּא ? Peut-être s’agit-il du lever du soleil ?",
-      "source": "Berakhot 2b",
+      "note": "Introduit une hypothèse alternative, souvent pour contester une déduction. Exemple : דִּילְמָא בִּיאַת אוֹרוֹ הוּא ? Peut-être s’agit-il du lever du soleil ? Après un verbe de crainte, דִּלְמָא peut aussi signifier « de peur que » ou « que… » : חָיְשִׁינַן דִּלְמָא לֹא מַקִּיף = nous craignons qu’il ne rapproche pas les produits (Bikourim 2:5).",
+      "source": "Berakhot 2b ; Bartenoura, Bikourim 2:5:1",
       "rtl": true
     },
     {
@@ -315,6 +315,69 @@
       "back": "Puisqu’il est enseigné que… déduis-en que…",
       "note": "Structure de déduction : le premier groupe introduit l’indice textuel, le second la conclusion qu’on en tire. Dans 2b, la sortie des étoiles confirme l’interprétation du verset.",
       "source": "Berakhot 2b",
+      "rtl": true
+    },
+    {
+      "id": "e19",
+      "category": "EXPR",
+      "front": "דְּהָא",
+      "back": "Car, en effet, puisque",
+      "note": "Introduit une justification. דְּ relie la proposition à ce qui précède ; הָא souligne le fait invoqué. Ici : דְּהָא דְאֵין… = car, si… ne… pas, c’est que… (construction explicative, non une condition hypothétique).",
+      "source": "Bartenoura, Bikourim 2:5:1",
+      "rtl": true
+    },
+    {
+      "id": "e20",
+      "category": "EXPR",
+      "front": "הַיְנוּ טַעְמָא",
+      "back": "En voici la raison / telle est la raison",
+      "note": "הַיְנוּ = c’est cela ; טַעְמָא = la raison. Annonce l’explication d’une règle, souvent suivi de מִשּׁוּם דְּ…",
+      "source": "Bartenoura, Bikourim 2:5:1",
+      "rtl": true
+    },
+    {
+      "id": "e21",
+      "category": "EXPR",
+      "front": "מִשּׁוּם דְּ…",
+      "back": "Parce que… / du fait que…",
+      "note": "Introduit la cause. Exemple : מִשּׁוּם דְּבָעִינַן מֻקָּף = parce que nous exigeons la proximité des produits.",
+      "source": "Bartenoura, Bikourim 2:5:1",
+      "rtl": true
+    },
+    {
+      "id": "e22",
+      "category": "EXPR",
+      "front": "בָּעִינַן",
+      "back": "Nous avons besoin de / nous exigeons",
+      "note": "Dans un raisonnement halakhique, indique une condition requise. Exemple : בָּעִינַן מֻקָּף = nous exigeons que les produits soient réunis à proximité.",
+      "source": "Bartenoura, Bikourim 2:5:1",
+      "rtl": true
+    },
+    {
+      "id": "e23",
+      "category": "EXPR",
+      "front": "חָיְשִׁינַן דִּלְמָא…",
+      "back": "Nous craignons que…",
+      "note": "Introduit le risque qui motive une restriction. Exemple : וְחָיְשִׁינַן דִּלְמָא לֹא מַקִּיף = et nous craignons qu’il ne réunisse pas les produits à proximité.",
+      "source": "Bartenoura, Bikourim 2:5:1",
+      "rtl": true
+    },
+    {
+      "id": "e24",
+      "category": "EXPR",
+      "front": "מִסְתְּפֵי",
+      "back": "Il a peur / il craint",
+      "note": "Avec דְּ : דְּמִסְתְּפֵי = parce qu’il a peur. Exemple : דְּמִסְתְּפֵי דִּלְמָא נָגַע הַטָּהוֹר בַּטָּמֵא = parce qu’il craint que le pur ne touche l’impur.",
+      "source": "Bartenoura, Bikourim 2:5:1",
+      "rtl": true
+    },
+    {
+      "id": "s13",
+      "category": "SYNT",
+      "front": "דְּהָא דְּ… הַיְנוּ טַעְמָא מִשּׁוּם דְּ…",
+      "back": "Car la raison pour laquelle… est que…",
+      "note": "Structure de justification : 1. rappeler la règle ; 2. annoncer sa raison ; 3. donner la cause. Dans Bikourim 2:5, la Térouma ordinaire ne se prélève pas du pur pour l’impur parce que la proximité est exigée et que l’on craint que le propriétaire ne la respecte pas, par peur d’un contact.",
+      "source": "Bartenoura, Bikourim 2:5:1",
       "rtl": true
     }
   ],
