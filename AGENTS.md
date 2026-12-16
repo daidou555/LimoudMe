@@ -16,6 +16,8 @@ Application statique destinée à l’étude personnelle, phrase par phrase. Le 
 - Donner une synthèse et un QCM cohérents. Pour la Guemara, enrichir si utile le corpus araméen indépendant avec expressions, vocabulaire, grammaire et syntaxe ; vérifier les doublons. Conserver les références et respecter les licences des versions utilisées, même pour des textes anciens.
 - Préférer les intitulés hébreux pour les références de pages et chapitres lorsqu'ils sont appropriés (par exemple ב ע״ב), sans changer les identifiants techniques ASCII.
 
+- Utiliser le Markdown avec mesure dans les traductions, explications, synthèses et QCM selon le README : gras pour les notions essentielles, listes, sous-titres ou tableaux courts pour clarifier les raisonnements. Conserver les textes originaux en texte brut ; ne jamais remplacer une traduction intégrale par une synthèse. Ne pas utiliser de HTML ni d'images Markdown.
+
 ## Aides visuelles
 
 Pas d'images de décoration, ni de visuels systématiques. Si une situation concrète, un raisonnement, une comparaison ou une configuration spatiale gagne à être visualisée, utiliser le champ facultatif `visualAid` décrit dans le README. Préférer un tableau court pour comparer des cas et un schéma original simple pour une disposition ou un geste. Vérifier le sens de chaque flèche, libellé et mesure à partir du texte étudié. Ne jamais inventer un détail rituel. Prévoir un texte alternatif et une légende ; aucun lien d'image externe ni photo d'édition.
