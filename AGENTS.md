@@ -22,6 +22,8 @@ Application statique destinée à l’étude personnelle, phrase par phrase. Le 
 
 Pas d'images de décoration, ni de visuels systématiques. Si une situation concrète, un raisonnement, une comparaison ou une configuration spatiale gagne à être visualisée, utiliser le champ facultatif `visualAid` décrit dans le README. Préférer un tableau court pour comparer des cas et un schéma original simple pour une disposition ou un geste. Vérifier le sens de chaque flèche, libellé et mesure à partir du texte étudié. Ne jamais inventer un détail rituel. Prévoir un texte alternatif et une légende ; aucun lien d'image externe ni photo d'édition.
 
+Pour la synthèse d'une unité, utiliser si pertinent `summaryVisualAids`, tableau facultatif d'objets au même format que `visualAid` (images SVG ou autres formats locaux autorisés, tableaux comparatifs, légendes individuelles et textes alternatifs). Les placer dans l'ordre pédagogique souhaité et réutiliser les fichiers existants lorsque possible. Conserver `summary` comme liste de chaînes et ne pas ajouter d'aides systématiquement. Ne pas modifier le lecteur pour alimenter ce champ ; voir le README.
+
 ## Contrôle et livraison
 
 Vérifier le JSON, les identifiants, les champs obligatoires, les indices de QCM, les sources/licences, les liens du catalogue et les éventuels fichiers d'illustration. Relire le contenu et limiter le diff. Pour les modifications concurrentes, repartir du dernier fichier et ne jamais écraser le travail d'un autre agent. Ne pas ajouter de dépendance, backend ou architecture supplémentaire sans demande. Respecter les consignes de publication de l'utilisateur ; ne pas confondre commit et déploiement. Communiquer les liens, ce qui a changé et ce qui n'a pas pu être vérifié.
