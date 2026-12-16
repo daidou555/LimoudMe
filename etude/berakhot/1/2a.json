@@ -19,11 +19,11 @@
         "title": "Début et fin selon Rabbi Eliézer",
         "text": "מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בָּעֲרָבִין? מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִים לֶאֱכוֹל בִּתְרוּמָתָן. עַד סוֹף הָאַשְׁמוּרָה הָרִאשׁוֹנָה. דִּבְרֵי רַבִּי אֱלִיעֶזֶר.",
         "translation": [
-          "À partir de quand récite-t-on le Chéma du soir ?",
+          "**À partir de quand** récite-t-on le Chéma du soir ?",
           "À partir du moment où les Cohanim entrent pour manger leur Térouma.",
-          "Jusqu’à la fin de la première veille : avis de Rabbi Eliézer."
+          "Jusqu’à la **fin de la première veille** : avis de Rabbi Eliézer."
         ],
-        "explanation": "Le repère initial concerne des Cohanim qui ont retrouvé le droit de manger la Térouma. Rabbi Eliézer comprend בשכבך comme le temps où les hommes vont se coucher.",
+        "explanation": "Le **repère initial** concerne des Cohanim qui ont retrouvé le **droit de manger la Térouma**. Rabbi Eliézer comprend בשכבך comme le **temps où les hommes vont se coucher**.",
         "rashi": [
           {
             "text": "מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בָּעֲרָבִין. מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִים לֶאֱכוֹל בִּתְרוּמָתָן – כֹּהֲנִים שֶׁנִּטְמְאוּ וְטָבְלוּ וְהֶעֱרִיב שִׁמְשָׁן וְהִגִּיעַ עִתָּם לֶאֱכוֹל בִּתְרוּמָה:",
@@ -31,7 +31,7 @@
           },
           {
             "text": "עַד סוֹף הָאַשְׁמוּרָה הָרִאשׁוֹנָה – שְׁלִישׁ הַלַּיְלָה כִּדְמְפָרֵשׁ בַּגְּמָרָא (דַּף ג.) וּמִשָּׁם וָאֵילָךְ עָבַר זְמַן דְּלָא מִקְרֵי תּוּ זְמַן שְׁכִיבָה וְלָא קָרִינַן בֵּיהּ בְּשָׁכְבְּךָ וּמִקַּמֵּי הָכִי נָמֵי לָאו זְמַן שְׁכִיבָה לְפִיכָךְ הַקּוֹרֵא קוֹדֶם לָכֵן לֹא יָצָא יְדֵי חוֹבָתוֹ. אִם כֵּן לָמָּה קוֹרִין אוֹתָהּ בְּבֵית הַכְּנֶסֶת כְּדֵי לַעֲמוֹד בִּתְפִלָּה מִתּוֹךְ דִּבְרֵי תוֹרָה וְהָכִי תַּנְיָא בְּבָרַיי' בִּבְרָכוֹת יְרוּשַׁלְמִי. וּלְפִיכָךְ חוֹבָה עָלֵינוּ לִקְרוֹתָהּ מִשֶּׁתֶּחְשַׁךְ. וּבִקְרִיאַת פָּרָשָׁה רִאשׁוֹנָה שֶׁאָדָם קוֹרֵא עַל מִטָּתוֹ יָצָא:",
-            "translation": "La première veille est un tiers de la nuit. Selon Rabbi Eliézer, après ce délai on ne parle plus du temps du coucher. Avant la nuit non plus : celui qui lit trop tôt ne s’acquitte pas de son obligation. Pourquoi récite-t-on alors le Chéma à la synagogue ? Pour commencer la prière par des paroles de Torah, comme l’enseigne une Baraïta du Talmud de Jérusalem. Il faut donc le réciter après la tombée de la nuit. Selon Rachi, la récitation du premier paragraphe au coucher permet alors de s’en acquitter, dans le délai requis."
+            "translation": "La **première veille** est un tiers de la nuit.\n\nSelon Rabbi Eliézer, après ce délai on ne parle plus du **temps du coucher**.\n\nAvant la nuit non plus : celui qui lit trop tôt ne s’acquitte pas de son obligation.\n\nPourquoi récite-t-on alors le Chéma à la synagogue ? Pour commencer la prière par des paroles de Torah, comme l’enseigne une Baraïta du Talmud de Jérusalem.\n\nIl faut donc le réciter après la **tombée de la nuit**.\n\nSelon Rachi, la récitation du premier paragraphe au coucher permet alors de s’en acquitter, dans le délai requis."
           }
         ]
       },
@@ -41,9 +41,9 @@
         "title": "L’avis des Sages",
         "text": "וַחֲכָמִים אוֹמְרִים: עַד חֲצוֹת.",
         "translation": [
-          "Les Sages disent : jusqu’à minuit."
+          "Les Sages disent : **jusqu’à minuit**."
         ],
-        "explanation": "Minuit est une limite protectrice fixée par les Sages.",
+        "explanation": "Minuit est une **limite protectrice** fixée par les Sages.",
         "rashi": []
       },
       {
@@ -52,13 +52,13 @@
         "title": "L’avis de Rabban Gamliel",
         "text": "רַבָּן גַּמְלִיאֵל אוֹמֵר עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר.",
         "translation": [
-          "Rabban Gamliel dit : jusqu’à l’aube."
+          "Rabban Gamliel dit : **jusqu’à l’aube**."
         ],
-        "explanation": "Pour Rabban Gamliel, toute la nuit est un temps de coucher.",
+        "explanation": "Pour Rabban Gamliel, **toute la nuit** est un temps de coucher.",
         "rashi": [
           {
             "text": "עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר – שֶׁכָּל הַלַּיְלָה קָרוּי זְמַן שְׁכִיבָה:",
-            "translation": "Car toute la nuit est appelée temps du coucher."
+            "translation": "Car toute la nuit est appelée **temps du coucher**."
           }
         ]
       },
@@ -69,10 +69,10 @@
         "text": "מַעֲשֶׂה וּבָאוּ בָנָיו מִבֵּית הַמִּשְׁתֶּה, אָמְרוּ לוֹ: לֹא קָרִינוּ אֶת שְׁמַע, אָמַר לָהֶם: אִם לֹא עָלָה עַמּוּד הַשַּׁחַר חַיָּיבִין אַתֶּם לִקְרוֹת. וְלֹא זוֹ בִּלְבַד אָמְרוּ, אֶלָּא כָּל מַה שֶּׁאָמְרוּ חֲכָמִים ״עַד חֲצוֹת״, מִצְוָתָן עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר.",
         "translation": [
           "Ses fils revinrent d’un banquet et lui dirent : nous n’avons pas récité le Chéma.",
-          "Il leur dit : si l’aube n’est pas levée, vous devez le réciter.",
-          "Ce n’est pas le seul cas : chaque fois que les Sages disent « jusqu’à minuit », le délai fondamental de ces mitsvot s’étend jusqu’à l’aube."
+          "Il leur dit : si **l’aube** n’est pas levée, vous devez le réciter.",
+          "Ce n’est pas le seul cas : chaque fois que les Sages disent « **jusqu’à minuit** », le **délai fondamental** de ces mitsvot s’étend jusqu’à l’aube."
         ],
-        "explanation": "Le récit illustre le délai de l’aube et distingue le temps fondamental de la limite préventive.",
+        "explanation": "Le récit illustre le **délai de l’aube** et distingue le **temps fondamental** de la **limite préventive**.",
         "rashi": [],
         "visualAid": {
           "type": "image",
@@ -87,10 +87,10 @@
         "title": "Sacrifices et limite protectrice",
         "text": "הֶקְטֵר חֲלָבִים וְאֵבָרִים, מִצְוָתָן עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר וְכָל הַנֶּאֱכָלִים לְיוֹם אֶחָד, מִצְוָתָן עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר. אִם כֵּן, לָמָה אָמְרוּ חֲכָמִים ״עַד חֲצוֹת״ — כְּדֵי לְהַרְחִיק אָדָם מִן הָעֲבֵירָה:",
         "translation": [
-          "Les graisses et les membres des sacrifices peuvent être brûlés jusqu’à l’aube, et les sacrifices consommables un jour peuvent être mangés jusqu’à l’aube.",
-          "Pourquoi les Sages ont-ils alors dit « jusqu’à minuit » ? Pour éloigner l’homme de la transgression."
+          "Les graisses et les membres des sacrifices peuvent être brûlés **jusqu’à l’aube**, et les sacrifices consommables un jour peuvent être mangés **jusqu’à l’aube**.",
+          "Pourquoi les Sages ont-ils alors dit « **jusqu’à minuit** » ? Pour éloigner l’homme de la transgression."
         ],
-        "explanation": "Rachi précise que la limite de minuit concerne la récitation du Chéma et la consommation des sacrifices, pas la combustion des graisses et des membres.",
+        "explanation": "Rachi précise que la **limite de minuit** concerne la **récitation du Chéma** et la **consommation des sacrifices**, **pas la combustion des graisses et des membres**.",
         "rashi": [
           {
             "text": "הֶקְטֵר חֲלָבִים וְאֵבָרִים – שֶׁל קָרְבָּנוֹת שֶׁנִּזְרַק דָּמָן בַּיּוֹם:",
@@ -98,7 +98,7 @@
           },
           {
             "text": "מִצְוָתָן – לְהַעֲלוֹת כָּל הַלַּיְלָה וְאֵינָן נִפְסָלִים בְּלִינָה עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר וְהֵן לְמַטָּה מִן הַמִּזְבֵּחַ דִּכְתִיב וְלֹא יָלִין לַבֹּקֶר (שְׁמוֹת ל״ד:כ״ה):",
-            "translation": "On peut les faire monter sur l’autel toute la nuit ; ils ne deviennent pas impropres par le passage de la nuit avant l’aube tant qu’ils sont au-dessous de l’autel."
+            "translation": "On peut les faire monter sur l’autel toute la nuit ; ils ne deviennent pas impropres par le passage de la nuit avant **l’aube** tant qu’ils sont au-dessous de l’autel."
           },
           {
             "text": "חֲלָבִים – שֶׁל כָּל קָרְבָּנוֹת:",
@@ -118,15 +118,15 @@
           },
           {
             "text": "עַד שֶׁיַּעֲלֶה עַמּוּד הַשַּׁחַר – וְהוּא מְבִיאָן לִהְיוֹת נוֹתָר דִּכְתִיב בְּתוֹדָה לֹא יַנִּיחַ מִמֶּנּוּ עַד בֹּקֶר (וַיִּקְרָא ז׳:ט״ו) וְכֻלָּם מִתּוֹדָה יִלָּמְדוּ:",
-            "translation": "À l’aube ils deviennent notar, reste interdit, comme l’enseigne le verset sur la Toda ; les autres en sont déduits."
+            "translation": "À **l’aube** ils deviennent **notar**, reste interdit, comme l’enseigne le verset sur la Toda ; les autres en sont déduits."
           },
           {
             "text": "אִם כֵּן לָמָּה אָמְרוּ חֲכָמִים עַד חֲצוֹת – בִּקְרִיאַת שְׁמַע וּבַאֲכִילַת קָדָשִׁים:",
-            "translation": "La question de minuit porte sur le Chéma et la consommation des sacrifices."
+            "translation": "La question de **minuit** porte sur le Chéma et la **consommation des sacrifices**."
           },
           {
             "text": "כְּדֵי לְהַרְחִיק אָדָם מִן הָעֲבֵירָה – וַאֲסָרוּם בַּאֲכִילָה קוֹדֶם זְמַנָּן כְּדֵי שֶׁלֹּא יָבֹא לְאוֹכְלָן לְאַחַר עַמּוּד הַשַּׁחַר וְיִתְחַיֵּיב כָּרֵת וְכֵן בִּקְרִיאַת שְׁמַע לְזָרֵז אֶת הָאָדָם שֶׁלֹּא יֹאמַר יֵשׁ לִי עוֹד שְׁהוּת וּבְתוֹךְ כָּךְ יַעֲלֶה עַמּוּד הַשַּׁחַר וְעָבַר לוֹ הַזְּמַן. וְהֶקְטֵר חֲלָבִים דְּקָתָנֵי הָכָא לֹא אָמְרוּ בוֹ חֲכָמִים עַד חֲצוֹת כְּלָל וְלֹא נָקַט לְהוּ הָכָא אֶלָּא לְהוֹדִיעַ שֶׁכָּל דָּבָר הַנּוֹהֵג בַּלַּיְלָה כָּשֵׁר כָּל הַלַּיְלָה. וְהָכִי נָמֵי תְּנַן בְּפֶרֶק שֵׁנִי דִּמְגִילָּה (דַּף כ:) כָּל הַלַּיְלָה כָּשֵׁר לִקְצִירַת הָעוֹמֶר וּלְהֶקְטֵר חֲלָבִים וְאֵבָרִים:",
-            "translation": "Les Sages anticipent la limite pour empêcher une consommation après l’aube, passible de karet, et pour encourager à réciter le Chéma avant qu’il ne soit trop tard. Ils n’ont fixé aucune limite de minuit pour la combustion des graisses : elle illustre le principe selon lequel une mitsva nocturne est valable toute la nuit, également enseigné dans Meguila 20b."
+            "translation": "Les Sages anticipent la limite pour empêcher une consommation après **l’aube**, passible de **karet**, et pour encourager à réciter le Chéma avant qu’il ne soit trop tard.\n\nIls n’ont fixé aucune limite de **minuit** pour la combustion des graisses : elle illustre le principe selon lequel une mitsva nocturne est valable toute la nuit, également enseigné dans Meguila 20b."
           }
         ],
         "visualAid": {
@@ -162,9 +162,9 @@
         "title": "Pourquoi commencer par « à partir de quand » ?",
         "text": "גְּמָ׳ תַּנָּא הֵיכָא קָאֵי דְּקָתָנֵי ״מֵאֵימָתַי״?",
         "translation": [
-          "Sur quel enseignement le Tanna s’appuie-t-il pour demander « à partir de quand » ?"
+          "Sur quel enseignement le Tanna s’appuie-t-il pour demander « **à partir de quand** » ?"
         ],
-        "explanation": "La Michna semble présupposer l’obligation du Chéma sans l’avoir enseignée.",
+        "explanation": "La Michna semble **présupposer l’obligation du Chéma** sans l’avoir enseignée.",
         "rashi": [
           {
             "text": "הֵיכָא קָאֵי – מֵהֵיכָא קָא סָלִיק דְּתָנָא בֵּיהּ חוֹבַת קְרִיאַת שְׁמַע שֶׁהִתְחִיל לִשְׁאוֹל כָּאן זְמַן הַקְּרִיאָה:",
@@ -180,7 +180,7 @@
         "translation": [
           "Et de plus, pourquoi enseigne-t-il d’abord le soir ? Qu’il enseigne d’abord le matin !"
         ],
-        "explanation": "La Guemara questionne l’ordre dans lequel les lois du soir et du matin sont exposées.",
+        "explanation": "La Guemara questionne **l’ordre** dans lequel les lois du **soir et du matin** sont exposées.",
         "rashi": []
       },
       {
@@ -192,7 +192,7 @@
           "Le Tanna s’appuie sur le verset, car il est écrit : « Lorsque tu te couches et lorsque tu te lèves ».",
           "Et voici ce qu’il enseigne : quand est le moment du Chéma du coucher ? Dès que les Cohanim entrent pour manger leur Térouma."
         ],
-        "explanation": "La Torah a déjà enseigné l’obligation ; l’ordre du verset explique aussi pourquoi le soir précède le matin.",
+        "explanation": "La Torah a **déjà enseigné l’obligation** ; **l’ordre du verset** explique aussi pourquoi le soir précède le matin.",
         "rashi": [
           {
             "text": "אַקְּרָא קָאֵי – וְשָׁם לָמַד חוֹבַת הַקְּרִיאָה:",
@@ -208,7 +208,7 @@
         "translation": [
           "Autre explication : il apprend cet ordre de la création du monde, car il est écrit : « Il fut soir, il fut matin, un jour ». "
         ],
-        "explanation": "Cette autre explication concerne l’ordre soir–matin, non l’origine de l’obligation.",
+        "explanation": "Cette autre explication concerne **l’ordre soir–matin**, **non l’origine de l’obligation**.",
         "rashi": [
           {
             "text": "וְאִי בָּעֵית אֵימָא – הָא דְּתָנָא עַרְבִין בְּרֵישָׁא יָלֵיף מִבְּרִיָּיתוֹ שֶׁל עוֹלָם:",
@@ -224,7 +224,7 @@
         "translation": [
           "S’il en est ainsi, pourquoi la Michna enseigne-t-elle plus loin : « Le matin, on récite deux bénédictions avant le Chéma et une après ; le soir, deux avant et deux après » ? Qu’elle enseigne d’abord celles du soir !"
         ],
-        "explanation": "La suite de la Michna semble inverser l’ordre annoncé.",
+        "explanation": "La suite de la Michna semble **inverser l’ordre annoncé**.",
         "rashi": []
       },
       {
@@ -235,11 +235,11 @@
         "translation": [
           "Le Tanna commence par le soir, puis enseigne le matin. Puisqu’il traite déjà du matin, il développe les sujets du matin, puis revient aux sujets du soir."
         ],
-        "explanation": "Le Tanna développe le sujet du matin parce qu’il vient de l’aborder.",
+        "explanation": "Le Tanna **développe le sujet du matin** parce qu’il vient de l’aborder.",
         "rashi": [
           {
             "text": "וַהֲדַר תָּנָא בְּשַׁחֲרִית – מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בְּשַׁחֲרִית:",
-            "translation": "Puis il enseigne : à partir de quand récite-t-on le Chéma du matin ?"
+            "translation": "Puis il enseigne : **à partir de quand** récite-t-on le Chéma du matin ?"
           }
         ]
       },
@@ -250,13 +250,13 @@
         "text": "אָמַר מָר מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִים לֶאֱכוֹל בִּתְרוּמָתָן. מִכְּדִי כֹּהֲנִים אֵימַת קָא אָכְלִי תְּרוּמָה? — מִשְּׁעַת צֵאת הַכּוֹכָבִים, לִתְנֵי: ״מִשְּׁעַת צֵאת הַכּוֹכָבִים״!",
         "translation": [
           "Le maître a dit : dès que les Cohanim entrent pour manger leur Térouma.",
-          "Puisque les Cohanim mangent la Térouma à la sortie des étoiles, pourquoi ne pas enseigner directement : « À partir de la sortie des étoiles » ?"
+          "Puisque les Cohanim mangent la Térouma à la **sortie des étoiles**, pourquoi ne pas enseigner directement : « À partir de la **sortie des étoiles** » ?"
         ],
-        "explanation": "La Guemara cherche pourquoi le Tanna choisit un repère indirect.",
+        "explanation": "La Guemara cherche pourquoi le Tanna choisit un **repère indirect**.",
         "rashi": [
           {
             "text": "מִשְּׁעַת צֵאת הַכּוֹכָבִים – שֶׁהוּא גְּמַר בִּיאַת הַשֶּׁמֶשׁ כִּדְיָלֵיף לְקַמָּן (עַמּוּד ב):",
-            "translation": "La sortie des étoiles marque l’achèvement du coucher du soleil, comme il sera expliqué en 2b."
+            "translation": "La **sortie des étoiles** marque l’achèvement du coucher du soleil, comme il sera expliqué en 2b."
           }
         ]
       },
@@ -266,10 +266,10 @@
         "title": "L’enseignement supplémentaire",
         "text": "מִלְּתָא אַגַּב אוֹרְחֵיהּ קָמַשְׁמַע לַן — כֹּהֲנִים אֵימַת קָא אָכְלִי בִּתְרוּמָה — מִשְּׁעַת צֵאת הַכּוֹכָבִים. וְהָא קָמַשְׁמַע לַן דְּכַפָּרָה לָא מְעַכְּבָא. כִּדְתַנְיָא: ״וּבָא הַשֶּׁמֶשׁ וְטָהֵר״ — בִּיאַת שִׁמְשׁוֹ מְעַכַּבְתּוֹ מִלֶּאֱכוֹל בִּתְרוּמָה, וְאֵין כַּפָּרָתוֹ מְעַכַּבְתּוֹ מִלֶּאֱכוֹל בִּתְרוּמָה.",
         "translation": [
-          "La Michna nous enseigne au passage que les Cohanim mangent la Térouma dès la sortie des étoiles, et que leur sacrifice de purification ne fait pas obstacle.",
-          "Comme l’enseigne une Baraïta : « Le soleil se couche et il est pur » — l’attente du coucher du soleil l’empêche de manger la Térouma, mais son sacrifice de purification ne l’en empêche pas."
+          "La Michna nous enseigne au passage que les Cohanim mangent la Térouma dès la **sortie des étoiles**, et que leur **sacrifice de purification** ne fait pas obstacle.",
+          "Comme l’enseigne une Baraïta : « Le soleil se couche et il est pur » — l’attente du coucher du soleil l’empêche de manger la Térouma, mais son **sacrifice de purification** ne l’en empêche pas."
         ],
-        "explanation": "Un Cohen qui doit encore apporter un sacrifice le lendemain n’a pas à l’attendre pour manger la Térouma après la purification et la tombée de la nuit.",
+        "explanation": "Un Cohen qui doit encore apporter un sacrifice le lendemain **n’a pas à l’attendre** pour manger la Térouma après la purification et la **tombée de la nuit**.",
         "rashi": [],
         "visualAid": {
           "type": "image",
@@ -286,17 +286,17 @@
         "translation": [
           "D’où sait-on que « le soleil vient » désigne ici son coucher et que « il est pur » signifie que le jour a disparu ? La question se poursuit en 2b."
         ],
-        "explanation": "La discussion sur l’interprétation du verset se poursuit sur l’amoud suivant.",
+        "explanation": "La discussion sur l’interprétation du verset **se poursuit sur l’amoud suivant**.",
         "rashi": []
       }
     ],
     "summary": [
-      "Le Chéma du soir débute au moment où les Cohanim peuvent manger leur Térouma : la sortie des étoiles.",
-      "Rabbi Eliézer : fin de la première veille (un tiers de la nuit). Les Sages : minuit. Rabban Gamliel : aube.",
-      "La limite de minuit vise à éloigner de la transgression ; Rachi précise qu’elle ne s’applique pas à la combustion des graisses et des membres.",
+      "Le Chéma du soir débute au moment où les Cohanim peuvent manger leur Térouma : la **sortie des étoiles**.",
+      "Rabbi Eliézer : **fin de la première veille** (un tiers de la nuit). Les Sages : **minuit**. Rabban Gamliel : aube.",
+      "La limite de **minuit** vise à éloigner de la transgression ; Rachi précise qu’elle ne s’applique pas à la **combustion des graisses et des membres**.",
       "Selon Rachi, le Chéma de la synagogue récité trop tôt sert à introduire la prière par des paroles de Torah ; l’obligation doit encore être accomplie la nuit.",
       "Le Tanna s’appuie sur בשכבך ובקומך ; l’ordre soir–matin peut aussi être déduit de la création du monde.",
-      "La formulation concernant les Cohanim enseigne également que le sacrifice de purification ne retarde pas le droit de manger la Térouma après la tombée de la nuit."
+      "La formulation concernant les Cohanim enseigne également que le **sacrifice de purification** ne retarde pas le droit de manger la Térouma après la **tombée de la nuit**."
     ],
     "quiz": [
       {
@@ -308,7 +308,7 @@
           "L’aube"
         ],
         "correct": 0,
-        "feedback": "Rachi précise qu’il s’agit du premier tiers de la nuit."
+        "feedback": "Rachi précise qu’il s’agit du **premier tiers de la nuit**."
       },
       {
         "id": "q2",
@@ -319,7 +319,7 @@
           "Parce que les Cohanim mangent à minuit"
         ],
         "correct": 1,
-        "feedback": "Il s’agit d’une limite protectrice."
+        "feedback": "Il s’agit d’une **limite protectrice**."
       },
       {
         "id": "q3",
@@ -330,7 +330,7 @@
           "Ils doivent le réciter si l’aube n’est pas levée"
         ],
         "correct": 2,
-        "feedback": "Le délai fondamental s’étend jusqu’à l’aube selon Rabban Gamliel."
+        "feedback": "Le **délai fondamental** s’étend **jusqu’à l’aube** selon Rabban Gamliel."
       },
       {
         "id": "q4",
@@ -352,7 +352,7 @@
           "La récitation du Chéma"
         ],
         "correct": 1,
-        "feedback": "La combustion reste possible jusqu’à l’aube."
+        "feedback": "La combustion reste possible **jusqu’à l’aube**."
       },
       {
         "id": "q6",
@@ -396,7 +396,7 @@
           "Le sacrifice de purification n’empêche pas de manger la Térouma après la purification et la nuit"
         ],
         "correct": 2,
-        "feedback": "La Baraïta distingue l’attente de la tombée de la nuit de celle du sacrifice."
+        "feedback": "La Baraïta distingue l’attente de la **tombée de la nuit** de celle du sacrifice."
       }
     ]
   },
