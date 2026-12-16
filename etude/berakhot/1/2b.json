@@ -25,12 +25,12 @@
         "translation": [
           "Peut-être s’agit-il de l’apparition de sa lumière, et que signifie « il sera pur » ? Que l’homme sera pur !"
         ],
-        "explanation": "La Guemara poursuit l’objection de 2a : si la venue du soleil désigne le lever du huitième jour, le Cohen devrait attendre son sacrifice de purification. Si elle désigne le coucher, il peut consommer la Térouma après la tombée de la nuit.",
+        "explanation": "La Guemara poursuit l’objection de 2a : si la venue du soleil désigne le **lever du huitième jour**, le Cohen devrait **attendre son sacrifice de purification**.\n\nSi elle **désigne le coucher**, il peut consommer la Térouma **après la tombée de la nuit**.",
         "rashi": [
           {
             "text": "דִּילְמָא בִּיאַת אוֹרוֹ – שֶׁיָּאוֹר הַשֶּׁמֶשׁ בַּיּוֹם הַשְּׁמִינִי וְיִטְהַר הָאִישׁ עַצְמוֹ בַּהֲבָאַת קָרְבְּנוֹתָיו וְאַחַר יֹאכַל:",
-            "translation": "Peut-être l’apparition de sa lumière : que le soleil brille au huitième jour, que l’homme lui-même se purifie en apportant ses sacrifices, et qu’ensuite il mange.",
-            "explanation": "Certaines impuretés nécessitent immersion au septième jour, attente de la nuit, puis sacrifice au huitième. La seconde lecture du verset ferait dépendre la consommation de la dernière étape."
+            "translation": "Peut-être l’apparition de sa lumière : que le soleil brille au **huitième jour**, que l’homme lui-même se purifie en apportant ses sacrifices, et qu’ensuite il mange.",
+            "explanation": "Certaines impuretés nécessitent immersion au **septième jour**, attente de la nuit, puis sacrifice au huitième.\n\nLa seconde lecture du verset ferait dépendre la consommation de la dernière étape."
           }
         ],
         "visualAid": {
@@ -69,7 +69,7 @@
           "Rabba bar Rav Sheila dit : s’il en est ainsi, que le verset dise « et qu’il se purifie ».",
           "Que signifie alors « il sera pur » ? Que le jour s’est achevé, comme disent les gens : « Le soleil s’est couché et le jour s’est dissipé. »"
         ],
-        "explanation": "L'argument oppose וְיִטְהָר, qui aurait exprimé selon cette lecture une purification à accomplir par l’homme, à וְטָהֵר, compris ici comme constat de la fin du jour. La formule populaire confirme cette lecture.",
+        "explanation": "L'argument oppose **וְיִטְהָר**, qui aurait exprimé selon cette lecture une purification à accomplir par l’homme, à **וְטָהֵר**, compris ici comme constat de la **fin du jour**.\n\nLa formule populaire confirme cette lecture.",
         "rashi": [
           {
             "text": "אִם כֵּן – דְּהַאי קְרָא וְטָהֵר לְשׁוֹן צִוּוּי הוּא נֵימָא קְרָא וְיִטְהַר מַאי וְטָהֵר:",
@@ -91,7 +91,7 @@
         "translation": [
           "En Occident, ils n’avaient pas entendu cet enseignement de Rabba bar Rav Sheila et se posèrent la question : cette expression « le soleil viendra » désigne-t-elle le coucher du soleil et « il sera pur » la fin du jour, ou bien l’apparition de sa lumière et la purification de l’homme ?"
         ],
-        "explanation": "במערבא désigne ici Eretz Israël par rapport à la Babylonie. La même difficulté y fut examinée indépendamment ; la Guemara rapporte un autre mode de résolution.",
+        "explanation": "**במערבא** désigne ici **Eretz Israël** par rapport à la Babylonie. La même difficulté y fut examinée indépendamment ; la Guemara rapporte un **autre mode de résolution**.",
         "rashi": []
       },
       {
@@ -100,14 +100,14 @@
         "title": "La preuve de la Baraïta",
         "text": "וַהֲדַר פָּשְׁטוּ לַהּ מִבָּרַיְיתָא. מִדְּקָתָנֵי בְּבָרַיְיתָא, סִימָן לַדָּבָר — צֵאת הַכּוֹכָבִים. שְׁמַע מִינַּהּ — בִּיאַת שִׁמְשׁוֹ הוּא, וּמַאי ״וְטָהֵר״ — טְהַר יוֹמָא.",
         "translation": [
-          "Puis ils résolurent la question à partir d’une Baraïta : puisqu’elle enseigne que le signe en est la sortie des étoiles, déduis-en qu’il s’agit du coucher du soleil et que « il sera pur » désigne la fin du jour."
+          "Puis ils résolurent la question à partir d’une Baraïta : puisqu’elle enseigne que le signe en est la **sortie des étoiles**, déduis-en qu’il s’agit du coucher du soleil et que « il sera pur » désigne la fin du jour."
         ],
-        "explanation": "Cette preuve repose non sur la grammaire du verset mais sur un enseignement tannaitique explicite. Le signe est la sortie des étoiles : le sacrifice du lendemain n'est donc pas une condition pour manger la Térouma.",
+        "explanation": "Cette preuve repose non sur la grammaire du verset mais sur un **enseignement tannaitique explicite**.\n\nLe signe est la **sortie des étoiles** : le sacrifice du lendemain **n'est donc pas une condition** pour manger la Térouma.",
         "rashi": [
           {
             "text": "מִבָּרַיְיתָא – דְּקָתָנֵי לְקַמָּן בִּשְׁמַעְתִּין מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִין לֶאֱכוֹל בִּתְרוּמָתָן וּרְאָיָה לַדָּבָר צֵאת הַכּוֹכָבִים שְׁמַע מִינַּהּ אֵין כַּפָּרָתָן מְעַכַּבְתָּן:",
-            "translation": "À partir d’une Baraïta : car il est enseigné plus loin dans notre discussion : du moment où les Cohanim entrent manger leur Térouma, et la sortie des étoiles en est la preuve. Déduis-en que leur expiation ne les retarde pas.",
-            "explanation": "Rachi annonce la Baraïta citée un peu plus bas. Puisque l’autorisation est liée à la sortie des étoiles, elle précède les sacrifices du lendemain."
+            "translation": "À partir d’une Baraïta : car il est enseigné plus loin dans notre discussion : du moment où les Cohanim entrent manger leur Térouma, et la **sortie des étoiles** en est la preuve. Déduis-en que leur expiation ne les retarde pas.",
+            "explanation": "Rachi annonce la Baraïta citée un peu plus bas. Puisque l’autorisation est liée à la **sortie des étoiles**, elle précède les sacrifices du lendemain."
           }
         ]
       },
@@ -118,9 +118,9 @@
         "text": "אָמַר מָר מִשָּׁעָה שֶׁהַכֹּהֲנִים נִכְנָסִין לֶאֱכוֹל בִּתְרוּמָתָן. וּרְמִינְהוּ: מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בָּעֲרָבִין — מִשֶּׁהֶעָנִי נִכְנָס לֶאֱכוֹל פִּתּוֹ בְּמֶלַח, עַד שָׁעָה שֶׁעוֹמֵד לִיפָּטֵר מִתּוֹךְ סְעוּדָּתוֹ.",
         "translation": [
           "Le maître a dit : à partir du moment où les Cohanim entrent manger leur Térouma.",
-          "On oppose à cela une Baraïta : à partir de quand récite-t-on le Chéma du soir ? Du moment où le pauvre entre manger son pain avec du sel jusqu’au moment où il se lève pour quitter son repas."
+          "On oppose à cela une Baraïta : **à partir de quand** récite-t-on le Chéma du soir ? Du moment où le pauvre entre manger son pain avec du sel jusqu’au moment où il se lève pour quitter son repas."
         ],
-        "explanation": "La Guemara confronte deux repères de début de soirée. Le pauvre, faute d’éclairage, a un horaire particulier ; l’heure de son repas doit être comparée à celle de la Térouma.",
+        "explanation": "La Guemara confronte **deux repères de début de soirée**. Le pauvre, **faute d’éclairage**, a un horaire particulier ; l’heure de son repas doit être comparée à celle de la Térouma.",
         "rashi": [
           {
             "text": "מִשֶּׁהֶעָנִי – שֶׁאֵין לוֹ נֵר לְהַדְלִיק בִּסְעוּדָתוֹ:",
@@ -137,12 +137,12 @@
         "translation": [
           "La fin [de la Baraïta] contredit certainement notre Michna. Quant au début, faut-il dire qu’il contredit notre Michna ?"
         ],
-        "explanation": "La Baraïta fixe la fin au terme du repas du pauvre, alors que la Michna propose trois autres limites. Mais la différence de formulation du début ne suffit pas à démontrer une différence d’horaire.",
+        "explanation": "La Baraïta fixe la **fin au terme du repas du pauvre**, alors que la Michna propose **trois autres limites**.\n\nMais la différence de formulation du début **ne suffit pas à démontrer** une différence d’horaire.",
         "rashi": [
           {
             "text": "סֵיפָא וַדַּאי פְּלִיגָא אַמַּתְנִי' – דְּקָתָנֵי הָכָא עַד שָׁעָה שֶׁעוֹמֵד לִיפָּטֵר מִתּוֹךְ הַסְּעוּדָה וְהַיְינוּ לֹא כְּרַבִּי אֱלִיעֶזֶר וְלֹא כְּרַבָּנַן וְלֹא כְּרַבָּן גַּמְלִיאֵל. דְּדָרֵישׁ וּבְשָׁכְבְּךָ תְּחִלַּת זְמַן שְׁכִיבָה וּבְמַתְנִי' תְּנַן עַד סוֹף הָאַשְׁמוּרָה הָרִאשׁוֹנָה:",
-            "translation": "La fin contredit certainement notre Michna : ici on enseigne jusqu’au moment où il se lève pour quitter le repas, ce qui ne correspond ni à Rabbi Eliézer, ni aux Sages, ni à Rabban Gamliel. Il interprète « à ton coucher » comme le début du temps du coucher, tandis que dans notre Michna nous avons appris : jusqu’à la fin de la première veille.",
-            "explanation": "Rachi compare les limites finales : le repas du pauvre, le premier tiers de la nuit, minuit et l’aube. Le désaccord sur la fin est établi indépendamment de celui sur le début."
+            "translation": "La fin contredit certainement notre Michna : ici on enseigne jusqu’au moment où il se lève pour quitter le repas, ce qui ne correspond ni à Rabbi Eliézer, ni aux Sages, ni à Rabban Gamliel.\n\nIl interprète « à ton coucher » comme le début du **temps du coucher**, tandis que dans notre Michna nous avons appris : jusqu’à la **fin de la première veille**.",
+            "explanation": "Rachi compare les limites finales : le **repas du pauvre**, le **premier tiers de la nuit**, **minuit** et l’aube. Le désaccord sur la fin est établi indépendamment de celui sur le début."
           }
         ]
       },
@@ -152,9 +152,9 @@
         "title": "Une première hypothèse",
         "text": "לָא, עָנִי וְכֹהֵן חַד שִׁיעוּרָא הוּא.",
         "translation": [
-          "Non : le pauvre et le Cohen correspondent à un seul et même moment."
+          "Non : le pauvre et le Cohen correspondent à un seul et **même moment**."
         ],
-        "explanation": "La réponse provisoire distingue les mots du repère temporel : deux situations peuvent désigner le même instant. Cette hypothèse sera testée par les Baraïtot suivantes.",
+        "explanation": "La réponse provisoire distingue les mots du repère temporel : **deux situations peuvent désigner le même instant**. Cette **hypothèse** sera testée par les Baraïtot suivantes.",
         "rashi": [
           {
             "text": "עָנִי וְכֹהֵן – עָנִי כָּל לֵילוֹתָיו וְכֹהֵן טָמֵא לֶאֱכוֹל בִּתְרוּמָה:",
@@ -163,8 +163,8 @@
           },
           {
             "text": "חַד שִׁעוּרָא הוּא– צֵאת הַכּוֹכָבִים:",
-            "translation": "C’est un même moment : la sortie des étoiles.",
-            "explanation": "Il s’agit de l’hypothèse provisoire de la Guemara, non de sa conclusion finale."
+            "translation": "C’est un **même moment** : la **sortie des étoiles**.",
+            "explanation": "Il s’agit de l’**hypothèse provisoire** de la Guemara, non de sa conclusion finale."
           }
         ]
       },
@@ -174,11 +174,11 @@
         "title": "Rabbi Meïr et les Sages",
         "text": "וּרְמִינְהוּ: מֵאֵימָתַי מַתְחִילִין לִקְרוֹת קְרִיאַת שְׁמַע בְּעַרְבִית — מִשָּׁעָה שֶׁבְּנֵי אָדָם נִכְנָסִין לֶאֱכוֹל פִּתָּן בְּעַרְבֵי שַׁבָּתוֹת, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: מִשָּׁעָה שֶׁהַכֹּהֲנִים זַכָּאִין לֶאֱכוֹל בִּתְרוּמָתָן. סִימָן לַדָּבָר: צֵאת הַכּוֹכָבִים. וְאַף עַל פִּי שֶׁאֵין רְאָיָה לַדָּבָר, זֵכֶר לַדָּבָר, שֶׁנֶּאֱמַר: ״וַאֲנַחְנוּ עֹשִׂים בַּמְּלָאכָה וְחֶצְיָם מַחֲזִיקִים בָּרְמָחִים מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכּוֹכָבִים״, וְאוֹמֵר: ״וְהָיוּ לָנוּ הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה״.",
         "translation": [
-          "On oppose une autre Baraïta : à partir de quand commence-t-on à réciter le Chéma du soir ? À partir du moment où les gens entrent manger leur pain les veilles de Chabbat, selon Rabbi Meïr.",
-          "Les Sages disent : à partir du moment où les Cohanim ont le droit de manger leur Térouma. Le signe en est la sortie des étoiles.",
-          "Bien qu’il n’y ait pas de preuve [formelle], il existe un indice, comme il est dit : « Nous faisions le travail, et la moitié d’entre eux tenaient les lances, depuis l’aube jusqu’à la sortie des étoiles » ; et il est dit : « La nuit nous servait pour la garde et le jour pour le travail. »"
+          "On oppose une autre Baraïta : **à partir de quand** commence-t-on à réciter le Chéma du soir ? À partir du moment où les gens entrent manger leur pain les veilles de Chabbat, selon Rabbi Meïr.",
+          "Les Sages disent : à partir du moment où les Cohanim ont le droit de manger leur Térouma. Le signe en est la **sortie des étoiles**.",
+          "Bien qu’il n’y ait pas de preuve [formelle], il existe un **indice**, comme il est dit : « Nous faisions le travail, et la moitié d’entre eux tenaient les lances, depuis **l’aube** jusqu’à la sortie des étoiles » ; et il est dit : « La nuit nous servait pour la garde et le jour pour le travail. »"
         ],
-        "explanation": "Les Sages citent Néhémie 4 pour éclairer la séparation entre le jour et la nuit. La première citation décrit les horaires du travail ; la seconde nomme le temps de travail « jour ». Ce sont des indices, non une démonstration absolue.",
+        "explanation": "Les Sages citent Néhémie 4 pour éclairer la séparation entre le jour et la nuit.\n\nLa **première citation** décrit les horaires du travail ; la **seconde** nomme le temps de travail « jour ».\n\nCe sont des **indices, non une démonstration absolue**.",
         "rashi": [
           {
             "text": "בְּעַרְבֵי שַׁבָּתוֹת – מְמַהֲרִין לַסְּעוּדָה שֶׁהַכֹּל מוּכָן:",
@@ -187,8 +187,8 @@
           },
           {
             "text": "שֶׁאֵין רְאָיָה לַדָּבָר – שֶׁהַיּוֹם כָּלֶה בְּצֵאת הַכּוֹכָבִים זֵכֶר לַדָּבָר אִיכָּא:",
-            "translation": "Il n’y a pas de preuve : que le jour s’achève à la sortie des étoiles ; il y a cependant un indice.",
-            "explanation": "Le récit de Néhémie fournit un appui à la définition de la nuit, mais la Guemara le distingue expressément d’une preuve formelle."
+            "translation": "Il n’y a pas de preuve : que le jour s’achève à la **sortie des étoiles** ; il y a cependant un **indice**.",
+            "explanation": "Le récit de Néhémie fournit un appui à la définition de la nuit, mais la Guemara le distingue expressément d’une **preuve formelle**."
           }
         ]
       },
@@ -200,7 +200,7 @@
         "translation": [
           "Que signifie « et il est dit » ?"
         ],
-        "explanation": "La Guemara ne demande pas le sens littéral de la formule, mais pourquoi le second verset est nécessaire alors que le premier semble suffire.",
+        "explanation": "La Guemara ne demande pas le sens littéral de la formule, mais **pourquoi le second verset est nécessaire** alors que le premier semble suffire.",
         "rashi": []
       },
       {
@@ -211,22 +211,22 @@
         "translation": [
           "Et si tu dis que, dès le coucher du soleil, c’est la nuit, et qu’eux travaillaient tard et commençaient tôt, viens entendre : « La nuit nous servait pour la garde et le jour pour le travail. »"
         ],
-        "explanation": "Le premier verset seul pourrait décrire des travailleurs qui dépassent les limites du jour. Le second associe leur période de travail au jour et leur garde à la nuit, ce qui soutient le repère de la sortie des étoiles.",
+        "explanation": "Le **premier verset seul** pourrait décrire des travailleurs qui dépassent les limites du jour.\n\nLe **second** associe leur période de travail au jour et leur garde à la nuit, ce qui soutient le repère de la **sortie des étoiles**.",
         "rashi": [
           {
             "text": "דְּמַחְשְׁכִי – וְעוֹשִׂין מְלָאכָה בַּלַּיְלָה מִשְּׁקִיעַת הַחַמָּה עַד צֵאת הַכּוֹכָבִים:",
-            "translation": "Qu’ils travaillaient tard : et accomplissaient le travail la nuit, du coucher du soleil jusqu’à la sortie des étoiles.",
+            "translation": "Qu’ils travaillaient tard : et accomplissaient le travail la nuit, du coucher du soleil jusqu’à la **sortie des étoiles**.",
             "explanation": "Selon l’objection, le travail aurait pu dépasser la fin du jour ; l’horaire de travail ne prouverait donc rien à lui seul."
           },
           {
             "text": "וּמַקְדְּמִי – וּמַשְׁכִּימִין קוֹדֶם הַיּוֹם דְּאֵימָא יוֹם לֹא הָוֵי עַד הָנֵץ הַחַמָּה וְהֵם מַקְדִּימִין מֵעֲלוֹת הַשַּׁחַר דְּהָוֵי כְּמוֹ מַהֲלַךְ ה' מִילִין (פְּסָחִים צג:):",
-            "translation": "Et commençaient tôt : ils se levaient avant le jour, car on pourrait dire que le jour ne commence qu’au lever du soleil, et eux commencent dès l’aube, qui en est éloignée d’environ cinq mil de marche (Pessaḥim 93b).",
-            "explanation": "La même objection vaut le matin : le début des travaux à l’aube ne démontre pas à lui seul que l’aube est le début du jour."
+            "translation": "Et commençaient tôt : ils se levaient avant le jour, car on pourrait dire que le jour ne commence qu’au lever du soleil, et eux commencent dès **l’aube**, qui en est éloignée d’environ cinq mil de marche (Pessaḥim 93b).",
+            "explanation": "La même objection vaut le matin : le début des travaux à **l’aube** ne démontre pas à lui seul que **l’aube** est le début du jour."
           },
           {
             "text": "תָּא שְׁמַע וְהָיָה לָנוּ הַלַּיְלָה מִשְׁמָר – מִדְּקָאָמַר וְהַיּוֹם מְלָאכָה אַלְמָא הַאי דְּעָבַר מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכּוֹכָבִים יְמָמָא הוּא. וְזֵכֶר לַדָּבָר אִיכָּא דְּכָל עֵת מְלָאכָה קוֹרֵא הַכָּתוּב יוֹם:",
-            "translation": "Viens entendre : « La nuit nous servait pour la garde ». Puisqu’il dit « et le jour pour le travail », il ressort que le temps qui s’est écoulé de l’aube jusqu’à la sortie des étoiles est le jour. Il y a un indice, car le verset appelle « jour » tout le temps du travail.",
-            "explanation": "La deuxième citation précise le vocabulaire du récit : elle nomme jour la période de travail et nuit la garde. Rachi maintient la qualification d’indice."
+            "translation": "Viens entendre : « La nuit nous servait pour la garde ».\n\nPuisqu’il dit « et le jour pour le travail », il ressort que le temps qui s’est écoulé de **l’aube** jusqu’à la **sortie des étoiles** est le jour.\n\nIl y a un **indice**, car le verset appelle « jour » tout le temps du travail.",
+            "explanation": "La deuxième citation précise le vocabulaire du récit : elle nomme jour la période de travail et nuit la garde. Rachi maintient la qualification d’**indice**."
           }
         ],
         "visualAid": {
@@ -242,14 +242,14 @@
         "title": "Une contradiction apparente",
         "text": "קָא סָלְקָא דַּעְתָּךְ דְּעָנִי וּבְנֵי אָדָם חַד שִׁעוּרָא הוּא. וְאִי אָמְרַתְּ עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, חֲכָמִים הַיְינוּ רַבִּי מֵאִיר?",
         "translation": [
-          "On suppose d’abord que le pauvre et les gens [le vendredi soir] correspondent à un même moment. Si tu dis que le pauvre et le Cohen correspondent aussi à un même moment, alors les Sages ne seraient-ils pas identiques à Rabbi Meïr ?"
+          "On suppose d’abord que le pauvre et les gens [le vendredi soir] correspondent à un **même moment**. Si tu dis que le pauvre et le Cohen correspondent aussi à un **même moment**, alors les Sages ne seraient-ils pas identiques à Rabbi Meïr ?"
         ],
-        "explanation": "Si les deux égalités étaient vraies, les deux avis fixeraient exactement le même horaire. La Guemara s'interroge donc sur la prémisse qui doit être abandonnée.",
+        "explanation": "Si **les deux égalités étaient vraies**, les deux avis fixeraient **exactement le même horaire**. La Guemara s'interroge donc sur la **prémisse** qui doit être abandonnée.",
         "rashi": [
           {
             "text": "קַסְ\"דְּ – רוֹב בְּנֵי אָדָם הַיְינוּ עֲנִיִּים כְּלוֹמַר בְּנֵי אָדָם בְּעַרְבֵי שַׁבָּתוֹת וַעֲנִיִּים בִּימוֹת הַחוֹל חַד שִׁעוּרָא הוּא:",
-            "translation": "On supposait : la majorité des gens correspond aux pauvres ; c’est-à-dire que les gens les veilles de Chabbat et les pauvres les jours de semaine correspondent à un même moment.",
-            "explanation": "Rachi précise quels groupes sont comparés. L’égalité entre ces horaires n’est qu’une hypothèse de départ."
+            "translation": "On supposait : la majorité des gens correspond aux pauvres ; c’est-à-dire que les gens les veilles de Chabbat et les pauvres les jours de semaine correspondent à un **même moment**.",
+            "explanation": "Rachi précise quels groupes sont comparés. L’égalité entre ces horaires n’est qu’une **hypothèse de départ**."
           }
         ],
         "visualAid": {
@@ -265,9 +265,9 @@
         "title": "Une réponse provisoire",
         "text": "אֶלָּא, שְׁמַע מִינַּהּ עָנִי שִׁעוּרָא לְחוּד וְכֹהֵן שִׁעוּרָא לְחוּד. לָא, עָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא, וְעָנִי וּבְנֵי אָדָם לָאו חַד שִׁעוּרָא הוּא.",
         "translation": [
-          "Déduis-en donc que le pauvre a un horaire propre et le Cohen un horaire propre. Non : le pauvre et le Cohen correspondent à un même moment, tandis que le pauvre et les gens ne correspondent pas au même moment."
+          "Déduis-en donc que le pauvre a un horaire propre et le Cohen un horaire propre. Non : le pauvre et le Cohen correspondent à un **même moment**, tandis que le pauvre et les gens ne correspondent pas au **même moment**."
         ],
-        "explanation": "La Guemara refuse encore la conclusion : elle peut conserver l’égalité pauvre–Cohen en rejetant l’égalité pauvre–repas de Chabbat. Une troisième Baraïta départagera les hypothèses.",
+        "explanation": "La Guemara refuse encore la conclusion : elle peut **conserver l’égalité pauvre–Cohen** en **rejetant l’égalité pauvre–repas de Chabbat**.\n\nUne **troisième Baraïta** départagera les hypothèses.",
         "rashi": []
       },
       {
@@ -276,11 +276,11 @@
         "title": "Cinq repères tannaitiques",
         "text": "וְעָנִי וְכֹהֵן חַד שִׁעוּרָא הוּא? וּרְמִינְהוּ: מֵאֵימָתַי מַתְחִילִין לִקְרוֹת שְׁמַע בָּעֲרָבִין — מִשָּׁעָה שֶׁקָּדַשׁ הַיּוֹם בְּעַרְבֵי שַׁבָּתוֹת, דִּבְרֵי רַבִּי אֱלִיעֶזֶר. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: מִשָּׁעָה שֶׁהַכֹּהֲנִים מְטוֹהָרִים לֶאֱכוֹל בִּתְרוּמָתָן. רַבִּי מֵאִיר אוֹמֵר, מִשָּׁעָה שֶׁהַכֹּהֲנִים טוֹבְלִין לֶאֱכוֹל בִּתְרוּמָתָן. אָמַר לוֹ רַבִּי יְהוּדָה: וַהֲלֹא כֹּהֲנִים מִבְּעוֹד יוֹם הֵם טוֹבְלִים? רַבִּי חֲנִינָא אוֹמֵר מִשָּׁעָה שֶׁעָנִי נִכְנָס לֶאֱכוֹל פִּתּוֹ בְּמֶלַח. רַבִּי אַחַאי וְאָמְרִי לַהּ רַבִּי אַחָא אוֹמֵר: מִשָּׁעָה שֶׁרוֹב בְּנֵי אָדָם נִכְנָסִין לְהָסֵב.",
         "translation": [
-          "Le pauvre et le Cohen correspondent-ils vraiment à un même moment ? On oppose cette Baraïta : à partir de quand commence-t-on à réciter le Chéma du soir ? À partir du moment où le jour devient saint les veilles de Chabbat, selon Rabbi Eliézer.",
+          "Le pauvre et le Cohen correspondent-ils vraiment à un **même moment** ? On oppose cette Baraïta : **à partir de quand** commence-t-on à réciter le Chéma du soir ? À partir du moment où le jour devient saint les veilles de Chabbat, selon Rabbi Eliézer.",
           "Rabbi Yehochoua dit : lorsque les Cohanim sont purifiés pour manger leur Térouma. Rabbi Meïr dit : lorsque les Cohanim s’immergent pour manger leur Térouma.",
           "Rabbi Yehouda lui dit : mais les Cohanim ne s’immergent-ils pas encore de jour ? Rabbi Ḥanina dit : lorsque le pauvre entre manger son pain avec du sel. Rabbi Aḥaï, et certains disent Rabbi Aḥa, dit : lorsque la majorité des gens entrent s’attabler."
         ],
-        "explanation": "Cette Baraïta attribue des repères distincts à différents maîtres. Elle distingue en particulier l’immersion du Cohen de sa permission effective de manger la Térouma. L’objection de Rabbi Yehouda à Rabbi Meïr sera examinée à la fin de la page.",
+        "explanation": "Cette Baraïta attribue des **repères distincts** à différents maîtres.\n\nElle distingue en particulier **l’immersion du Cohen** de sa **permission effective de manger la Térouma**.\n\nL’objection de Rabbi Yehouda à Rabbi Meïr sera examinée à la fin de la page.",
         "rashi": [
           {
             "text": "מִשָּׁעָה שֶׁקָּדַשׁ הַיּוֹם בְּעַרְבֵי שַׁבָּתוֹת – הַיְינוּ בֵּין הַשְּׁמָשׁוֹת סָפֵק יוֹם סָפֵק לַיְלָה וְכֵיוָן דְּסָפֵק הוּא קָדַשׁ הַיּוֹם מִסָּפֵק:",
@@ -289,13 +289,13 @@
           },
           {
             "text": "מִשָּׁעָה שֶׁהַכֹּהֲנִים טוֹבְלִים – הַיְינוּ קוֹדֶם בֵּין הַשְּׁמָשׁוֹת כְּדֵי שֶׁיְּהֵא לָהֶם קוֹדֶם בֵּין הַשְּׁמָשׁוֹת הֶעֱרֵב שֶׁמֶשׁ וְהָכִי אָמְרִינַן בְּבַמֶּה מַדְלִיקִין (שַׁבָּת לה.) דִּזְמַן הַטְּבִילָה קוֹדֶם בֵּין הַשְּׁמָשׁוֹת מְעַט:",
-            "translation": "Lorsque les Cohanim s’immergent : c’est avant le crépuscule, afin qu’avant le crépuscule ils aient [l’immersion précédant] le coucher du soleil. Ainsi disons-nous dans Bame Madlikin (Chabbat 35a) que l’heure de l’immersion précède légèrement le crépuscule.",
-            "explanation": "Le texte de Rachi présente une formulation difficile ; son idée est que l’immersion doit précéder le crépuscule, afin que le coucher intervienne après celle-ci. Rabbi Meïr retient ce repère et non la consommation effective."
+            "translation": "Lorsque les Cohanim s’immergent : c’est avant le crépuscule, afin qu’avant le crépuscule ils aient [l’immersion précédant] le coucher du soleil.\n\nAinsi disons-nous dans Bame Madlikin (Chabbat 35a) que l’heure de l’immersion précède légèrement le crépuscule.",
+            "explanation": "Le texte de Rachi présente une formulation difficile ; son idée est que l’immersion doit précéder le crépuscule, afin que le coucher intervienne après celle-ci.\n\nRabbi Meïr retient ce repère et non la consommation effective."
           },
           {
             "text": "וַהֲלֹא כֹּהֲנִים מִבְּעוֹד יוֹם הֵם טוֹבְלִים – רַבִּי יְהוּדָה לְטַעְמֵיהּ דְּאָמַר בְּבַמֶּה מַדְלִיקִין בֵּין הַשְּׁמָשׁוֹת כְּדֵי מַהֲלַךְ חֲצִי מִיל קוֹדֶם צֵאת הַכּוֹכָבִים קָרוּי בֵּין הַשְּׁמָשׁוֹת וְהָוֵי סָפֵק הִלְכָּךְ טְבִילָה דְּמִקַּמֵּי הָכִי מִבְּעוֹד יוֹם הוּא וְלָאו זְמַן שְׁכִיבָה הוּא וּלְקַמָּן מְפָרֵשׁ מַאי אַהְדַּר לֵיהּ רַבִּי מֵאִיר:",
-            "translation": "Mais les Cohanim s’immergent encore de jour : Rabbi Yehouda suit sa propre opinion, selon laquelle, dans Bame Madlikin, le temps d’un demi-mil de marche avant la sortie des étoiles est appelé crépuscule et est douteux. Par conséquent l’immersion qui le précède a lieu encore de jour et n’est pas le temps du coucher. Plus loin il est expliqué ce que Rabbi Meïr lui a répondu.",
-            "explanation": "L’objection est fondée sur la propre définition du crépuscule de Rabbi Yehouda. La réponse de Rabbi Meïr consistera à invoquer une autre définition."
+            "translation": "Mais les Cohanim s’immergent encore de jour : Rabbi Yehouda suit sa propre opinion, selon laquelle, dans Bame Madlikin, le temps d’un **demi-mil de marche** avant la **sortie des étoiles** est appelé crépuscule et est douteux.\n\nPar conséquent l’immersion qui le précède a lieu encore de jour et n’est pas le **temps du coucher**.\n\nPlus loin il est expliqué ce que Rabbi Meïr lui a répondu.",
+            "explanation": "L’objection est fondée sur la propre définition du **crépuscule de Rabbi Yehouda**. La réponse de Rabbi Meïr consistera à invoquer une autre définition."
           },
           {
             "text": "נִכְנָסִין לְהָסֵב – אִית דְּאָמְרִי בִּימוֹת הַחוֹל וְאִית דְּאָמְרִי בְּשַׁבָּתוֹת מִכָּל מָקוֹם מְאוּחָר הוּא (לְכוּלָּם):",
@@ -342,7 +342,7 @@
         "translation": [
           "Et si tu dis que le pauvre et le Cohen correspondent à un seul moment, Rabbi Ḥanina serait identique à Rabbi Yehochoua !"
         ],
-        "explanation": "Les deux repères sont attribués à deux avis dans la même Baraïta. La Guemara considère donc qu’ils ne sont pas identiques.",
+        "explanation": "Les deux repères sont attribués à **deux avis** dans la même Baraïta. La Guemara considère donc qu’ils **ne sont pas identiques**.",
         "rashi": []
       },
       {
@@ -353,7 +353,7 @@
         "translation": [
           "N’est-ce pas alors qu’il faut en déduire que le pauvre a son horaire et le Cohen le sien ? Déduis-le."
         ],
-        "explanation": "La conclusion accepte la distinction entre l’heure du repas du pauvre et celle où le Cohen peut manger sa Térouma. Reste à déterminer lequel vient en premier.",
+        "explanation": "La conclusion accepte la **distinction** entre l’heure du repas du pauvre et celle où le Cohen peut manger sa Térouma. Reste à déterminer **lequel vient en premier**.",
         "rashi": []
       },
       {
@@ -365,7 +365,7 @@
           "Lequel des deux est plus tardif ? Il est raisonnable de dire que celui du pauvre est plus tardif. Car si tu dis que le pauvre est plus précoce, Rabbi Ḥanina serait identique à Rabbi Eliézer.",
           "N’est-ce pas alors qu’il faut en déduire que celui du pauvre est plus tardif ? Déduis-le."
         ],
-        "explanation": "L’argument élimine ici une identification avec l’avis de Rabbi Eliézer, qui prend pour repère la sanctification du Chabbat au crépuscule. La Guemara conclut que le pauvre mange après le moment où le Cohen est autorisé à consommer la Térouma.",
+        "explanation": "L’argument élimine ici une identification avec l’avis de Rabbi Eliézer, qui prend pour repère la **sanctification du Chabbat au crépuscule**.\n\nLa Guemara conclut que **le pauvre mange après** le moment où le Cohen est autorisé à consommer la Térouma.",
         "rashi": [
           {
             "text": "וְהֵי מִינַּיְיהוּ מְאוּחָר – (לְכוּלָּם) דְּעָנִי אוֹ דְּכֹהֵן:",
@@ -387,7 +387,7 @@
         "translation": [
           "Le maître a dit : Rabbi Yehouda lui a dit : mais les Cohanim ne s’immergent-ils pas encore de jour ?"
         ],
-        "explanation": "La Guemara revient à la discussion laissée en suspens : si le Chéma correspond à l’heure du coucher, une immersion diurne semble trop précoce pour être retenue.",
+        "explanation": "La Guemara revient à la discussion laissée en suspens : si le Chéma correspond à l’heure du coucher, une **immersion diurne** semble **trop précoce** pour être retenue.",
         "rashi": []
       },
       {
@@ -398,7 +398,7 @@
         "translation": [
           "Rabbi Yehouda a-t-il donc bien répondu à Rabbi Meïr ?"
         ],
-        "explanation": "La difficulté paraît forte si les deux maîtres ont la même définition du crépuscule. La question introduit la défense de Rabbi Meïr.",
+        "explanation": "La difficulté paraît forte si les deux maîtres ont la **même définition du crépuscule**. La question introduit la défense de Rabbi Meïr.",
         "rashi": []
       },
       {
@@ -407,14 +407,14 @@
         "title": "Deux définitions du crépuscule",
         "text": "וְרַבִּי מֵאִיר הָכִי קָאָמַר לֵיהּ: מִי סָבְרַתְּ דַּאֲנָא אַבֵּין הַשְּׁמָשׁוֹת דִּידָךְ קָא אָמֵינָא? אֲנָא אַבֵּין הַשְּׁמָשׁוֹת דְּרַבִּי יוֹסֵי קָא אָמֵינָא, דְּאָמַר רַבִּי יוֹסֵי בֵּין הַשְּׁמָשׁוֹת כְּהֶרֶף עַיִן, זֶה — נִכְנָס, וְזֶה — יוֹצֵא, וְאִי אֶפְשָׁר לַעֲמוֹד עָלָיו.",
         "translation": [
-          "Et Rabbi Meïr lui répond ainsi : crois-tu que je parle de ton crépuscule ? Je parle du crépuscule de Rabbi Yossi.",
-          "Car Rabbi Yossi dit : le crépuscule dure le temps d’un clin d’œil ; celui-ci entre et celui-là sort, et il est impossible d’en déterminer exactement le moment."
+          "Et Rabbi Meïr lui répond ainsi : crois-tu que je parle de ton crépuscule ? Je parle du **crépuscule de Rabbi Yossi**.",
+          "Car Rabbi Yossi dit : le crépuscule dure le temps d’un **clin d’œil** ; celui-ci entre et celui-là sort, et il est impossible d’en déterminer exactement le moment."
         ],
-        "explanation": "Rabbi Meïr s’appuie sur un autre cadre temporel : le crépuscule de Rabbi Yossi est extrêmement bref, à la transition entre jour et nuit. Une immersion qui le précède immédiatement peut être suffisamment proche de la nuit pour correspondre à l’heure du coucher selon son avis. Il ne s'agit pas ici d'une décision pratique sur l'heure du Chéma.",
+        "explanation": "Rabbi Meïr s’appuie sur un autre cadre temporel : le **crépuscule de Rabbi Yossi** est **extrêmement bref**, à la transition entre jour et nuit.\n\nUne immersion qui le précède immédiatement peut être suffisamment **proche de la nuit** pour correspondre à l’heure du coucher selon son avis.\n\nIl ne s'agit **pas ici d'une décision pratique** sur l'heure du Chéma.",
         "rashi": [
           {
             "text": "בֵּין הַשְּׁמָשׁוֹת דְּרַבִּי יְהוּדָה מַהֲלַךְ חֲצִי מִיל לִפְנֵי צֵאת הַכּוֹכָבִים וּדְרַבִּי יוֹסֵי כְּהֶרֶף עַיִן לִפְנֵי צֵאת הַכּוֹכָבִים וְרַבִּי מֵאִיר כְּרַבִּי יוֹסֵי סָבַר לֵיהּ וְכִי טָבִיל מִקַּמֵּי הָכִי סָמוּךְ לַחֲשֵׁכָה הוּא וּזְמַן שְׁכִיבָה קָרִינַן בֵּיהּ:",
-            "translation": "Le crépuscule de Rabbi Yehouda est le temps d’un demi-mil de marche avant la sortie des étoiles ; celui de Rabbi Yossi est comme un clin d’œil avant la sortie des étoiles. Rabbi Meïr partage l’avis de Rabbi Yossi ; lorsqu’il s’immerge avant cela, c’est près de la tombée de la nuit et on peut appeler cela le temps du coucher.",
+            "translation": "Le **crépuscule de Rabbi Yehouda** est le temps d’un **demi-mil de marche** avant la **sortie des étoiles** ; celui de Rabbi Yossi est comme un clin d’œil avant la sortie des étoiles.\n\nRabbi Meïr partage l’avis de Rabbi Yossi ; lorsqu’il s’immerge avant cela, c’est près de la tombée de la nuit et on peut appeler cela le temps du coucher.",
             "explanation": "Le même terme crépuscule recouvre ici deux définitions différentes. Rabbi Meïr ne place donc pas nécessairement son immersion aussi tôt que Rabbi Yehouda le supposait."
           }
         ],
@@ -428,10 +428,10 @@
     ],
     "summary": [
       "Le verset וּבָא הַשֶּׁמֶשׁ וְטָהֵר est interprété comme le coucher du soleil et la fin du jour.",
-      "La Baraïta confirme que la sortie des étoiles permet aux Cohanim de consommer la Térouma sans attendre leur sacrifice.",
-      "Les repères du repas du pauvre, du repas de Chabbat et de la Térouma sont comparés ; le repas du pauvre est finalement considéré comme plus tardif que l’heure de la Térouma.",
-      "Les versets de Néhémie constituent un indice concernant les limites du jour, non une preuve formelle.",
-      "Rabbi Meïr retient dans la dernière Baraïta l’immersion des Cohanim ; il répond à Rabbi Yehouda en s’appuyant sur le crépuscule de Rabbi Yossi."
+      "La Baraïta confirme que la **sortie des étoiles** permet aux Cohanim de consommer la Térouma sans attendre leur sacrifice.",
+      "Les repères du **repas du pauvre**, du repas de Chabbat et de la Térouma sont comparés ; le **repas du pauvre** est finalement considéré comme plus tardif que l’heure de la Térouma.",
+      "Les versets de Néhémie constituent un **indice** concernant les limites du jour, non une **preuve formelle**.",
+      "Rabbi Meïr retient dans la dernière Baraïta l’**immersion des Cohanim** ; il répond à Rabbi Yehouda en s’appuyant sur le **crépuscule de Rabbi Yossi**."
     ],
     "quiz": [
       {
@@ -454,7 +454,7 @@
           "Minuit"
         ],
         "correct": 1,
-        "feedback": "Le sacrifice du lendemain ne retarde pas ce droit."
+        "feedback": "Le **sacrifice du lendemain** ne retarde pas ce droit."
       },
       {
         "id": "q3",
@@ -509,7 +509,7 @@
           "Le pauvre mange trop tard"
         ],
         "correct": 1,
-        "feedback": "Le jour n’est pas encore le temps du coucher selon cette objection."
+        "feedback": "Le jour n’est pas encore le **temps du coucher** selon cette objection."
       },
       {
         "id": "q8",
@@ -520,7 +520,7 @@
           "Il fixe le début à minuit"
         ],
         "correct": 1,
-        "feedback": "Le crépuscule de Rabbi Yossi est très bref, proche de la nuit."
+        "feedback": "Le **crépuscule de Rabbi Yossi** est très bref, proche de la nuit."
       }
     ]
   },
