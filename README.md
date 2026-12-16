@@ -114,6 +114,26 @@ Schéma spatial, arbre logique, objet concret ou illustration pédagogique :
 
 Le chemin du second exemple est illustratif : créer réellement le fichier avant de le référencer. Images locales uniquement sous `assets/visuals/`, en SVG, PNG, WebP ou JPEG, noms minuscules ASCII, chiffres, tirets ou underscores. Privilégier les SVG simples, lisibles sur téléphone, sans script, lien externe, police distante ni contenu actif. Aucun HTML ou Mermaid brut dans le corpus. Visuels originaux ou légalement réutilisables avec attribution si nécessaire. Texte alternatif informatif. Ne pas représenter comme certaine une hypothèse historique, spatiale ou halakhique. Le schéma complète l'explication, ne la remplace pas.
 
+
+### Mise en forme Markdown
+
+Le lecteur d'étude interprète le Markdown dans les champs existants : `translation` (chaque chaîne du tableau), `explanation`, `rashi[].translation`, `rashi[].explanation`, `summary`, `chapterSummary` et `quiz[].feedback`. Les questions et réponses du QCM acceptent la mise en forme en ligne (gras, italique, etc.).
+
+Exemple de passage (extrait de JSON valide) :
+
+```json
+{
+  "translation": ["Le fruit peut être désigné avant la récolte."],
+  "explanation": "### Deux étapes\n\n1. **Désignation** : le fruit est encore attaché.\n2. **Récolte** : il est cueilli par la suite."
+}
+```
+
+Utiliser le gras (`**mot**`), l'italique (`*mot*`), les titres (`### Titre`), les listes à puces ou numérotées, les citations (`> texte`) et les tableaux Markdown. Dans les chaînes JSON, encoder les retours à la ligne par `\n`, et séparer les blocs par `\n\n`. Préférer des tableaux courts et lisibles sur téléphone.
+
+Le texte hébreu/araméen original (`text`, `rashi[].text`), les identifiants, les titres de navigation, les fiches linguistiques et les légendes de `visualAid` restent du texte brut. La mise en forme ne doit modifier ni le sens ni l'intégralité des traductions. Les images et schémas passent toujours par `visualAid` ; les références cliquables par `sources`. Pas de HTML brut, de liens ni d'images Markdown.
+
+Le moteur [markdown-it](https://github.com/markdown-it/markdown-it) (MIT), version 14.3.4 épinglée, est chargé depuis jsDelivr, sans processus de compilation ni serveur. Le HTML brut, les images, les liens et la typographie automatique sont désactivés. Si la bibliothèque est indisponible, le texte brut reste lisible et l'étude continue normalement.
+
 ## Travail des agents
 
 Lire [AGENTS.md](AGENTS.md) avant toute contribution au corpus. Ne pas inventer de champs non pris en charge sans accord de développement.
