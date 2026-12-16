@@ -13,10 +13,7 @@ const StudyVisuals = (() => {
     if (text !== undefined) node.textContent = text;
     return node;
   }
-  function render(container, aid) {
-    container.replaceChildren();
-    container.hidden = true;
-    if (!valid(aid)) return;
+  function figureFor(aid) {
     const figure = el('figure');
     figure.className = 'visual-figure';
     figure.append(el('figcaption', aid.caption));
@@ -40,9 +37,19 @@ const StudyVisuals = (() => {
       img.addEventListener('error', () => { img.replaceWith(el('p', aid.alt)); }, {once:true});
       img.src = './' + aid.src; figure.append(img);
     }
-    const label = el('h3', 'Aide visuelle');
-    container.append(label, figure);
+    return figure;
+  }
+  function renderMany(container, aids) {
+    container.replaceChildren();
+    container.hidden = true;
+    const items = Array.isArray(aids) ? aids.filter(valid) : [];
+    if (!items.length) return;
+    container.append(el('h3', items.length === 1 ? 'Aide visuelle' : 'Aides visuelles'));
+    for (const aid of items) container.append(figureFor(aid));
     container.hidden = false;
   }
-  return {valid, render};
+  function render(container, aid) {
+    renderMany(container, [aid]);
+  }
+  return {valid, render, renderMany};
 })();
