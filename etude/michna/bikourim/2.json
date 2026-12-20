@@ -722,7 +722,7 @@
             "L’étrog ressemble à un arbre fruitier sur trois points et à un légume sur un point.",
             "Il ressemble à un arbre pour l’orla, la quatrième année (revai) et la septième année (chemita). Il ressemble à un légume sur un point : le moment de sa cueillette détermine son Maasser. Ce sont les paroles de Rabban Gamliel. Rabbi Eliézer dit : il ressemble à un arbre en tout point."
           ],
-          "explanation": "L’**étrog (אֶתְרוֹג)** est le cédrat utilisé à Soukkot. C’est bien un fruit d’arbre : la Michna ne discute pas de botanique, mais de la date qui détermine son statut halakhique.\n\n### Deux moments à distinguer\n\n- **Hanata — חֲנָטָה** : début de la formation du fruit.\n- **Lekita — לְקִיטָה** : cueillette du fruit.\n\nUn fruit peut se former une année et être cueilli l’année suivante. Quelle année faut-il retenir ? Cela dépend de la loi étudiée.",
+          "explanation": "L’**étrog (אֶתְרוֹג)** est le cédrat utilisé à Soukkot. C’est bien un fruit d’arbre : la Michna ne discute pas de botanique, mais de la date qui détermine son statut halakhique.\n\n### Deux moments à distinguer\n\n- **Hanata — חֲנָטָה** : début de la formation du fruit.\n- **Lekita — לְקִיטָה** : cueillette du fruit.\n\nUn fruit peut se former une année et être cueilli l’année suivante. Quelle année faut-il retenir ? Cela dépend de la loi étudiée.\n\n### Pourquoi l’étrog est-il différent ?\n\nLa Guemara (Kiddouchin 3a) explique que l’étrog, comme les légumes, pousse grâce à des apports d’eau de diverses origines, notamment l’irrigation. Cette particularité explique pourquoi Rabban Gamliel retient la cueillette pour son Maasser. Voir le texte et les explications dans la synthèse.",
           "rashi": [
             {
               "text": "שָׁוֶה לָאִילָן. דְּאָזְלִינַן בָּתַר חֲנָטָה, וּמוֹנִין לוֹ שָׁלֹשׁ לָעָרְלָה מִשְּׁעַת חֲנָטָה. וְכֵן לָרְבָעִי וְכֵן לַשְּׁבִיעִית, דְּאִם נֶחְנַט בַּשִּׁשִּׁית וְנִגְמַר בַּשְּׁבִיעִית מֻתָּר, וּמִכָּל מָקוֹם פָּטוּר מִמַּעֲשֵׂר, דִּלְעִנְיַן מַעֲשֵׂר אָזְלִינַן בָּתַר לְקִיטָה כְּדִין יָרָק, וְכֵיוָן דְּנִלְקַט בַּשְּׁבִיעִית פָּטוּר מִמַּעֲשֵׂר:",
@@ -740,6 +740,7 @@
       ],
       "summary": [
         "### Les quatre notions à comprendre\n\n| Notion | Signification |\n| --- | --- |\n| Orla — עָרְלָה | Fruits interdits au profit durant les trois premières années de l’arbre. |\n| Revai — רְבָעִי | Sainteté particulière des fruits de la quatrième année. |\n| Cheviit — שְׁבִיעִית | Lois de la septième année, la Chemita. |\n| Maasser — מַעֲשֵׂר | Prélèvement de la dîme. |",
+        "### Pourquoi l’étrog ressemble-t-il aux légumes ?\n\nLa Guemara (Kiddouchin 3a) explique :\n\n> מָה יָרָק דַּרְכּוֹ לִיגְדַּל עַל כׇּל מַיִם וּבִשְׁעַת לְקִיטָתוֹ עִישּׂוּרוֹ, אַף אֶתְרוֹג דַּרְכּוֹ לִיגְדַּל עַל כׇּל מַיִם וּבִשְׁעַת לְקִיטָתוֹ עִישּׂוּרוֹ.\n\nDe même que le légume a pour habitude de pousser grâce à toutes sortes d’eaux et que son Maasser est déterminé au moment de sa cueillette, de même l’étrog a pour habitude de pousser grâce à toutes sortes d’eaux et son Maasser est déterminé au moment de sa cueillette.\n\nRoch Hachana 14a distingue deux modes de croissance dans l’enseignement de Rabbi Akiva :\n\n- **עַל רוֹב מַיִם** : principalement grâce aux pluies saisonnières.\n- **עַל כָּל מַיִם** : grâce à toutes sortes d’eaux, notamment l’irrigation.\n\nL’étrog se rapproche des légumes par son besoin d’apports réguliers en eau. Rabban Gamliel en tire une conséquence pour le Maasser : la date de cueillette est déterminante. Rabbi Eliézer conserve le critère de l’arbre. Cette distinction talmudique ne signifie pas que les autres arbres ne sont jamais irrigués.",
         "### Le désaccord des deux maîtres\n\nRabban Gamliel distingue la formation du fruit et sa cueillette. Rabbi Eliézer retient la formation pour les quatre domaines.\n\nLe désaccord porte donc uniquement sur le Maasser.",
         "### À retenir par un exemple\n\nUn étrog se forme en année 6 et est cueilli en année 7. Selon Rabban Gamliel, il relève de l’année 6 pour la Chemita, mais de l’année 7 pour le Maasser. Selon Rabbi Eliézer, il relève de l’année 6 pour les deux."
       ],
@@ -804,6 +805,32 @@
           "src": "assets/visuals/bikourim/etrog.svg",
           "alt": "Étrog formé en sixième année, cueilli en septième : pour la chemita, statut de la sixième année ; pour le Maasser, statut de la septième et exemption, selon Rabban Gamliel.",
           "caption": "Un étrog, deux dates de référence"
+        },
+        {
+          "type": "table",
+          "caption": "La particularité agricole de l’étrog selon la Guemara",
+          "headers": [
+            "Culture",
+            "Mode de croissance",
+            "Maasser (comparaison)"
+          ],
+          "rows": [
+            [
+              "Arbres ordinaires",
+              "Pluies saisonnières principalement",
+              "Formation"
+            ],
+            [
+              "Légumes",
+              "Apports d’eau réguliers",
+              "Cueillette"
+            ],
+            [
+              "Étrog",
+              "Comme les légumes",
+              "Cueillette selon Rabban Gamliel"
+            ]
+          ]
         }
       ]
     },
@@ -1282,6 +1309,14 @@
     {
       "name": "Michna Halla 1,9 — pureté et proximité",
       "url": "https://www.sefaria.org/Mishnah_Challah.1.9"
+    },
+    {
+      "name": "Kiddouchin 3a — particularité agricole de l’étrog",
+      "url": "https://www.sefaria.org/Kiddushin.3a"
+    },
+    {
+      "name": "Roch Hachana 14a — eaux de pluie et irrigation",
+      "url": "https://www.sefaria.org/Rosh_Hashanah.14a"
     }
   ],
   "commentaryExplanationLabel": "Explication approfondie"
