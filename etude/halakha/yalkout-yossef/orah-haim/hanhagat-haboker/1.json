@@ -245,11 +245,123 @@
           "feedback": "Elle se cultive quotidiennement : la Zerizout doit devenir **une habitude constante**."
         }
       ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-3",
+      "name": "Halakha 3 — ג — La préparation du matin",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Anticiper le lever",
+          "text": "צָרִיךְ  לְהַקְדִּים לָקוּם בַּבֹּקֶר כְּדֵי שֶׁיַּסְפִּיק לְהָכִין אֶת עַצְמוֹ",
+          "translation": [
+            "Il faut se lever suffisamment tôt le matin afin d’avoir le temps de se préparer."
+          ],
+          "explanation": "**Anticiper** signifie prévoir le temps de préparation, et non simplement se réveiller à l’heure de la prière.\n\nC’est une application concrète de la Zerizout étudiée précédemment.\n\n**Vocabulaire :** לְהַקְדִּים — devancer ; לְהַסְפִּיק — avoir le temps de.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Les objectifs de la préparation",
+          "text": "לְהִתְפַּלֵּל בְּצִבּוּר וּבִנְקִיּוּת, שֶׁלֹּא יַפְסִיד זְמַן תְּפִלָּה.",
+          "translation": [
+            "Afin de prier en communauté et dans un état de propreté, sans manquer le temps prescrit pour la prière."
+          ],
+          "explanation": "### Trois objectifs\n\n- **בְּצִבּוּר :** prier en communauté, avec un minyan.\n- **בִּנְקִיּוּת :** se présenter à la prière dans un état de propreté.\n- **זְמַן תְּפִלָּה :** respecter le temps prescrit pour la prière.\n\nPar exemple, prévoir le temps de satisfaire ses besoins naturels et de se laver. Le passage ne précise pas ici les règles détaillées ni les horaires.",
+          "rashi": [],
+          "visualAid": {
+            "type": "table",
+            "caption": "Un lever anticipé permet de préparer trois aspects de la prière.",
+            "headers": [
+              "Objectif",
+              "Préparation"
+            ],
+            "rows": [
+              [
+                "Prière collective",
+                "Prévoir le temps de rejoindre le minyan."
+              ],
+              [
+                "Propreté",
+                "Prévoir sa préparation corporelle."
+              ],
+              [
+                "Temps de la prière",
+                "Veiller à ne pas manquer l’échéance."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La coutume du Chamach",
+          "text": "וְנָהֲגוּ בְּכַמָּה קְהִלּוֹת יִשְׂרָאֵל, שֶׁהַשַּׁמָּשׁ הוֹלֵךְ  בַּבֹּקֶר וְדוֹפֵק בַּדֶּלֶת אוֹ בַּחַלּוֹן",
+          "translation": [
+            "Dans plusieurs communautés d’Israël, on avait coutume que le Chamach passe le matin et frappe à la porte ou à la fenêtre."
+          ],
+          "explanation": "**שַׁמָּשׁ — Chamach :** préposé au service de la synagogue.\n\nLe texte décrit un **Minhag**, une coutume de certaines communautés, et non une obligation universelle.\n\n**Vocabulaire :** קְהִלּוֹת — communautés ; לִדְפּוֹק — frapper.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Réveiller les fidèles",
+          "text": "לְעוֹרֵר הַיְשֵׁנִים לִתְפִלָּה וַעֲבוֹדַת ה'. [ילקו\"י שם עמוד סג].",
+          "translation": [
+            "Afin de réveiller ceux qui dormaient pour la prière et le service d’Hachem. [Yalkout Yossef, ibid., page 63.]"
+          ],
+          "explanation": "### Une entraide communautaire\n\nCette coutume illustre comment une communauté peut aider ses membres à accomplir les mitsvot.\n\n**Vocabulaire :** לְעוֹרֵר — réveiller, éveiller ; הַיְשֵׁנִים — ceux qui dorment.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "**Anticipation :** se lever suffisamment tôt pour se préparer.",
+        "**Trois objectifs :** prière en communauté, propreté et respect du temps de la prière.",
+        "**Coutume :** dans certaines communautés, le Chamach réveillait les fidèles."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Pourquoi faut-il anticiper son lever ?",
+          "options": [
+            "Pour disposer du temps de préparation",
+            "Pour éviter la prière collective",
+            "Pour supprimer le sommeil"
+          ],
+          "correct": 0,
+          "feedback": "**Anticiper** permet de se préparer à la prière."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quels sont les trois objectifs cités ?",
+          "options": [
+            "Richesse, repos et loisirs",
+            "Prière collective, propreté et respect du temps de la prière",
+            "Étude seule, repas et déplacement"
+          ],
+          "correct": 1,
+          "feedback": "Le texte associe **communauté, propreté et horaire**."
+        },
+        {
+          "id": "q3",
+          "prompt": "Le réveil par le Chamach est-il présenté comme une obligation universelle ?",
+          "options": [
+            "Oui",
+            "Non, comme une coutume de certaines communautés"
+          ],
+          "correct": 1,
+          "feedback": "Le mot וְנָהֲגוּ introduit une **coutume**."
+        }
+      ]
     }
   ],
   "chapterSummary": [
     "**Halakha 1 — גְּבוּרָה (Guevoura) :** travailler la maîtrise de soi.",
-    "**Halakha 2 — זְרִיזוּת (Zerizout) :** cultiver l’anticipation."
+    "**Halakha 2 — זְרִיזוּת (Zerizout) :** cultiver l’anticipation.",
+    "**Halakha 3 — הֲכָנָה (préparation) :** anticiper son lever pour prier dans de bonnes conditions."
   ],
   "sources": [
     {
