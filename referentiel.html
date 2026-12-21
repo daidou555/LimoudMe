@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Limoud Me — Référentiel</title>
+<style>
+:root{--ink:#183b38;--muted:#65716c;--line:#dedfd6;--accent:#17695e}*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}main{max-width:780px;margin:auto;padding:20px 16px 40px}a{color:var(--accent)}header,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:24px}.brand{font-weight:800}h1{line-height:1.2;font-size:clamp(28px,6vw,40px)}h2{line-height:1.3}h3{margin-bottom:6px}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0}label{display:block;font-weight:600;margin:10px 0 4px}input,select,button{font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px;background:white;color:var(--ink)}input,select{width:100%}button{cursor:pointer}button.primary{background:var(--ink);color:white}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.item{display:block;width:100%;text-align:start;margin:8px 0}.he{font-size:1.25em;unicode-bidi:isolate}.muted{color:var(--muted);font-size:.9rem}[hidden]{display:none!important}:focus-visible{outline:3px solid #d6a858;outline-offset:2px}.visual-figure{margin:12px 0}.visual-figure img{max-width:100%;height:auto}.visual-figure table{width:100%;border-collapse:collapse}.visual-figure td,.visual-figure th{border:1px solid var(--line);padding:6px}.visual-scroll{overflow:auto}.markdown pre{white-space:pre-wrap}.markdown table{display:block;overflow:auto} @media(max-width:460px){.row{grid-template-columns:1fr;gap:0}.panel{padding:14px}}
+</style></head><body><main>
+<header><span class="brand">Limoud Me · <span lang="he" dir="rtl">לימוד</span></span><a href="./index.html">← Accueil</a></header>
+<h1>Référentiel des notions</h1><p class="muted">Retrouver et mémoriser les notions rencontrées au fil des études.</p>
+<p id="status" role="status">Chargement…</p>
+<section id="browse" hidden>
+<div class="panel">
+<label for="search">Rechercher en français ou en hébreu</label><input id="search" type="search" placeholder="Ex. Térouma, תרומה">
+<div class="row"><div><label for="domain">Domaine</label><select id="domain"></select></div><div><label for="corpus">Corpus ou traité</label><select id="corpus"></select></div></div><label for="category">Catégorie</label><select id="category"></select>
+<div class="actions" style="margin-top:14px"><button id="revise" class="primary">Réviser les notions affichées</button></div>
+</div>
+<p class="muted" id="count" role="status"></p><div id="list"></div>
+</section>
+<section id="detail" class="panel" hidden><button id="back">← Toutes les notions</button><article id="detailBody"></article><div id="studyLinks"></div><button id="reviseOne">Réviser cette notion</button></section>
+<section id="revision" class="panel" hidden><button id="exit">← Retour</button><p id="position" class="muted"></p><h2 id="front"></h2><button id="reveal" class="primary">Afficher la définition</button><div id="answer" hidden><p id="definition"></p><div class="actions"><button id="again">À revoir</button><button id="learned" class="primary">Retenu</button></div></div></section>
+</main>
+<script src="./study-visuals.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/markdown-it@14.3.4/dist/markdown-it.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="./study-markdown.js"></script><script src="./study-knowledge.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+let data,current=null,queue=[],cursor=0,returnTo=null,filtered=[];
+const progressKey='limoudme.knowledge.progress.v1';
+let progress={};
+try{progress=JSON.parse(localStorage.getItem(progressKey)||'{}')||{}}catch{}
+function save(){try{localStorage.setItem(progressKey,JSON.stringify(progress))}catch{}}
+function screen(id){for(const x of ['browse','detail','revision'])$(x).hidden=x!==id;window.scrollTo(0,0)}
+function option(select,value,label){const o=document.createElement('option');o.value=value;o.textContent=label;select.append(o)}
+function sort(items){return [...items].sort((a,b)=>StudyKnowledge.normalize(a.french).localeCompare(StudyKnowledge.normalize(b.french),'fr'))}
+function filter(){
+  const q=StudyKnowledge.normalize($('search').value),d=$('domain').value,c=$('corpus').value,k=$('category').value;
+  filtered=sort(data.notions.filter(n=>(!d||n.domains.includes(d))&&(!k||n.category===k)&&(!c||n.corpora.includes(c))&&(!q||[n.french,n.hebrew].some(t=>StudyKnowledge.normalize(t).includes(q)))));
+  $('count').textContent=filtered.length+' notion(s)';$('list').replaceChildren();$('revise').disabled=!filtered.length;
+  for(const n of filtered){
+    const b=StudyKnowledge.el('button',n.french+' · '+n.hebrew);b.className='item';b.onclick=()=>{location.hash=n.id};$('list').append(b)
+  }
+}
+function detail(n){
+  current=n;screen('detail');StudyKnowledge.content($('detailBody'),n,data,other=>{location.hash=other.id});
+  const box=$('studyLinks');box.replaceChildren();
+  if(n.references?.length){box.append(StudyKnowledge.el('h3','Études associées'));const ul=StudyKnowledge.el('ul');
+    for(const r of n.references){const li=StudyKnowledge.el('li');li.append(StudyKnowledge.link(r.unit+' · '+r.passage,StudyKnowledge.studyUrl(r)));ul.append(li)}box.append(ul)}
+}
+function route(){
+  if(!data)return;
+  let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch{}
+  const n=data.notions.find(n=>n.id===id);
+  if(n)detail(n);else{current=null;screen('browse');filter()}
+}
+function revise(items){
+  returnTo=current;queue=[...items].sort((a,b)=>(Number(progress[a.id])||0)-(Number(progress[b.id])||0));cursor=0;showCard()
+}
+function showCard(){
+  screen('revision');$('answer').hidden=true;$('reveal').hidden=false;
+  if(cursor>=queue.length){$('position').textContent='Révision terminée';$('front').textContent='Séance terminée';$('reveal').hidden=true;return}
+  const n=queue[cursor];$('position').textContent=(cursor+1)+' / '+queue.length;$('front').textContent=n.french+' · '+n.hebrew;$('definition').textContent=n.definition
+}
+function rate(ok){const n=queue[cursor];if(!n)return;progress[n.id]=ok?Date.now():0;save();if(!ok)queue.push(n);cursor++;showCard()}
+$('reveal').onclick=()=>{$('answer').hidden=false;$('reveal').hidden=true};
+$('again').onclick=()=>rate(false);$('learned').onclick=()=>rate(true);
+$('exit').onclick=()=>{if(returnTo)detail(returnTo);else{screen('browse');filter()}};
+$('revise').onclick=()=>revise(filtered);$('reviseOne').onclick=()=>revise([current]);
+$('back').onclick=()=>{history.replaceState(null,'',location.pathname+location.search);route()};
+function categories(){
+  const select=$('category'),domain=$('domain').value,old=select.value;select.replaceChildren();option(select,'','Toutes les catégories');
+  for(const c of [...new Set(data.notions.filter(n=>!domain||n.domains.includes(domain)).map(n=>n.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr')))option(select,c,c);
+  if([...select.options].some(o=>o.value===old))select.value=old;
+}
+$('search').oninput=filter;$('domain').onchange=()=>{categories();filter()};$('corpus').onchange=filter;$('category').onchange=filter;
+window.addEventListener('hashchange',route);
+StudyKnowledge.load().then(d=>{
+  data=d;option($('domain'),'','Tous les domaines');for(const x of d.domains)option($('domain'),x.id,x.label);
+  option($('corpus'),'','Tous les corpus');for(const c of [...new Set(d.notions.flatMap(n=>n.corpora||[]))].sort((a,b)=>a.localeCompare(b,'fr')))option($('corpus'),c,c);
+  categories();$('status').textContent='';route()
+}).catch(e=>{$('status').textContent='Référentiel indisponible : '+e.message});
+</script></body></html>

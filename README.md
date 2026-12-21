@@ -204,3 +204,23 @@ Le moteur [markdown-it](https://github.com/markdown-it/markdown-it) (MIT), versi
 ## Travail des agents
 
 [AGENTS.md](AGENTS.md) renvoie à ce README, qui centralise les consignes du projet. Ne pas inventer de champs non pris en charge sans accord de développement. Toute évolution des consignes communes doit être documentée ici, plutôt que dupliquée dans plusieurs fichiers.
+
+## Référentiel pédagogique des notions
+
+Accessible depuis l’accueil dans [referentiel.html](referentiel.html), le référentiel commun est stocké dans `knowledge.json`. Il permet la recherche française ou hébraïque (sans distinction des accents ni des nikoudot), le filtrage par domaine, catégorie et corpus, la consultation des notions associées et la révision par cartes. Les aides visuelles sont facultatives. Une fiche peut être ouverte depuis un passage dans une fenêtre de dialogue qui conserve la position de lecture. Les liens des fiches vers les études ouvrent le passage concerné.
+
+### Format et contribution
+
+Le fichier JSON contient `version: 1`, `domains` (objets `id`, `label`) et `notions`. Chaque notion possède les champs suivants.
+
+- `id` stable et unique, `hebrew` vocalisé, `french`, `domains` (identifiants de domaines) et `category` (libellé).
+- `definition` et `explanation` (Markdown autorisé dans l’explication), `example` (facultatif).
+- `sources` (objets `name`, `url`), `related` (identifiants d’autres notions) et `corpora` (noms des corpus ou traités).
+- `references` facultatif, liste d’objets `course` (identifiant de parcours dans `bibliotheque.json`), `unit` et `passage` (identifiants existants). Ces références affichent automatiquement la fiche dans le passage correspondant.
+- `visualAids` facultatif, liste d’objets conformes au format des aides visuelles décrit plus haut.
+
+Exemple de structure d’une référence `{"course":"bikourim2","unit":"bikourim-2-4","passage":"p1"}`.
+
+Avant d’ajouter une notion, rechercher son terme hébreu et français dans le référentiel. Compléter la fiche existante, ses sources et ses références lorsqu’elle convient. Conserver une seule fiche par notion et préciser les différences de contexte entre sources. Vérifier les sources originales et les droits de diffusion. Enrichir progressivement les fiches à partir des études réalisées, sans rechercher l’exhaustivité. Les agents de contenu peuvent modifier `knowledge.json` et ajouter des illustrations conformes aux règles ci-dessus.
+
+La révision du référentiel utilise la clé locale `limoudme.knowledge.progress.v1`, distincte des progressions d’étude et des flashcards linguistiques. Les fichiers d’étude et leurs identifiants restent inchangés. Pour vérifier le parcours, ouvrir le référentiel depuis l’accueil, filtrer une notion, ouvrir une fiche liée depuis un passage, la fermer et poursuivre la lecture, puis effectuer une révision.
