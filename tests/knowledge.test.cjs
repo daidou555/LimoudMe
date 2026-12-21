@@ -63,3 +63,21 @@ test('recherche et liens contextuels', () => {
   assert.equal(api.forPassage(knowledge,'bikourim2','bikourim-2-4','p1')[0].id,'bikourim');
   assert.match(api.studyUrl({course:'bikourim2',unit:'bikourim-2-4',passage:'p1'}), /passage=p1/);
 });
+
+test('Berakhot amouds restent ordonnés et leurs unités sont navigables', () => {
+  const root = read('bibliotheque.json');
+  let berakhot;
+  function find(node) {
+    for (const child of node.children || []) {
+      if (child.id === '1' && (child.courses || []).some(c => c.id === 'berakhot')) berakhot = child;
+      find(child);
+    }
+  }
+  find(root);
+  assert.deepEqual(berakhot.courses.map(c => c.id), ['berakhot','berakhot2b']);
+  const a = read(berakhot.courses[0].file).unit;
+  const b = read(berakhot.courses[1].file).unit;
+  assert.equal(a.name, '2a — ב ע״א');
+  assert.equal(b.name, '2b — ב ע״ב');
+  assert.equal(b.passages[0].id, 'p1');
+});
