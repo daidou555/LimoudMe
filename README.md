@@ -58,7 +58,7 @@ Exemple d'un dossier de perek :
 
 Le lecteur conserve la lecture passage par passage, les commentaires, les synthèses et les QCM. Le réglage A− / A+ de la taille hébraïque et la progression sont enregistrés localement dans le navigateur. Les flashcards d'araméen restent indépendantes de la bibliothèque.
 
-Pour tester : servir les fichiers via HTTP (par exemple `python -m http.server 8000`), ouvrir l'accueil, naviguer dans chaque domaine, ouvrir une unité, reprendre un passage, puis revenir au dossier. Vérifier également l'ouverture d'un ancien lien sans paramètre `unite`.
+Pour tester : servir les fichiers via HTTP (par exemple `python -m http.server 8000`), ouvrir l'accueil, naviguer dans chaque domaine, ouvrir une unité, reprendre un passage, puis revenir au dossier. Vérifier également l'ouverture d'un ancien lien sans paramètre `unite`. Depuis un amoud, tester les boutons d'amoud précédent/suivant en haut du parcours et en bas de la lecture.
 
 Aucune modification de code du lecteur n'est nécessaire pour ajouter un dossier ou un contenu conforme au format existant.
 
