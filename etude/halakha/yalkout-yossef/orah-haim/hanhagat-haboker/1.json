@@ -356,12 +356,191 @@
           "feedback": "Le mot וְנָהֲגוּ introduit une **coutume**."
         }
       ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-4",
+      "name": "Halakha 4 — ד — Sommeil et étude nocturne",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Sommeil et santé",
+          "text": "אַל יַחְשֹׁב הָאָדָם עַל הַשֵּׁנָה, שֶׁכָּל־מַה־שֶּׁתִּהְיֶה בְּרִבּוּי יֵשׁ בָּהּ תּוֹעֶלֶת לַגּוּף,",
+          "translation": [
+            "Que l’homme ne pense pas que plus le sommeil est abondant, plus il est bénéfique pour le corps."
+          ],
+          "explanation": "Le texte invite à éviter les excès, sans nier le besoin de repos.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La durée du sommeil",
+          "text": "שֶׁהֲרֵי הִסְכִּימוּ הָרוֹפְאִים הַמֻּבְהָקִים שֶׁלֹּא יִישַׁן אָדָם פָּחוֹת מִשֵּׁשׁ שָׁעוֹת, וְלֹא יוֹתֵר מִשְּׁמוֹנֶה שָׁעוֹת, כִּי יוֹתֵר מִזֶּה מַזִּיק לַבְּרִיאוּת.",
+          "translation": [
+            "En effet, les médecins éminents se sont accordés sur le fait qu’une personne ne devrait pas dormir moins de six heures ni plus de huit heures, car au-delà cela nuit à la santé."
+          ],
+          "explanation": "### Distinguer le texte et la médecine actuelle\n\nLe Rav rapporte une recommandation médicale de son époque. Ce n’est pas une prescription médicale universelle : les besoins varient selon l’âge et la santé. Six heures ne constituent pas un objectif à rechercher et plus de huit heures ne sont pas nécessairement nocives.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le sommeil des justes",
+          "text": "וְאָמְרוּ בַּגְּמָרָא׃ שֵׁנָה לַצַּדִּיקִים, רַע לָהֶם וְרַע לָעוֹלָם.",
+          "translation": [
+            "Et nos Sages ont enseigné dans la Guemara : le sommeil des justes est mauvais pour eux et mauvais pour le monde."
+          ],
+          "explanation": "Référence : Michna Sanhédrin 8,5 ; Guemara Sanhédrin 71b. Cet enseignement souligne la valeur de leur étude, sans supprimer le besoin de repos.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La protection de la génération",
+          "text": "שֶׁהַתּוֹרָה שֶׁהֵן עוֹסְקִים בָּהּ מְגִנָּה עַל הַדּוֹר, וּכְשֶׁהֵן מִתְבַּטְּלִין, פֻּרְעָנוּת בָּאָה לָעוֹלָם.",
+          "translation": [
+            "Car la Torah qu’ils étudient protège la génération, et lorsqu’ils interrompent leur étude, des malheurs surviennent dans le monde."
+          ],
+          "explanation": "### Dimension collective\n\nSelon cet enseignement spirituel, l’étude bénéficie à la génération. Il ne permet pas d’attribuer un malheur particulier au manque d’étude d’une personne.\n\n**Vocabulaire :** מְגִנָּה — protège ; פּוּרְעָנוּת — calamité.",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Étude nocturne et sacrifices",
+          "text": "וְעוֹד אָמְרוּ בַּגְּמָרָא׃ תַּלְמִידֵי חֲכָמִים הָעוֹסְקִים בַּתּוֹרָה בַּלַּיְלָה, מַעֲלֶה עֲלֵיהֶן הַכָּתוּב כְּאִלּוּ עוֹסְקִים בַּעֲבוֹדַת הַקָּרְבָּנוֹת.",
+          "translation": [
+            "Et nos Sages ont encore enseigné dans la Guemara : les érudits qui étudient la Torah pendant la nuit, l’Écriture le leur compte comme s’ils se consacraient au service des sacrifices."
+          ],
+          "explanation": "### Le rapprochement avec le Temple\n\nMena’hot 110a rapproche cet enseignement de Téhilim 134,1 : les serviteurs d’Hachem se tiennent dans Sa maison pendant les nuits.\n\n**כְּאִלּוּ — comme si :** une comparaison de valeur spirituelle.",
+          "rashi": []
+        },
+        {
+          "id": "p6",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Étude et mémorisation",
+          "text": "וְעוֹד אָמְרוּ בַּיְרוּשַׁלְמִי׃ הַיָּגֵעַ  בְּתַלְמוּדוֹ בְּצִנְעָא [בַּלַּיְלָה], לֹא בִּמְהֵרָה הוּא שׁוֹכֵחַ.",
+          "translation": [
+            "Et nos Sages ont encore enseigné dans le Talmud de Jérusalem : celui qui fournit des efforts dans son étude, dans la discrétion [pendant la nuit], n’oublie pas rapidement."
+          ],
+          "explanation": "**יָגֵעַ :** celui qui fournit un effort soutenu.\n\n**בְּצִנְעָא :** dans la discrétion, à l’écart.\n\nLe texte associe l’effort et la discrétion à la conservation du savoir. Une application pédagogique est de choisir un environnement calme.",
+          "rashi": []
+        },
+        {
+          "id": "p7",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "L’enseignement du Rambam",
+          "text": "וְהָרַמְבַּ\"ם כָּתַב׃ אַף שֶׁמִּצְוָה לִלְמֹד בַּיּוֹם וּבַלַּיְלָה, אֵין אָדָם לוֹמֵד רֹב חָכְמָתוֹ אֶלָּא בַּלַּיְלָה.",
+          "translation": [
+            "Et le Rambam a écrit : bien que ce soit une mitsva d’étudier le jour et la nuit, l’homme n’acquiert la majeure partie de sa sagesse que pendant la nuit."
+          ],
+          "explanation": "Michné Torah, Hilkhot Talmud Torah 3,13. L’étude diurne reste une mitsva ; le Rambam souligne la valeur particulière de l’étude nocturne.",
+          "rashi": []
+        },
+        {
+          "id": "p8",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La couronne de la Torah",
+          "text": "לְפִיכָךְ, מִי שֶׁרָצָה לִזְכּוֹת בְּכֶתֶר הַתּוֹרָה, יִזָּהֵר בְּכָל־לֵילוֹתָיו, וְלֹא יְאַבֵּד אֲפִלּוּ אֶחָד מֵהֶם בְּשֵׁנָה וַאֲכִילָה וְשִׂיחָה, אֶלָּא בְּתוֹרָה וְדִבְרֵי חָכְמָה.",
+          "translation": [
+            "Par conséquent, celui qui souhaite mériter la couronne de la Torah veillera sur chacune de ses nuits et n’en perdra pas même une seule dans le sommeil, la nourriture et les conversations, mais la consacrera à la Torah et aux paroles de sagesse."
+          ],
+          "explanation": "### כֶּתֶר הַתּוֹרָה\n\nLa couronne de la Torah désigne la grandeur acquise par l’étude. Pirkei Avot 4,13 distingue les couronnes de la Torah, de la prêtrise et de la royauté, et ajoute que celle d’une bonne renommée les surpasse.\n\n**Application pédagogique :** réserver un temps régulier à l’étude chaque soir, tout en préservant le repos nécessaire.",
+          "rashi": []
+        },
+        {
+          "id": "p9",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Référence de l’auteur",
+          "text": "[ילקו\"י מהדורת תשס\"ד, השכמת הבוקר עמוד סד. וְשָׁם מַאַמְרֵי חֲזַ\"ל בְּשֶׁבַח לִמּוּד הַתּוֹרָה בַּלַּיְלָה]",
+          "translation": [
+            "[Yalkout Yossef, édition 5764, lois du lever matinal, page 64. Voir également à cet endroit les enseignements de nos Sages faisant l’éloge de l’étude de la Torah pendant la nuit.]"
+          ],
+          "explanation": "",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "**Sommeil :** préserver le repos nécessaire sans rechercher les excès.",
+        "**Étude :** les Sages soulignent sa valeur spirituelle collective et la valeur particulière de l’étude nocturne.",
+        "**Mémorisation :** fournir des efforts et étudier dans la discrétion.",
+        "**Couronne de la Torah :** réserver une place régulière à l’étude nocturne."
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Les enseignements sur l’étude nocturne",
+          "headers": [
+            "Source",
+            "Enseignement"
+          ],
+          "rows": [
+            [
+              "Guemara",
+              "Comparaison avec le service des sacrifices"
+            ],
+            [
+              "Yerouchalmi",
+              "Effort, discrétion et mémorisation"
+            ],
+            [
+              "Rambam",
+              "Acquisition de la sagesse et couronne de la Torah"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Le texte invite-t-il à supprimer le sommeil nécessaire ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 1,
+          "feedback": "Le passage reconnaît la nécessité du repos."
+        },
+        {
+          "id": "q2",
+          "prompt": "À quel service la Guemara compare-t-elle l’étude nocturne ?",
+          "options": [
+            "Au service des sacrifices",
+            "Au commerce",
+            "À la royauté"
+          ],
+          "correct": 0,
+          "feedback": "**Au service des sacrifices.**"
+        },
+        {
+          "id": "q3",
+          "prompt": "Quelles qualités sont associées à la mémorisation ?",
+          "options": [
+            "Richesse et renommée",
+            "Effort et discrétion"
+          ],
+          "correct": 1,
+          "feedback": "Le Yerouchalmi souligne l’effort et la discrétion."
+        },
+        {
+          "id": "q4",
+          "prompt": "Que recherche celui qui consacre ses nuits à l’étude ?",
+          "options": [
+            "La couronne de la Torah",
+            "La couronne de la royauté"
+          ],
+          "correct": 0,
+          "feedback": "**כֶּתֶר הַתּוֹרָה — la couronne de la Torah.**"
+        }
+      ]
     }
   ],
   "chapterSummary": [
     "**Halakha 1 — גְּבוּרָה (Guevoura) :** travailler la maîtrise de soi.",
     "**Halakha 2 — זְרִיזוּת (Zerizout) :** cultiver l’anticipation.",
-    "**Halakha 3 — הֲכָנָה (préparation) :** anticiper son lever pour prier dans de bonnes conditions."
+    "**Halakha 3 — הֲכָנָה (préparation) :** anticiper son lever pour prier dans de bonnes conditions.",
+    "**Halakha 4 — Sommeil et Torah :** préserver le repos nécessaire et donner une place à l’étude nocturne."
   ],
   "sources": [
     {
@@ -379,6 +558,22 @@
     {
       "name": "Pirkei Avot 5,20",
       "url": "https://www.sefaria.org/Pirkei_Avot.5.20"
+    },
+    {
+      "name": "Michna Sanhédrin 8,5",
+      "url": "https://www.sefaria.org/Mishnah_Sanhedrin.8.5"
+    },
+    {
+      "name": "Mena’hot 110a",
+      "url": "https://www.sefaria.org/Menachot.110a"
+    },
+    {
+      "name": "Rambam, Talmud Torah 3,13",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Torah_Study.3.13"
+    },
+    {
+      "name": "Pirkei Avot 4,13",
+      "url": "https://www.sefaria.org/Pirkei_Avot.4.13"
     }
   ],
   "license": {
