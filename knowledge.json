@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "domains": [
+    {
+      "id": "agriculture",
+      "label": "Lois agricoles"
+    },
+    {
+      "id": "purete",
+      "label": "Pureté et impureté"
+    },
+    {
+      "id": "sacrifices",
+      "label": "Sacrifices et Temple"
+    },
+    {
+      "id": "chabbat",
+      "label": "Chabbat"
+    },
+    {
+      "id": "priere",
+      "label": "Prière et bénédictions"
+    },
+    {
+      "id": "pensee",
+      "label": "Pensée et travail intérieur"
+    }
+  ],
+  "notions": [
+    {
+      "id": "bikourim",
+      "hebrew": "בִּכּוּרִים",
+      "french": "Prémices",
+      "domains": [
+        "agriculture",
+        "sacrifices"
+      ],
+      "definition": "Premiers fruits de certaines espèces, apportés au sanctuaire selon les règles des Bikourim.",
+      "explanation": "La Michna distingue **apporter** les fruits et **réciter** la déclaration des prémices. Les conditions de propriété, de provenance et de saison interviennent dans cette distinction. Le chapitre 2 compare les Bikourim à la Térouma et au Maasser.",
+      "example": "Une personne qui a séparé ses prémices puis vendu son champ les apporte sans réciter la déclaration, selon Michna Bikourim 1,7.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 1,7",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.1.7"
+        },
+        {
+          "name": "Michna Bikourim 2,4",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.4"
+        }
+      ],
+      "related": [
+        "terouma",
+        "maasser"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim",
+          "unit": "bikourim-1-7",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-4",
+          "passage": "p1"
+        }
+      ],
+      "category": "Dons de la récolte",
+      "visualAids": [
+        {
+          "type": "table",
+          "caption": "Apporter et réciter dans le cas du vendeur",
+          "headers": [
+            "Action",
+            "Situation de Michna Bikourim 1,7"
+          ],
+          "rows": [
+            [
+              "Apporter",
+              "Oui, après avoir séparé les prémices"
+            ],
+            [
+              "Réciter",
+              "Non, si le champ a ensuite été vendu"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terouma",
+      "hebrew": "תְּרוּמָה",
+      "french": "Térouma",
+      "domains": [
+        "agriculture"
+      ],
+      "definition": "Prélèvement de la récolte destiné au Cohen.",
+      "explanation": "La Michna Bikourim compare son statut à celui des prémices et du Maasser. La Térouma est soumise à des règles de consommation et de pureté. Il faut distinguer la Térouma de la **Téroumat Maasser**, prélevée sur le premier dixième.",
+      "example": "Dans un mélange avec des produits ordinaires, la proportion nécessaire pour annuler le statut de Térouma est discutée à partir du rapport d’un à cent.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 2,1",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.1"
+        }
+      ],
+      "related": [
+        "bikourim",
+        "teroumat-maasser",
+        "touma"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim",
+        "Guemara",
+        "Berakhot"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-1",
+          "passage": "p1"
+        },
+        {
+          "course": "berakhot",
+          "unit": "berakhot-2a",
+          "passage": "p1"
+        }
+      ],
+      "category": "Prélèvements"
+    },
+    {
+      "id": "maasser",
+      "hebrew": "מַעֲשֵׂר",
+      "french": "Dîme",
+      "domains": [
+        "agriculture"
+      ],
+      "definition": "Dixième prélevé sur une récolte, selon des règles qui varient avec le type de Maasser.",
+      "explanation": "Le premier Maasser est destiné au Lévi. Le second Maasser est soumis à des règles particulières de consommation à Jérusalem. La Michna précise les différences entre Maasser, Térouma et Bikourim.",
+      "example": "Le premier Maasser et le second Maasser n’ont pas le même destinataire ni les mêmes règles de consommation.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 2,2–3",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.2"
+        }
+      ],
+      "related": [
+        "terouma",
+        "teroumat-maasser",
+        "bikourim"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-3",
+          "passage": "p1"
+        }
+      ],
+      "category": "Prélèvements"
+    },
+    {
+      "id": "teroumat-maasser",
+      "hebrew": "תְּרוּמַת מַעֲשֵׂר",
+      "french": "Téroumat Maasser",
+      "domains": [
+        "agriculture"
+      ],
+      "definition": "Part du premier Maasser que le Lévi prélève pour le Cohen.",
+      "explanation": "La Torah décrit un prélèvement du dixième du Maasser reçu par les Lévites. Michna Bikourim 2,5 compare son statut à celui des Bikourim et de la Térouma.",
+      "example": "Sur cent unités de récolte concernées, dix représentent le premier Maasser et une unité correspond au dixième de ce premier Maasser, sous réserve des autres prélèvements requis.",
+      "sources": [
+        {
+          "name": "Bamidbar 18,26–28",
+          "url": "https://www.sefaria.org/Numbers.18.26-28"
+        },
+        {
+          "name": "Michna Bikourim 2,5",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.5"
+        }
+      ],
+      "related": [
+        "maasser",
+        "terouma"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-5",
+          "passage": "p1"
+        }
+      ],
+      "category": "Prélèvements"
+    },
+    {
+      "id": "touma",
+      "hebrew": "טֻמְאָה",
+      "french": "Impureté rituelle",
+      "domains": [
+        "purete"
+      ],
+      "definition": "Statut rituel qui peut concerner une personne, un objet ou un aliment.",
+      "explanation": "Les lois de Touma distinguent les sources d’impureté, les modes de transmission et les conditions de purification. Ce statut ne signifie pas nécessairement faute morale ou saleté physique.",
+      "example": "Dans Berakhot 2a, la question du moment où les Cohanim peuvent manger leur Térouma fait intervenir leur purification.",
+      "sources": [
+        {
+          "name": "Berakhot 2a",
+          "url": "https://www.sefaria.org/Berakhot.2a"
+        },
+        {
+          "name": "Michna Bikourim 2,1",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.1"
+        }
+      ],
+      "related": [
+        "terouma",
+        "tahora"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim",
+        "Guemara",
+        "Berakhot"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-1",
+          "passage": "p3"
+        },
+        {
+          "course": "berakhot",
+          "unit": "berakhot-2a",
+          "passage": "p12"
+        }
+      ],
+      "category": "Statuts rituels"
+    },
+    {
+      "id": "tahora",
+      "hebrew": "טָהֳרָה",
+      "french": "Pureté rituelle",
+      "domains": [
+        "purete"
+      ],
+      "definition": "État de pureté au regard des lois rituelles applicables.",
+      "explanation": "Selon le type d’impureté, la purification peut nécessiter une immersion, l’attente du coucher du soleil ou d’autres étapes. Berakhot 2a examine le sens de « וְטָהֵר » dans le verset relatif au soleil.",
+      "example": "Un Cohen ayant accompli l’immersion peut, dans le cas discuté, attendre la fin du jour avant de consommer la Térouma.",
+      "sources": [
+        {
+          "name": "Vayikra 22,6–7",
+          "url": "https://www.sefaria.org/Leviticus.22.6-7"
+        },
+        {
+          "name": "Berakhot 2a",
+          "url": "https://www.sefaria.org/Berakhot.2a"
+        }
+      ],
+      "related": [
+        "touma",
+        "terouma"
+      ],
+      "corpora": [
+        "Guemara",
+        "Berakhot"
+      ],
+      "references": [
+        {
+          "course": "berakhot",
+          "unit": "berakhot-2a",
+          "passage": "p14"
+        }
+      ],
+      "category": "Statuts rituels"
+    },
+    {
+      "id": "shema",
+      "hebrew": "קְרִיאַת שְׁמַע",
+      "french": "Lecture du Chema",
+      "domains": [
+        "priere"
+      ],
+      "definition": "Récitation des passages du Chema, notamment le soir et le matin.",
+      "explanation": "La première Michna de Berakhot examine les limites du temps de lecture du soir. Rabbi Eliézer, les Sages et Rabban Gamliel y présentent leurs avis. La discussion talmudique cherche notamment le fondement de l’ordre des lectures.",
+      "example": "La Michna rapporte que les fils de Rabban Gamliel, rentrés d’un banquet, lui demandent s’ils peuvent encore réciter le Chema.",
+      "sources": [
+        {
+          "name": "Michna Berakhot 1,1",
+          "url": "https://www.sefaria.org/Mishnah_Berakhot.1.1"
+        },
+        {
+          "name": "Berakhot 2a",
+          "url": "https://www.sefaria.org/Berakhot.2a"
+        }
+      ],
+      "related": [],
+      "corpora": [
+        "Michna",
+        "Guemara",
+        "Berakhot"
+      ],
+      "references": [
+        {
+          "course": "berakhot",
+          "unit": "berakhot-2a",
+          "passage": "p1"
+        },
+        {
+          "course": "berakhot",
+          "unit": "berakhot-2a",
+          "passage": "p4"
+        }
+      ],
+      "category": "Récitations"
+    },
+    {
+      "id": "benoni",
+      "hebrew": "בֵּינוֹנִי",
+      "french": "Benoni",
+      "domains": [
+        "pensee"
+      ],
+      "definition": "Dans le Tanya, catégorie de la personne intermédiaire qui maîtrise ses actes, paroles et pensées malgré la présence de ses penchants.",
+      "explanation": "Le Tanya distingue le Benoni du Tsadik et du Racha. L’appellation reçoit une définition précise dans l’ouvrage et ne se réduit pas à une égalité numérique entre mérites et fautes.",
+      "example": "Une personne ressent une impulsion contraire à sa conduite choisie et s’en détourne. Cet exemple illustre la maîtrise évoquée, sans établir à lui seul son statut spirituel.",
+      "sources": [
+        {
+          "name": "Tanya, Likoutei Amarim, chapitre 1",
+          "url": "https://www.sefaria.org/Tanya%2C_Part_I%3B_Likkutei_Amarim.1"
+        }
+      ],
+      "related": [],
+      "corpora": [
+        "Tanya"
+      ],
+      "references": [
+        {
+          "course": "tanya",
+          "unit": "tanya-1-page-26",
+          "passage": "p2"
+        }
+      ],
+      "category": "Catégories du Tanya"
+    }
+  ]
+}
