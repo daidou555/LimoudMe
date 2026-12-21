@@ -50,7 +50,10 @@
       ],
       "related": [
         "terouma",
-        "maasser"
+        "maasser",
+        "tenoufa",
+        "lina",
+        "biour"
       ],
       "corpora": [
         "Michna",
@@ -66,6 +69,26 @@
           "course": "bikourim2",
           "unit": "bikourim-2-4",
           "passage": "p1"
+        },
+        {
+          "course": "bikourim",
+          "unit": "bikourim-1-1",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim",
+          "unit": "bikourim-1-3",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim",
+          "unit": "bikourim-1-6",
+          "passage": "p3"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-4",
+          "passage": "p2"
         }
       ],
       "category": "Dons de la récolte",
@@ -109,7 +132,9 @@
       "related": [
         "bikourim",
         "teroumat-maasser",
-        "touma"
+        "touma",
+        "moukaf",
+        "maasser-richon"
       ],
       "corpora": [
         "Michna",
@@ -126,6 +151,11 @@
         {
           "course": "berakhot",
           "unit": "berakhot-2a",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-5",
           "passage": "p1"
         }
       ],
@@ -150,7 +180,11 @@
       "related": [
         "terouma",
         "teroumat-maasser",
-        "bikourim"
+        "bikourim",
+        "maasser-richon",
+        "maasser-cheni",
+        "maasser-ani",
+        "chemita"
       ],
       "corpora": [
         "Michna",
@@ -160,6 +194,16 @@
         {
           "course": "bikourim2",
           "unit": "bikourim-2-3",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-2",
           "passage": "p1"
         }
       ],
@@ -187,7 +231,9 @@
       ],
       "related": [
         "maasser",
-        "terouma"
+        "terouma",
+        "maasser-richon",
+        "moukaf"
       ],
       "corpora": [
         "Michna",
@@ -198,6 +244,11 @@
           "course": "bikourim2",
           "unit": "bikourim-2-5",
           "passage": "p1"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-5",
+          "passage": "p2"
         }
       ],
       "category": "Prélèvements"
@@ -351,6 +402,572 @@
         }
       ],
       "category": "Catégories du Tanya"
+    },
+    {
+      "id": "orla",
+      "hebrew": "עָרְלָה",
+      "french": "Orla",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Âge des arbres",
+      "definition": "Interdiction de consommer les fruits des trois premières années halakhiques d’un arbre fruitier et d’en tirer profit.",
+      "explanation": "### Les trois premières années\n\nVayikra 19,23 interdit les fruits de cette période. La quatrième année relève du Néta Revai. Le calcul des années suit des règles de calendrier : il ne s’agit pas simplement de 36 mois à partir de chaque fruit.\n\nDans Bikourim 2,6, l’étrog suit le statut des arbres pour cette loi.",
+      "example": "Un fruit relevant de la deuxième année d’Orla ne peut pas être consommé ni vendu pour en tirer profit.",
+      "sources": [
+        {
+          "name": "Vayikra 19,23–25",
+          "url": "https://www.sefaria.org/Leviticus.19.23-25"
+        },
+        {
+          "name": "Michna Bikourim 2,6",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.6"
+        }
+      ],
+      "related": [
+        "neta-revai",
+        "hanata",
+        "etrog"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ],
+      "visualAids": [
+        {
+          "type": "table",
+          "caption": "Les premières années de l’arbre",
+          "headers": [
+            "Année halakhique",
+            "Statut"
+          ],
+          "rows": [
+            [
+              "1 à 3",
+              "Orla : interdiction"
+            ],
+            [
+              "4",
+              "Néta Revai : sainteté"
+            ],
+            [
+              "5 et suivantes",
+              "Règles ordinaires applicables"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neta-revai",
+      "hebrew": "נֶטַע רְבָעִי",
+      "french": "Néta Revai (Revai)",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Âge des arbres",
+      "definition": "Sainteté particulière des fruits de la quatrième année halakhique d’un arbre.",
+      "explanation": "Après les trois années d’Orla, les fruits de la quatrième année sont consacrés (Vayikra 19,24). À l’époque du Temple, ils sont consommés à Jérusalem selon les règles applicables, ou leur sainteté est transférée sur de l’argent. Aujourd’hui, le rachat obéit à des règles spécifiques.\n\n**À distinguer du Maasser Chéni :** le Revai concerne les fruits de la quatrième année de l’arbre, et non une dîme du cycle de Chemita.",
+      "example": "Un fruit de quatrième année n’est plus Orla, mais il ne devient pas pour autant un fruit ordinaire.",
+      "sources": [
+        {
+          "name": "Vayikra 19,23–25",
+          "url": "https://www.sefaria.org/Leviticus.19.23-25"
+        },
+        {
+          "name": "Michna Bikourim 2,6",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.6"
+        },
+        {
+          "name": "Michna Maasser Chéni 5",
+          "url": "https://www.sefaria.org/Mishnah_Maaser_Sheni.5"
+        }
+      ],
+      "related": [
+        "orla",
+        "maasser-cheni",
+        "etrog"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ]
+    },
+    {
+      "id": "chemita",
+      "hebrew": "שְׁמִטָּה",
+      "french": "Chemita (Cheviit)",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Cycle agricole",
+      "definition": "Septième année du cycle agricole, pendant laquelle la terre d’Israël est soumise à des règles de repos.",
+      "explanation": "La Torah interdit notamment de semer et de tailler la vigne pendant cette année. Les produits concernés sont soumis à des règles de sainteté, d’accès et de consommation. Les produits de Chemita devenus sans propriétaire sont exempts des prélèvements ordinaires.\n\nBikourim 2,6 compare l’étrog aux arbres pour Cheviit ; cette présentation des avis de la Michna ne suffit pas à trancher toutes les règles pratiques ultérieures.",
+      "example": "Ne pas confondre la septième année du cycle collectif avec la quatrième année propre à un arbre.",
+      "sources": [
+        {
+          "name": "Vayikra 25,1–7",
+          "url": "https://www.sefaria.org/Leviticus.25.1-7"
+        },
+        {
+          "name": "Michna Bikourim 2,6",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.6"
+        }
+      ],
+      "related": [
+        "maasser",
+        "etrog",
+        "neta-revai"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ]
+    },
+    {
+      "id": "maasser-richon",
+      "hebrew": "מַעֲשֵׂר רִאשׁוֹן",
+      "french": "Maasser Richon",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Prélèvements",
+      "definition": "Premier dixième de la récolte, destiné au Lévi.",
+      "explanation": "Après la Térouma Guedola, on sépare le premier Maasser. Le Lévi en prélève à son tour un dixième pour le Cohen : la Téroumat Maasser. Le premier Maasser ne doit pas être confondu avec le Maasser Chéni ou Ani.",
+      "example": "Sur 100 kg restant après Térouma Guedola : 10 kg de Maasser Richon, dont 1 kg de Téroumat Maasser.",
+      "sources": [
+        {
+          "name": "Bamidbar 18,21–28",
+          "url": "https://www.sefaria.org/Numbers.18.21-28"
+        },
+        {
+          "name": "Michna Bikourim 2,5",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.5"
+        }
+      ],
+      "related": [
+        "terouma",
+        "maasser",
+        "teroumat-maasser"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-5",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-3",
+          "passage": "p1"
+        }
+      ],
+      "visualAids": [
+        {
+          "type": "image",
+          "src": "assets/visuals/bikourim/teroumat-maasser.svg",
+          "alt": "Sur 100 kg après Térouma Guedola, 10 kg de Maasser Richon, répartis en 9 kg pour le Lévi et 1 kg pour le Cohen.",
+          "caption": "Le dixième du dixième"
+        }
+      ]
+    },
+    {
+      "id": "maasser-cheni",
+      "hebrew": "מַעֲשֵׂר שֵׁנִי",
+      "french": "Maasser Chéni",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Prélèvements",
+      "definition": "Second dixième, consacré à la consommation à Jérusalem selon ses règles.",
+      "explanation": "Il concerne les années 1, 2, 4 et 5 du cycle de Chemita, après les premiers prélèvements. Sa sainteté peut être transférée sur de l’argent selon les règles du rachat. Les années 3 et 6, le Maasser Ani le remplace.\n\nBikourim 2,2 compare notamment ses obligations de lieu et de déclaration à celles des Bikourim.",
+      "example": "Une récolte relevant de l’année 2 est soumise au Maasser Chéni plutôt qu’au Maasser Ani.",
+      "sources": [
+        {
+          "name": "Devarim 14,22–29",
+          "url": "https://www.sefaria.org/Deuteronomy.14.22-29"
+        },
+        {
+          "name": "Michna Bikourim 2,2",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.2"
+        },
+        {
+          "name": "Devarim 26,12–15",
+          "url": "https://www.sefaria.org/Deuteronomy.26.12-15"
+        }
+      ],
+      "related": [
+        "maasser",
+        "maasser-richon",
+        "maasser-ani",
+        "neta-revai"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-2",
+          "passage": "p1"
+        },
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ]
+    },
+    {
+      "id": "maasser-ani",
+      "hebrew": "מַעֲשֵׂר עָנִי",
+      "french": "Maasser Ani",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Prélèvements",
+      "definition": "Dîme destinée aux pauvres, qui remplace le Maasser Chéni les années 3 et 6.",
+      "explanation": "La Torah prévoit une dîme destinée notamment au pauvre, à l’étranger, à l’orphelin et à la veuve. Le choix entre Maasser Ani et Maasser Chéni dépend de l’année halakhique de la récolte. Le Maasser Richon reste distinct.",
+      "example": "Un étrog relevant de l’année 3 pour le Maasser est soumis au Maasser Ani.",
+      "sources": [
+        {
+          "name": "Devarim 14,22–29",
+          "url": "https://www.sefaria.org/Deuteronomy.14.22-29"
+        },
+        {
+          "name": "Devarim 26,12",
+          "url": "https://www.sefaria.org/Deuteronomy.26.12"
+        },
+        {
+          "name": "Michna Bikourim 2,6",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.6"
+        }
+      ],
+      "related": [
+        "maasser-cheni",
+        "maasser-richon",
+        "chemita",
+        "etrog"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ]
+    },
+    {
+      "id": "hanata",
+      "hebrew": "חֲנָטָה",
+      "french": "Hanata — formation du fruit",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Calendrier agricole",
+      "definition": "Stade de formation du fruit utilisé comme critère d’année dans les lois des arbres.",
+      "explanation": "Dans l’explication de Bartenoura sur Bikourim 2,6, la Hanata détermine le rattachement du fruit à une année pour les règles étudiées concernant les arbres. Le stade précis peut faire l’objet de définitions halakhiques distinctes ; il ne faut pas l’assimiler automatiquement à la floraison.",
+      "example": "Un fruit ordinaire formé en année 2 et cueilli après le changement d’année peut rester rattaché à l’année 2 pour le Maasser.",
+      "sources": [
+        {
+          "name": "Bartenoura sur Bikourim 2,6",
+          "url": "https://www.sefaria.org/Bartenura_on_Mishnah_Bikkurim.2.6"
+        },
+        {
+          "name": "Michna Bikourim 2,6",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.6"
+        }
+      ],
+      "related": [
+        "lekita",
+        "etrog",
+        "orla"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ]
+    },
+    {
+      "id": "lekita",
+      "hebrew": "לְקִיטָה",
+      "french": "Lekita — cueillette",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Calendrier agricole",
+      "definition": "Moment de la cueillette, critère d’année pour le Maasser des légumes.",
+      "explanation": "Kiddouchin 3a rapproche l’étrog des légumes par son mode de croissance lié aux apports d’eau. Rabban Gamliel retient donc la cueillette pour son Maasser, contrairement à Rabbi Eliézer.",
+      "example": "Un légume cueilli en année 3 relève du Maasser Ani, même s’il a commencé à pousser en année 2.",
+      "sources": [
+        {
+          "name": "Kiddouchin 3a",
+          "url": "https://www.sefaria.org/Kiddushin.3a"
+        },
+        {
+          "name": "Roch Hachana 14a",
+          "url": "https://www.sefaria.org/Rosh_Hashanah.14a"
+        },
+        {
+          "name": "Michna Bikourim 2,6",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.6"
+        }
+      ],
+      "related": [
+        "hanata",
+        "etrog",
+        "maasser-ani"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ]
+    },
+    {
+      "id": "etrog",
+      "hebrew": "אֶתְרוֹג",
+      "french": "Étrog (cédrat)",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Calendrier agricole",
+      "definition": "Fruit d’arbre dont le Maasser suit, selon Rabban Gamliel, le critère de cueillette des légumes.",
+      "explanation": "### Pourquoi cette exception ?\n\nKiddouchin 3a rapproche l’étrog des légumes parce qu’ils poussent grâce à des apports d’eau de diverses origines. Roch Hachana 14a rattache les productions à leur cycle agricole en distinguant les eaux de l’année précédente et de l’année suivante (Rabbi Yossi Haglili), ou les pluies principalement et toutes sortes d’eaux (Rabbi Akiva).\n\nLa Michna maintient le critère de l’arbre pour Orla, Revai et Cheviit. Rabbi Eliézer le maintient aussi pour le Maasser. Ce sont des catégories halakhiques, pas une mesure de l’eau reçue par chaque fruit.",
+      "example": "Formé en année 2 et cueilli en année 3 après les limites applicables : Maasser Ani selon Rabban Gamliel, Maasser Chéni selon Rabbi Eliézer.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 2,6",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.6"
+        },
+        {
+          "name": "Kiddouchin 3a",
+          "url": "https://www.sefaria.org/Kiddushin.3a"
+        },
+        {
+          "name": "Roch Hachana 14a",
+          "url": "https://www.sefaria.org/Rosh_Hashanah.14a"
+        }
+      ],
+      "related": [
+        "hanata",
+        "lekita",
+        "orla",
+        "neta-revai",
+        "chemita",
+        "maasser-cheni",
+        "maasser-ani"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-6",
+          "passage": "p1"
+        }
+      ],
+      "visualAids": [
+        {
+          "type": "image",
+          "src": "assets/visuals/bikourim/etrog.svg",
+          "alt": "Étrog formé en sixième année et cueilli en septième : deux critères selon Rabban Gamliel dans la Michna.",
+          "caption": "Formation ou cueillette selon la loi étudiée"
+        }
+      ]
+    },
+    {
+      "id": "moukaf",
+      "hebrew": "מֻקָּף",
+      "french": "Moukaf — proximité du prélèvement",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Prélèvements",
+      "definition": "Exigence de proximité entre le prélèvement et les produits qu’il vient acquitter, dans les cas où elle s’applique.",
+      "explanation": "Bikourim 2,5 distingue la Téroumat Maasser de la Térouma ordinaire : la première peut être prélevée sans proximité. La dispense ne supprime pas les autres conditions du prélèvement.",
+      "example": "Deux lots de Maasser Richon de même espèce et de même année, dans des régions différentes, peuvent être acquittés par un prélèvement de Téroumat Maasser sur l’un d’eux, sous réserve des autres conditions.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 2,5",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.5"
+        },
+        {
+          "name": "Bamidbar 18,21–28",
+          "url": "https://www.sefaria.org/Numbers.18.21-28"
+        },
+        {
+          "name": "Yerouchalmi Téroumot 2,1",
+          "url": "https://www.sefaria.org/Jerusalem_Talmud_Terumot.2.1"
+        }
+      ],
+      "related": [
+        "terouma",
+        "teroumat-maasser"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-5",
+          "passage": "p1"
+        }
+      ]
+    },
+    {
+      "id": "biour",
+      "hebrew": "בִּעוּר",
+      "french": "Biour — élimination des prélèvements",
+      "domains": [
+        "agriculture"
+      ],
+      "category": "Prélèvements",
+      "definition": "Obligation de régler le sort des prélèvements restant en sa possession à l’échéance prévue.",
+      "explanation": "Le Biour implique de remettre les dons à leurs destinataires ou de traiter les produits consacrés restants selon leur statut. Il ne signifie donc pas que tous les prélèvements doivent être détruits. Bikourim 2,2 rapporte un désaccord sur cette obligation.",
+      "example": "À l’échéance, on ne conserve pas indéfiniment chez soi les dons dus à leurs destinataires.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 2,2",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.2"
+        },
+        {
+          "name": "Devarim 26,12–15",
+          "url": "https://www.sefaria.org/Deuteronomy.26.12-15"
+        }
+      ],
+      "related": [
+        "maasser",
+        "bikourim"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-2",
+          "passage": "p2"
+        }
+      ]
+    },
+    {
+      "id": "tenoufa",
+      "hebrew": "תְּנוּפָה",
+      "french": "Tenoufa — balancement rituel",
+      "domains": [
+        "sacrifices"
+      ],
+      "category": "Rites du Temple",
+      "definition": "Geste rituel de présentation et de balancement d’une offrande.",
+      "explanation": "Bikourim 2,4 énumère la Tenoufa parmi les quatre rites associés aux prémices, avec le sacrifice, le chant et la nuit passée sur place. Le détail des gestes dépend de l’offrande concernée.",
+      "example": "Le panier de Bikourim fait l’objet d’une présentation rituelle.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 2,4",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.4"
+        }
+      ],
+      "related": [
+        "bikourim",
+        "lina"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-4",
+          "passage": "p2"
+        }
+      ]
+    },
+    {
+      "id": "lina",
+      "hebrew": "לִינָה",
+      "french": "Lina — nuit passée sur place",
+      "domains": [
+        "sacrifices"
+      ],
+      "category": "Rites du Temple",
+      "definition": "Obligation de passer la nuit sur place après l’accomplissement de certains rites au Temple.",
+      "explanation": "Bikourim 2,4 compte la Lina parmi les obligations associées à l’apport des prémices. Elle concerne le séjour à Jérusalem, et non une nuit passée dans le sanctuaire lui-même.",
+      "example": "L’apporteur ne repart pas immédiatement chez lui après l’accomplissement du rite.",
+      "sources": [
+        {
+          "name": "Michna Bikourim 2,4",
+          "url": "https://www.sefaria.org/Mishnah_Bikkurim.2.4"
+        },
+        {
+          "name": "Bartenoura sur Bikourim 2,4",
+          "url": "https://www.sefaria.org/Bartenura_on_Mishnah_Bikkurim.2.4"
+        }
+      ],
+      "related": [
+        "bikourim",
+        "tenoufa"
+      ],
+      "corpora": [
+        "Michna",
+        "Bikourim"
+      ],
+      "references": [
+        {
+          "course": "bikourim2",
+          "unit": "bikourim-2-4",
+          "passage": "p2"
+        }
+      ]
     }
   ]
 }
