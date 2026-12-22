@@ -534,13 +534,141 @@
           "feedback": "**כֶּתֶר הַתּוֹרָה — la couronne de la Torah.**"
         }
       ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-5",
+      "name": "Halakha 5 — ה — Le sommeil pendant la journée",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le principe",
+          "text": "רָאוּי לוֹ לָאָדָם לְהִמָּנַע מִשֵּׁנָה בַּיּוֹם, מִשּׁוּם בִּטּוּל תּוֹרָה.",
+          "translation": [
+            "Il convient à l’homme de s’abstenir de dormir pendant la journée, en raison de la négligence de l’étude de la Torah."
+          ],
+          "explanation": "**רָאוּי — il convient :** recommandation, non interdiction absolue. **בִּטּוּל תּוֹרָה — Bitoul Torah :** négligence de l’étude lorsqu’on pourrait s’y consacrer.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Étudier plus longtemps",
+          "text": "אוּלָם אִם עַל־יְדֵי שֶׁיִּישַׁן מְעַט בַּיּוֹם יוּכַל לִלְמֹד בַּלַּיְלָה עַד שָׁעָה מְאֻחֶרֶת יוֹתֵר,",
+          "translation": [
+            "Cependant, si en dormant un peu pendant la journée, il pourra étudier pendant la nuit jusqu’à une heure plus tardive,"
+          ],
+          "explanation": "Le repos peut servir l’étude en permettant de la prolonger. Exemple fictif : une courte sieste permet de reprendre une étude du soir que la fatigue aurait interrompue. Le texte ne prescrit aucune durée.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Étudier avec davantage de profondeur",
+          "text": "אוֹ שֶׁיּוּכַל לִלְמֹד יוֹתֵר בְּרִכּוּז וּבְעִיּוּן, מֻתָּר לִישַׁן בַּיּוֹם.",
+          "translation": [
+            "Ou s’il pourra étudier avec davantage de concentration et d’approfondissement, il est permis de dormir pendant la journée."
+          ],
+          "explanation": "### Quantité et qualité\n\n- **רִכּוּז :** concentration.\n- **עִיּוּן :** étude approfondie, analyse.\n\nLa qualité de l’étude constitue elle aussi un motif de permission, même sans prolonger sa durée.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La mesure",
+          "text": "אַךְ  לֹא יַרְבֶּה בְּשֵׁנָה.",
+          "translation": [
+            "Cependant, il ne devra pas dormir excessivement."
+          ],
+          "explanation": "Le texte ne fixe aucune durée précise. Il ne faut pas confondre cette recommandation avec une invitation à négliger ses besoins physiologiques de sommeil.",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le Chabbat",
+          "text": "וְכֵן בְּשַׁבָּת מֻתָּר לִישַׁן בַּיּוֹם. [ילקו\"י הלכות השכמת הבוקר, מהדורת תשס\"ד, עמוד עב].",
+          "translation": [
+            "De même, le Chabbat, il est permis de dormir pendant la journée. [Yalkout Yossef, lois du lever matinal, édition 5764, page 72.]"
+          ],
+          "explanation": "La permission du Chabbat est énoncée séparément, sans condition explicite d’amélioration de l’étude. On peut la rapprocher de l’Oneg Chabbat, sans que ce motif soit explicitement donné ici.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "**Principe :** il convient d’éviter le sommeil diurne en raison du Bitoul Torah.",
+        "**Permission :** si un peu de repos permet d’étudier plus tard ou avec davantage de concentration et de profondeur.",
+        "**Mesure :** ne pas dormir excessivement.",
+        "**Chabbat :** le sommeil diurne est permis."
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Les situations distinguées dans la halakha",
+          "headers": [
+            "Situation",
+            "Règle énoncée"
+          ],
+          "rows": [
+            [
+              "En semaine, sans bénéfice pour l’étude",
+              "Il convient de s’abstenir"
+            ],
+            [
+              "Étude nocturne prolongée grâce au repos",
+              "Permis, sans excès"
+            ],
+            [
+              "Meilleure concentration et approfondissement",
+              "Permis, sans excès"
+            ],
+            [
+              "Chabbat",
+              "Permis"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Le sommeil diurne est-il absolument interdit ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 1,
+          "feedback": "**רָאוּי** exprime une recommandation."
+        },
+        {
+          "id": "q2",
+          "prompt": "Une meilleure concentration suffit-elle comme motif de permission ?",
+          "options": [
+            "Oui",
+            "Non, il faut nécessairement étudier plus longtemps"
+          ],
+          "correct": 0,
+          "feedback": "Le texte mentionne aussi la qualité de l’étude."
+        },
+        {
+          "id": "q3",
+          "prompt": "Le sommeil diurne est-il permis le Chabbat ?",
+          "options": [
+            "Non",
+            "Oui"
+          ],
+          "correct": 1,
+          "feedback": "Le Rav énonce cette permission séparément."
+        }
+      ]
     }
   ],
   "chapterSummary": [
     "**Halakha 1 — גְּבוּרָה (Guevoura) :** travailler la maîtrise de soi.",
     "**Halakha 2 — זְרִיזוּת (Zerizout) :** cultiver l’anticipation.",
     "**Halakha 3 — הֲכָנָה (préparation) :** anticiper son lever pour prier dans de bonnes conditions.",
-    "**Halakha 4 — Sommeil et Torah :** préserver le repos nécessaire et donner une place à l’étude nocturne."
+    "**Halakha 4 — Sommeil et Torah :** préserver le repos nécessaire et donner une place à l’étude nocturne.",
+    "**Halakha 5 — Sommeil diurne :** distinguer le repos qui favorise l’étude et le sommeil excessif ; permission du Chabbat."
   ],
   "sources": [
     {
