@@ -661,6 +661,244 @@
           "feedback": "Le Rav énonce cette permission séparément."
         }
       ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-6",
+      "name": "Halakha 6 — ו — Étude du jour et de la nuit",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Première opinion",
+          "text": "יֵשׁ אוֹמְרִים שֶׁרָאוּי לוֹ לָאָדָם לִישַׁן בַּחֲצִי הָרִאשׁוֹן שֶׁל הַלַּיְלָה, וְיַעֲסֹק בַּתּוֹרָה בַּחֲצִי הַשֵּׁנִי שֶׁל הַלַּיְלָה,",
+          "translation": [
+            "Certains disent qu’il convient à l’homme de dormir pendant la première moitié de la nuit et de se consacrer à la Torah pendant la seconde moitié de la nuit."
+          ],
+          "explanation": "**יֵשׁ אוֹמְרִים — certains disent :** introduction d’un avis, non d’une obligation universelle.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Les deux bienfaits",
+          "text": "וְיֵשׁ בָּזֶה תּוֹעֶלֶת לָאָדָם הֵן מִצַּד בְּרִיאוּת גּוּפוֹ, וְהֵן מִצַּד הָרוּחָנִיּוּת בְּתִקּוּן הַנֶּפֶשׁ.",
+          "translation": [
+            "Cela présente un bienfait pour l’homme, tant du point de vue de la santé de son corps que du point de vue spirituel, dans le perfectionnement de son âme."
+          ],
+          "explanation": "**תִּקּוּן הַנֶּפֶשׁ :** perfectionnement de l’âme. Les bienfaits corporels sont rapportés selon cet avis traditionnel, non comme une prescription médicale actuelle.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Autre conception du sommeil",
+          "text": "אוּלָם בַּתַּלְמוּד שֶׁלָּנוּ וּבְדִבְרֵי הָרַמְבַּ\"ם מְבֹאָר, שֶׁהַשֵּׁנָה בְּסוֹף הַלַּיְלָה, בִּזְמַן עַמּוּד הַשַּׁחַר, מוֹעִילָה לִבְרִיאוּת הַגּוּף.",
+          "translation": [
+            "Cependant, dans notre Talmud et dans les paroles du Rambam, il est expliqué que le sommeil à la fin de la nuit, au moment de l’aube, est bénéfique pour la santé du corps."
+          ],
+          "explanation": "Notre Talmud désigne le Talmud de Babylone. Le Rav rapporte une autre conception traditionnelle du sommeil.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Organisation autorisée",
+          "text": "וְלָכֵן, אִם רָצָה לִלְמֹד בִּתְחִלַּת הַלַּיְלָה, וְלִישַׁן בַּחֲצִי הַשֵּׁנִי שֶׁל הַלַּיְלָה, יָכוֹל לַעֲשׂוֹת כֵּן.",
+          "translation": [
+            "Par conséquent, s’il souhaite étudier au début de la nuit et dormir pendant la seconde moitié de la nuit, il peut agir ainsi."
+          ],
+          "explanation": "**Permission explicite :** il n’est pas obligatoire de se réveiller au milieu de la nuit pour étudier. Préserver le sommeil nécessaire.",
+          "rashi": [],
+          "visualAid": {
+            "type": "table",
+            "caption": "Les deux organisations de la nuit",
+            "headers": [
+              "Avis",
+              "Première moitié",
+              "Seconde moitié"
+            ],
+            "rows": [
+              [
+                "Premier avis",
+                "Sommeil",
+                "Étude"
+              ],
+              [
+                "Autre organisation permise",
+                "Étude",
+                "Sommeil"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p5",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La transition du soir",
+          "text": "וְאִם אֶפְשָׁר, טוֹב שֶׁיִּלְמַד סָמוּךְ  לִשְׁקִיעַת הַחַמָּה עַד אַחַר צֵאת הַכּוֹכָבִים,",
+          "translation": [
+            "Et si cela est possible, il est bon qu’il étudie à l’approche du coucher du soleil jusqu’après la sortie des étoiles,"
+          ],
+          "explanation": "**שְׁקִיעַת הַחַמָּה :** coucher du soleil. **צֵאת הַכּוֹכָבִים :** sortie des étoiles. La recommandation consiste à traverser cette transition en étudiant.",
+          "rashi": []
+        },
+        {
+          "id": "p6",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La transition du matin",
+          "text": "וּבַבֹּקֶר סָמוּךְ  לַעֲלוֹת הַשַּׁחַר עַד אַחַר עֲלוֹת הַשַּׁחַר,",
+          "translation": [
+            "Et le matin, à l’approche de l’aube jusqu’après l’apparition de l’aube,"
+          ],
+          "explanation": "**עֲלוֹת הַשַּׁחַר :** apparition de l’aube, distincte du lever du soleil (הָנֵץ הַחַמָּה). Aucun horaire chiffré n’est fixé ici.",
+          "rashi": [],
+          "visualAid": {
+            "type": "table",
+            "caption": "Relier le jour et la nuit par l’étude",
+            "headers": [
+              "Moment",
+              "Début de l’étude",
+              "Fin de l’étude"
+            ],
+            "rows": [
+              [
+                "Soir",
+                "Près du coucher du soleil",
+                "Après la sortie des étoiles"
+              ],
+              [
+                "Matin",
+                "Près de l’aube, avant celle-ci",
+                "Après l’apparition de l’aube"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p7",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le fondement biblique",
+          "text": "כְּדֵי לְחַבֵּר הַיּוֹם וְהַלַּיְלָה בְּלִמּוּד הַתּוֹרָה, וּלְקַיֵּם \"וְהָגִיתָ  בּוֹ יוֹמָם וָלַיְלָה\".",
+          "translation": [
+            "Afin de relier le jour et la nuit par l’étude de la Torah et d’accomplir : « Tu le méditeras jour et nuit. »"
+          ],
+          "explanation": "Référence : Josué 1,8. Étudier pendant les transitions constitue une manière particulière de mettre ce verset en pratique.",
+          "rashi": []
+        },
+        {
+          "id": "p8",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La pratique de beaucoup",
+          "text": "וּמִכָּל־מָקוֹם רַבִּים אֵינָם נוֹהֲגִים כֵּן, וְאֵינָם מְחַבְּרִים יוֹם לְלַיְלָה כַּנִּזְכַּר, שֶׁסָּמְכוּ עַל הַגְּמָרָא שֶׁלָּנוּ הַחוֹלֶקֶת בָּזֶה עַל הַיְרוּשַׁלְמִי,",
+          "translation": [
+            "Néanmoins, nombreux sont ceux qui n’agissent pas ainsi et ne relient pas le jour à la nuit comme précédemment mentionné, car ils se sont appuyés sur notre Guemara, qui diverge sur ce point du Talmud de Jérusalem,"
+          ],
+          "explanation": "Le Rav reconnaît une pratique différente fondée sur le Talmud de Babylone. La continuité aux transitions n’est donc pas imposée ici.",
+          "rashi": []
+        },
+        {
+          "id": "p9",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La condition fondamentale",
+          "text": "וּבִלְבַד שֶׁיַּעֲסֹק בַּתּוֹרָה בַּיּוֹם וּבַלַּיְלָה. [ילקו\"י שם עמוד עה]",
+          "translation": [
+            "À condition qu’il se consacre à la Torah pendant le jour et pendant la nuit. [Yalkout Yossef, ibid., page 75.]"
+          ],
+          "explanation": "**וּבִלְבַד — à condition que :** l’étude diurne et nocturne demeure la condition énoncée. Exemple : étudier après la prière du matin et après le dîner.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "**Organisation :** étudier en début de nuit et dormir ensuite est permis.",
+        "**Recommandation :** si possible, relier les transitions du soir et du matin par l’étude.",
+        "**Condition :** étudier la Torah le jour et la nuit, même sans relier les transitions."
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Les deux organisations de la nuit",
+          "headers": [
+            "Avis",
+            "Première moitié",
+            "Seconde moitié"
+          ],
+          "rows": [
+            [
+              "Premier avis",
+              "Sommeil",
+              "Étude"
+            ],
+            [
+              "Autre organisation permise",
+              "Étude",
+              "Sommeil"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Relier le jour et la nuit par l’étude",
+          "headers": [
+            "Moment",
+            "Début de l’étude",
+            "Fin de l’étude"
+          ],
+          "rows": [
+            [
+              "Soir",
+              "Près du coucher du soleil",
+              "Après la sortie des étoiles"
+            ],
+            [
+              "Matin",
+              "Près de l’aube, avant celle-ci",
+              "Après l’apparition de l’aube"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Peut-on étudier au début de la nuit ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 0,
+          "feedback": "Le Rav autorise explicitement cette organisation."
+        },
+        {
+          "id": "q2",
+          "prompt": "L’aube est-elle identique au lever du soleil ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 1,
+          "feedback": "L’aube précède le lever du soleil."
+        },
+        {
+          "id": "q3",
+          "prompt": "Faut-il obligatoirement relier les transitions par l’étude ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 1,
+          "feedback": "C’est une recommandation si possible."
+        },
+        {
+          "id": "q4",
+          "prompt": "Quelle condition demeure ?",
+          "options": [
+            "Étudier seulement la nuit",
+            "Étudier le jour et la nuit"
+          ],
+          "correct": 1,
+          "feedback": "Le texte exige l’étude diurne et nocturne."
+        }
+      ]
     }
   ],
   "chapterSummary": [
@@ -668,7 +906,8 @@
     "**Halakha 2 — זְרִיזוּת (Zerizout) :** cultiver l’anticipation.",
     "**Halakha 3 — הֲכָנָה (préparation) :** anticiper son lever pour prier dans de bonnes conditions.",
     "**Halakha 4 — Sommeil et Torah :** préserver le repos nécessaire et donner une place à l’étude nocturne.",
-    "**Halakha 5 — Sommeil diurne :** distinguer le repos qui favorise l’étude et le sommeil excessif ; permission du Chabbat."
+    "**Halakha 5 — Sommeil diurne :** distinguer le repos qui favorise l’étude et le sommeil excessif ; permission du Chabbat.",
+    "**Halakha 6 — Jour et nuit :** étudier aux deux périodes ; relier leurs transitions si possible."
   ],
   "sources": [
     {
