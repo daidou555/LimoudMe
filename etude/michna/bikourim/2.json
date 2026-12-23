@@ -847,7 +847,7 @@
           "translation": [
             "Le sang de ceux qui marchent sur deux jambes [les êtres humains] est semblable au sang d’un animal domestique (behema) pour rendre les graines aptes à recevoir l’impureté ; et [il est semblable] au sang du chérets, pour lequel on n’encourt pas de sanction [au titre de l’interdiction du sang, selon Bartenoura]."
           ],
-          "explanation": "",
+          "explanation": "La Michna compare le **sang humain** à deux catégories différentes selon la loi considérée : le sang du bétail pour l’aptitude des aliments à recevoir l’impureté, et le sang du chérets pour l’absence de sanction au titre de l’interdiction du sang. Bartenoura explicite la seconde comparaison, sous-entendue dans le texte.",
           "rashi": [
             {
               "text": "דַּם מְהַלְּכֵי שְׁתַּיִם. הַיְנוּ דַּם הָאָדָם, כְּמוֹ דַּם חֲלָלִין:",
@@ -857,12 +857,12 @@
             {
               "text": "לְהֶכְשֵׁר. לְהַכְשִׁיר אֶת הַזְּרָעִים לְקַבֵּל טֻמְאָה כְּמוֹ דַם בְּהֵמָה דִּכְתִיב בֵּיהּ (דברים יב) עַל הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם:",
               "translation": "Pour rendre apte. Pour rendre les graines aptes à recevoir l’impureté, comme le sang d’un animal domestique dont il est écrit (Deutéronome 12) : « Tu le verseras sur la terre comme de l’eau. »",
-              "explanation": "Le hechcher **ne signifie pas que les graines deviennent automatiquement impures**. Il signifie qu’elles sont désormais **susceptibles de recevoir une impureté** si les autres conditions sont réunies.\n\nLe sang est rapproché de l’eau par le verset pour expliquer cette aptitude."
+              "explanation": "Le hechcher **ne signifie pas que les graines deviennent automatiquement impures**. Il signifie qu’elles sont désormais **susceptibles de recevoir une impureté** si les autres conditions sont réunies.\n\nLe sang est rapproché de l’eau par le verset pour expliquer cette aptitude.\n\n### Trois étapes à distinguer\n\n1. Des graines détachées du sol qui n’ont pas encore subi de Hechcher.\n2. Le contact avec un liquide reconnu, dans les conditions halakhiques requises, les rend aptes à recevoir l’impureté.\n3. Un contact avec une source d’impureté, dans les conditions requises, peut alors les rendre effectivement impures.\n\nLe verset de Devarim 12,16 rapproche le sang du bétail de l’eau. La Michna étend cette comparaison au sang humain concerné, notamment le sang des personnes tuées cité par Bartenoura. Cela ne signifie pas que tout sang, sans distinction, possède cette propriété."
             },
             {
               "text": "וְדַם הַשֶּׁרֶץ. כְּלוֹמַר וְשָׁוֶה דַּם מְהַלְּכֵי שְׁתַּיִם לְדַם הַשֶּׁרֶץ, שֶׁאֵין חַיָּבִין עָלָיו מִשּׁוּם דָּם. וְדַוְקָא כְּשֶׁהִתְרוּ בוֹ מִשּׁוּם דָּם אֵין חַיָּבִין עַל דַּם הַשֶּׁרֶץ, אֲבָל אִם הִתְרוּ בוֹ מִשּׁוּם שֶׁרֶץ לוֹקֶה, שֶׁדַּם הַשֶּׁרֶץ כִּבְשָׂרוֹ הוּא:",
               "translation": "Et le sang du chérets. C’est-à-dire que le sang de ceux qui marchent sur deux [jambes] ressemble au sang du chérets, pour lequel on n’est pas passible de sanction au titre du sang. C’est précisément lorsqu’on a adressé un avertissement au titre du sang qu’on n’est pas passible de sanction pour le sang du chérets ; mais si on l’a averti au titre du chérets, il est passible de coups, car le sang du chérets est comme sa chair.",
-              "explanation": "Bartenoura distingue **deux fondements juridiques** possibles de la sanction. L’absence de responsabilité au titre de l’interdiction du sang ne signifie pas que la consommation est permise sous tous les rapports.\n\nPour le chérets, le sang est assimilé à sa chair et peut donc relever de l’**interdiction propre au chérets**."
+              "explanation": "Bartenoura distingue **deux fondements juridiques** possibles de la sanction. L’absence de responsabilité au titre de l’interdiction du sang ne signifie pas que la consommation est permise sous tous les rapports.\n\nPour le chérets, le sang est assimilé à sa chair et peut donc relever de l’**interdiction propre au chérets**.\n\n### L’avertissement préalable — הַתְרָאָה\n\nDans le cadre judiciaire décrit par Bartenoura, la nature de l’avertissement préalable importe. Si l’avertissement concerne uniquement l’interdiction du sang, la sanction décrite ne s’applique pas au sang du chérets. Si l’avertissement concerne l’interdiction du chérets, la flagellation est applicable lorsque les conditions judiciaires sont réunies, car son sang est assimilé à sa chair. L’absence de sanction au titre du sang ne constitue donc pas une permission de consommation."
             }
           ],
           "visualAid": {
@@ -874,8 +874,10 @@
         }
       ],
       "summary": [
-        "Le sang humain peut rendre les graines aptes à recevoir l’impureté.",
-        "Pour le chérets, distinguer sanction au titre du sang et au titre du chérets."
+        "### Deux comparaisons, deux domaines\n\nLe sang humain concerné est comparable au sang du bétail pour le Hechcher, et au sang du chérets pour l’absence de sanction au titre de l’interdiction du sang.",
+        "### Hechcher — הֶכְשֵׁר לְקַבֵּל טֻמְאָה\n\nLe contact avec un liquide reconnu, dans les conditions requises, rend un aliment apte à recevoir l’impureté. Il ne le rend pas automatiquement impur. Le schéma du passage illustre ces étapes.",
+        "### Les sept liquides — שִׁבְעָה מַשְׁקִין\n\nLa Michna Makhchirin 6,4 énumère la rosée, l’eau, le vin, l’huile, le sang, le lait et le miel d’abeilles.\n\nLe moyen mnémotechnique **יַ״ד שָׁחַ״ט דָּ״ם** correspond à יַיִן (vin), דְּבַשׁ (miel d’abeilles), שֶׁמֶן (huile), חָלָב (lait), טַל (rosée), דָּם (sang), מַיִם (eau). Les catégories et leurs conditions sont définies par la Halakha.",
+        "### La nature de l’interdiction\n\nLe sang du chérets est assimilé à sa chair pour l’interdiction de consommer le chérets. Bartenoura distingue donc l’avertissement au titre du sang de celui au titre du chérets. Il ne s’agit pas d’une permission de consommer ce sang."
       ],
       "quiz": [
         {
@@ -899,6 +901,85 @@
           ],
           "correct": 0,
           "feedback": "Son sang est considéré comme sa chair pour cette interdiction."
+        },
+        {
+          "id": "q3",
+          "prompt": "Le Hechcher rend-il automatiquement un aliment impur ?",
+          "options": [
+            "Oui",
+            "Non, il le rend apte à recevoir l’impureté"
+          ],
+          "correct": 1,
+          "feedback": "Le Hechcher et la transmission effective de l’impureté sont deux étapes distinctes."
+        },
+        {
+          "id": "q4",
+          "prompt": "Quel liquide ne figure pas parmi les sept liquides de Makhchirin 6,4 ?",
+          "options": [
+            "Le lait",
+            "La rosée",
+            "Le jus d’orange"
+          ],
+          "correct": 2,
+          "feedback": "Les sept liquides sont le vin, le miel d’abeilles, l’huile, le lait, la rosée, le sang et l’eau."
+        }
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Les deux comparaisons du sang humain",
+          "headers": [
+            "Comparaison",
+            "Point commun"
+          ],
+          "rows": [
+            [
+              "Sang du bétail",
+              "Aptitude à recevoir l’impureté"
+            ],
+            [
+              "Sang du chérets",
+              "Absence de sanction au titre du sang"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Les sept liquides",
+          "headers": [
+            "Hébreu",
+            "Français"
+          ],
+          "rows": [
+            [
+              "יַיִן",
+              "Vin"
+            ],
+            [
+              "דְּבַשׁ דְּבוֹרִים",
+              "Miel d’abeilles"
+            ],
+            [
+              "שֶׁמֶן",
+              "Huile"
+            ],
+            [
+              "חָלָב",
+              "Lait"
+            ],
+            [
+              "טַל",
+              "Rosée"
+            ],
+            [
+              "דָּם",
+              "Sang"
+            ],
+            [
+              "מַיִם",
+              "Eau"
+            ]
+          ]
         }
       ]
     },
@@ -1318,6 +1399,14 @@
     {
       "name": "Roch Hachana 14a — eaux de pluie et irrigation",
       "url": "https://www.sefaria.org/Rosh_Hashanah.14a"
+    },
+    {
+      "name": "Devarim 12,16 — sang comparé à l’eau",
+      "url": "https://www.sefaria.org/Deuteronomy.12.16"
+    },
+    {
+      "name": "Michna Makhchirin 6,4 — sept liquides",
+      "url": "https://www.sefaria.org/Mishnah_Makhshirin.6.4"
     }
   ],
   "commentaryExplanationLabel": "Explication approfondie"
