@@ -899,6 +899,377 @@
           "feedback": "Le texte exige l’étude diurne et nocturne."
         }
       ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-7",
+      "name": "Halakha 7 — ז — Étude nocturne et horaires de prière",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le risque de manquer les horaires",
+          "text": "הַלּוֹמֵד תּוֹרָה בַּלַּיְלָה עַד שָׁעָה מְאֻחֶרֶת, וְעַל־יְדֵי כָּךְ  קַיָּם סָפֵק אִם יוּכַל לָקוּם לְהִתְפַּלֵּל קֹדֶם שֶׁיַּעֲבֹר זְמַן קְרִיאַת שְׁמַע וּתְפִלָּה,",
+          "translation": [
+            "Celui qui étudie la Torah la nuit jusqu’à une heure tardive et qui, de ce fait, doute de pouvoir se lever pour prier avant que ne soient dépassés les temps prescrits du Chema et de la prière,"
+          ],
+          "explanation": "**סָפֵק — doute :** le risque lui-même doit être pris en compte.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Interrompre son étude",
+          "text": "יֵשׁ לוֹ לְהַפְסִיק מִלִּמּוּדוֹ, וִיסַדֵּר זְמַן לִמּוּדוֹ בְּאוֹפַן שֶׁלֹּא יְאַחֵר זְמַן קְרִיאַת שְׁמַע וּתְפִלָּה.",
+          "translation": [
+            "Doit interrompre son étude et organiser son temps d’étude de manière à ne pas dépasser les temps prescrits du Chema et de la prière."
+          ],
+          "explanation": "L’étude nocturne ne doit pas conduire à manquer ces échéances distinctes.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Renoncer uniquement au lever du soleil",
+          "text": "אֲבָל אִם רוֹצֶה לְהִתְאַחֵר מִלִּישֹׁן וְלַעֲסֹק בְּלִמּוּד הַתּוֹרָה, וְעֵקֶב כָּךְ  יְבַטֵּל רַק תְּפִלָּה בְּהָנֵץ הַחַמָּה, רַשַּׁאי לִנְהֹג כֵּן,",
+          "translation": [
+            "Mais s’il souhaite retarder son coucher et se consacrer à l’étude de la Torah, et que de ce fait il renoncera uniquement à la prière au lever du soleil, il est autorisé à agir ainsi,"
+          ],
+          "explanation": "**Vatikin :** pratique consistant à commencer la Amida au lever du soleil, après le Chema et ses bénédictions (Berakhot 9b).",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Les conditions de la permission",
+          "text": "כֹּל שֶׁהַדָּבָר גּוֹרֵם לוֹ לְחִזּוּק הַהַתְמָדָה בְּלִמּוּד הַתּוֹרָה, וּבִלְבַד שֶׁלֹּא יִתְאַחֵר מִזְּמַן קְרִיאַת שְׁמַע וּתְפִלָּה.",
+          "translation": [
+            "Pour autant que cela contribue à renforcer son assiduité dans l’étude de la Torah, et à condition qu’il ne dépasse pas les temps prescrits du Chema et de la prière."
+          ],
+          "explanation": "**הַתְמָדָה — assiduité.** La permission concerne le renoncement à un horaire idéal, sous les conditions énoncées.",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Deux calculs du Chema",
+          "text": "וְאִם עַל־יְדֵי שֶׁיִּלְמַד עַד שְׁעַת לַיְלָה מְאֻחֶרֶת יִצְטָרֵךְ  לָקוּם מְאֻחָר, בְּאוֹפַן שֶׁיְּבַטֵּל זְמַן קְרִיאַת שְׁמַע לְפִי זְמַן הַ\"מָּגֵן אַבְרָהָם\", וְיִצְטָרֵךְ  לִסְמֹךְ  עַל זְמַן קְרִיאַת שְׁמַע שֶׁל הַגְּרָ\"א,",
+          "translation": [
+            "Et si, parce qu’il étudie jusqu’à une heure tardive de la nuit, il doit se lever tard, de telle sorte qu’il dépassera le temps du Chema selon le Maguen Avraham et devra s’appuyer sur le temps du Chema selon le Gaon de Vilna,"
+          ],
+          "explanation": "### Heures proportionnelles\n\nLa Michna Berakhot 1,2 situe la limite à trois heures. Une heure proportionnelle représente un douzième de la journée retenue pour le calcul. Les conventions précises de l’aube et de la nuit varient selon les calendriers.",
+          "rashi": [],
+          "visualAid": {
+            "type": "table",
+            "caption": "Calcul des heures proportionnelles",
+            "headers": [
+              "",
+              "Maguen Avraham",
+              "Gaon de Vilna"
+            ],
+            "rows": [
+              [
+                "Début",
+                "Aube",
+                "Lever du soleil"
+              ],
+              [
+                "Fin",
+                "Sortie des étoiles",
+                "Coucher du soleil"
+              ],
+              [
+                "Chema",
+                "3 heures proportionnelles",
+                "3 heures proportionnelles"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p6",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le fondement de la permission",
+          "text": "הַמֵּקֵל בָּזֶה לְצֹרֶךְ  לִמּוּד תּוֹרָה יֵשׁ לוֹ עַל מַה־לִּסְמֹךְ. [וְאֵין לָחוּשׁ בָּזֶה לְחִלּוּל ה'].",
+          "translation": [
+            "Celui qui adopte ici l’opinion plus souple pour les besoins de l’étude de la Torah dispose d’un fondement sur lequel s’appuyer. [Et il n’y a pas lieu de craindre en cela une profanation du Nom divin.]"
+          ],
+          "explanation": "**חִלּוּל הַשֵּׁם :** profanation du Nom divin. Le Rav écarte cette crainte dans le cas précis décrit.",
+          "rashi": []
+        },
+        {
+          "id": "p7",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "L’idéal de la prière matinale",
+          "text": "וְאָמְנָם, מִי שֶׁאֵינוֹ טָרוּד בְּלִמּוּד הַתּוֹרָה, מִצְוָה מִן הַמֻּבְחָר לְהִשְׁתַּדֵּל מְאֹד לְהִתְפַּלֵּל בְּהָנֵץ הַחַמָּה בְּכָל־יוֹם, שֶׁיֵּשׁ לָזֶה חֲשִׁיבוּת גְּדוֹלָה. [ילקו\"י הלכות השכמת הבקר, מהדורת תשס\"ד, עמ' עז].",
+          "translation": [
+            "Toutefois, pour celui qui n’est pas absorbé par l’étude de la Torah, c’est un accomplissement particulièrement excellent de la mitsva que de s’efforcer grandement de prier au lever du soleil chaque jour, car cela revêt une grande importance. [Yalkout Yossef, lois du lever matinal, édition 5764, p. 77.]"
+          ],
+          "explanation": "**מִצְוָה מִן הַמֻּבְחָר :** manière particulièrement excellente d’accomplir une mitsva.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "**Règle :** interrompre l’étude si elle risque de faire manquer les échéances.",
+        "**Permission :** renoncer au lever du soleil pour renforcer l’assiduité, en respectant les délais.",
+        "**Chema :** pour l’étude, il existe un fondement pour suivre le Gaon de Vilna.",
+        "**Idéal :** prier au lever du soleil lorsque possible selon le cas décrit."
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Hiérarchie des situations",
+          "headers": [
+            "Situation",
+            "Statut"
+          ],
+          "rows": [
+            [
+              "Prière au lever du soleil",
+              "Accomplissement excellent"
+            ],
+            [
+              "Prière plus tard pour l’étude",
+              "Permis sous conditions"
+            ],
+            [
+              "Chema selon le Gaon de Vilna",
+              "Fondement reconnu pour l’étude"
+            ],
+            [
+              "Risque de dépasser les délais applicables",
+              "Interrompre l’étude"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Que faire si l’étude risque de faire manquer le Chema ?",
+          "options": [
+            "Continuer",
+            "Interrompre et organiser son temps"
+          ],
+          "correct": 1,
+          "feedback": "Le doute suffit à justifier la précaution."
+        },
+        {
+          "id": "q2",
+          "prompt": "Peut-on renoncer à la prière au lever du soleil pour renforcer l’étude ?",
+          "options": [
+            "Oui, sous conditions",
+            "Jamais"
+          ],
+          "correct": 0,
+          "feedback": "Les échéances doivent être respectées."
+        },
+        {
+          "id": "q3",
+          "prompt": "Quel avis donne habituellement la limite du Chema la plus tardive ?",
+          "options": [
+            "Maguen Avraham",
+            "Gaon de Vilna"
+          ],
+          "correct": 1,
+          "feedback": "Le Rav reconnaît ce fondement pour l’étude."
+        },
+        {
+          "id": "q4",
+          "prompt": "Que signifie Mitsva min Hamouv’har ?",
+          "options": [
+            "Permission exceptionnelle",
+            "Accomplissement particulièrement excellent"
+          ],
+          "correct": 1,
+          "feedback": "Il s’agit d’une manière supérieure d’accomplir la mitsva."
+        }
+      ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-8",
+      "name": "Halakha 8 — ח — Le lever avec empressement",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Se lever pour servir le Créateur",
+          "text": "כַּאֲשֶׁר יִתְעוֹרֵר מִשְּׁנָתוֹ, יָקוּם בִּזְרִיזוּת לַעֲבוֹדַת בּוֹרְאוֹ יִתְבָּרַךְ  וְיִתְעַלֶּה, כִּי לְכָךְ  נִבְרָא הָאָדָם.",
+          "translation": [
+            "Lorsqu’il se réveillera de son sommeil, il se lèvera avec empressement pour servir son Créateur, béni et exalté soit-Il, car c’est dans ce but que l’homme a été créé."
+          ],
+          "explanation": "**זְרִיזוּת :** empressement dans l’accomplissement des mitsvot. Le lever est orienté vers le service du Créateur.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Ne pas se lever brusquement",
+          "text": "אַךְ  יַמְתִּין מְעַט וְלֹא יַעֲמֹד בְּפִתְאוֹמִיּוּת מִיָּד אַחַר הַשֵּׁנָה, כִּי הַדָּבָר מַזִּיק לַבְּרִיאוּת.",
+          "translation": [
+            "Cependant, il attendra un peu et ne se mettra pas brusquement debout immédiatement après le sommeil, car cela nuit à la santé."
+          ],
+          "explanation": "### Empressement sans précipitation\n\nSe mettre debout rapidement peut notamment provoquer des vertiges liés à une baisse de tension. Le texte ne fixe aucune durée précise d’attente.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Même pour une mitsva",
+          "text": "וְאַף אִם הוּא קָם מִיָּד לַעֲבוֹדַת הַבּוֹרֵא וְלַתְּפִלָּה, אוֹ לִשְׁאָר דְּבַר מִצְוָה, גַּם בָּזֶה יִשְׁהֶה מְעַט וְאַחַר־כָּךְ  יָקוּם.",
+          "translation": [
+            "Et même s’il se lève immédiatement pour servir le Créateur et pour la prière, ou pour toute autre mitsva, même dans ce cas il attendra un peu et se lèvera ensuite."
+          ],
+          "explanation": "L’empressement pour une mitsva ne dispense pas de cette précaution.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La position assise",
+          "text": "וְאָמְנָם הַסַּכָּנָה הִיא דַּוְקָא בְּעוֹמֵד עַל רַגְלָיו מִיָּד, אֲבָל בְּקָם מִמִּטָּתוֹ לְהִתְלַבֵּשׁ וְכַדּוֹמֶה, וְאֵינוֹ עוֹמֵד עַל רַגְלָיו, אֶלָּא נִשְׁאָר יוֹשֵׁב עַל מִטָּתוֹ, אֵין בְּכָךְ  סַכָּנָה.",
+          "translation": [
+            "Toutefois, le danger concerne précisément celui qui se met immédiatement debout sur ses pieds ; mais celui qui se redresse de son lit pour s’habiller ou pour une activité semblable, sans se tenir debout sur ses pieds, mais en restant assis sur son lit, il n’y a pas de danger en cela."
+          ],
+          "explanation": "On peut commencer à se préparer assis. L’absence de danger est l’affirmation du texte, non une garantie médicale universelle.",
+          "rashi": [],
+          "visualAid": {
+            "type": "table",
+            "caption": "Les étapes du lever",
+            "headers": [
+              "Étape",
+              "Conduite"
+            ],
+            "rows": [
+              [
+                "Réveil",
+                "Se préparer avec empressement"
+              ],
+              [
+                "Assis",
+                "Attendre un peu, se préparer"
+              ],
+              [
+                "Debout",
+                "Se lever sans brusquerie"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p5",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Ne pas rester oisif",
+          "text": "וְעַל כָּל־פָּנִים אַל יִשְׁכַּב עַל מִטָּתוֹ וִיפַנֶּה לִבּוֹ לְבַטָּלָה, וּכְבָר הִזְהִיר שְׁלֹמֹה הַמֶּלֶךְ  עָלָיו הַשָּׁלוֹם׃ \"עַד מָתַי עָצֵל תִּשְׁכָּב, מָתַי תָּקוּם מִשְׁנָתֶךָ\".",
+          "translation": [
+            "Quoi qu’il en soit, il ne restera pas allongé sur son lit en laissant son esprit se tourner vers des occupations vaines. Le roi Salomon, que la paix soit sur lui, nous a déjà mis en garde : « Jusqu’à quand, paresseux, resteras-tu couché ? Quand te lèveras-tu de ton sommeil ? »"
+          ],
+          "explanation": "**Michlé 6,9.** Le contexte évoque la fourmi (6,6), exemple d’initiative et de prévoyance. L’attente prudente se distingue de l’oisiveté.",
+          "rashi": []
+        },
+        {
+          "id": "p6",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La pratique des kabbalistes",
+          "text": "וּגְדוֹלֵי הַמְקֻבָּלִים הָיוּ נִזְהָרִים מִלְּדַבֵּר דִּבְרֵי חֹל קֹדֶם הַתְּפִלָּה. [ילקו\"י הלכות השכמת הבוקר, מהדורת תשס\"ד, עמוד פז]",
+          "translation": [
+            "Et les grands kabbalistes prenaient soin de ne pas prononcer de paroles profanes avant la prière. [Yalkout Yossef, lois du lever matinal, édition 5764, p. 87.]"
+          ],
+          "explanation": "**דִּבְרֵי חֹל :** paroles relatives aux affaires ordinaires. Le texte rapporte une pratique de rigueur, non une interdiction générale. Exemple contemporain : différer la consultation des actualités avant la prière.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "**Zerizout :** se préparer à servir le Créateur dès le réveil.",
+        "**Prudence :** attendre un peu avant de se mettre debout, même pour une mitsva.",
+        "**Position assise :** commencer à se préparer sans se lever brusquement.",
+        "**Oisiveté :** ne pas prolonger inutilement le séjour au lit.",
+        "**Kabbalistes :** éviter les paroles profanes avant la prière, selon leur pratique."
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Empressement et prudence",
+          "headers": [
+            "Situation",
+            "Enseignement"
+          ],
+          "rows": [
+            [
+              "Au réveil",
+              "Empressement"
+            ],
+            [
+              "Avant de se lever",
+              "Attendre un peu"
+            ],
+            [
+              "Assis",
+              "Se préparer"
+            ],
+            [
+              "Rester inutilement au lit",
+              "À éviter"
+            ],
+            [
+              "Paroles profanes avant la prière",
+              "Rigueur des kabbalistes"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Pourquoi se lever avec Zerizout ?",
+          "options": [
+            "Servir son Créateur",
+            "Gagner davantage d’argent"
+          ],
+          "correct": 0,
+          "feedback": "Le texte rattache le lever au service du Créateur."
+        },
+        {
+          "id": "q2",
+          "prompt": "Peut-on se mettre brusquement debout pour une mitsva ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 1,
+          "feedback": "La précaution reste applicable."
+        },
+        {
+          "id": "q3",
+          "prompt": "Peut-on s’habiller assis sur son lit ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 0,
+          "feedback": "Le texte distingue la position assise de la station debout."
+        },
+        {
+          "id": "q4",
+          "prompt": "Quel roi met en garde contre la paresse ?",
+          "options": [
+            "David",
+            "Salomon",
+            "Saül"
+          ],
+          "correct": 1,
+          "feedback": "Michlé 6,9."
+        },
+        {
+          "id": "q5",
+          "prompt": "Qu’évitaient les grands kabbalistes avant la prière ?",
+          "options": [
+            "Les paroles profanes",
+            "L’étude"
+          ],
+          "correct": 0,
+          "feedback": "Le Rav rapporte leur pratique de rigueur."
+        }
+      ]
     }
   ],
   "chapterSummary": [
@@ -907,7 +1278,9 @@
     "**Halakha 3 — הֲכָנָה (préparation) :** anticiper son lever pour prier dans de bonnes conditions.",
     "**Halakha 4 — Sommeil et Torah :** préserver le repos nécessaire et donner une place à l’étude nocturne.",
     "**Halakha 5 — Sommeil diurne :** distinguer le repos qui favorise l’étude et le sommeil excessif ; permission du Chabbat.",
-    "**Halakha 6 — Jour et nuit :** étudier aux deux périodes ; relier leurs transitions si possible."
+    "**Halakha 6 — Jour et nuit :** étudier aux deux périodes ; relier leurs transitions si possible.",
+    "**Halakha 7 :** concilier l’étude nocturne et les échéances du Chema et de la prière.",
+    "**Halakha 8 :** se lever avec empressement sans précipitation physique."
   ],
   "sources": [
     {
@@ -941,6 +1314,18 @@
     {
       "name": "Pirkei Avot 4,13",
       "url": "https://www.sefaria.org/Pirkei_Avot.4.13"
+    },
+    {
+      "name": "Michna Berakhot 1:2",
+      "url": "https://www.sefaria.org/Mishnah_Berakhot.1.2"
+    },
+    {
+      "name": "Berakhot 9b",
+      "url": "https://www.sefaria.org/Berakhot.9b"
+    },
+    {
+      "name": "Michlé 6:6–9",
+      "url": "https://www.sefaria.org/Proverbs.6.6-9"
     }
   ],
   "license": {
