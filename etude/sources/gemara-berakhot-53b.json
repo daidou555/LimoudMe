@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "domain": "Guemara",
+  "tractate": {
+    "id": "berakhot",
+    "name": "Berakhot",
+    "hebrew": "בְּרָכוֹת"
+  },
+  "chapter": "ח׳ ע״א",
+  "unit": {
+    "id": "source-gemara-berakhot-53b",
+    "name": "Berakhot 53b — מִי שֶׁאָכַל",
+    "passages": [
+      {
+        "id": "p1",
+        "kind": "Guemara",
+        "title": "Oubli et départ volontaire",
+        "text": "מִי שֶׁאָכַל וְכוּ׳. אָמַר רַב זְבִיד וְאִיתֵּימָא רַב דִּימִי בַּר אַבָּא: מַחֲלוֹקֶת בְּשָׁכַח, אֲבָל בְּמֵזִיד, דִּבְרֵי הַכֹּל — יַחֲזוֹר לִמְקוֹמוֹ וִיבָרֵךְ.",
+        "translation": [
+          "À propos de « celui qui a mangé… », Rav Zevid — certains l’attribuent à Rav Dimi bar Abba — dit : le désaccord porte sur le cas où il a oublié ; mais s’il est parti volontairement, tous conviennent qu’il retourne à son endroit et bénit."
+        ],
+        "explanation": "La Guemara précise le périmètre du désaccord de la Michna. Le terme מְקוֹמוֹ y reprend « son endroit » ; les dimensions précises de cet endroit demandent d’autres sources et commentaires.",
+        "rashi": [
+          {
+            "text": "חד עבד בשוגג כב״ש — אע״פ ששגג ונעקר מן המקום ע״י שכחה החמיר על עצמו כב״ש וחזר למקום שאכל וברך:\nחד עבד במזיד — נעקר ממקום שאכל במזיד כדי לברך במקום אחר שהוצרך לילך:",
+            "translation": "L’un agit par inadvertance comme Beit Shammaï : bien qu’il ait quitté l’endroit par oubli, il s’imposa cette rigueur, retourna au lieu où il avait mangé et bénit. L’autre agit volontairement : il avait quitté l’endroit où il avait mangé pour bénir ailleurs, parce qu’il devait s’y rendre.",
+            "explanation": "Rachi rapporte deux situations ; la seconde concerne un déplacement volontaire motivé par un besoin. Ne pas confondre ce récit avec la question distincte de la conduite à adopter sans nécessité dans une même pièce.",
+            "authorId": "rashi",
+            "work": "Commentaire de Rachi sur Berakhot",
+            "reference": "Berakhot 53b"
+          }
+        ]
+      }
+    ],
+    "summary": [],
+    "quiz": []
+  },
+  "sources": [
+    {
+      "name": "Berakhot 53b",
+      "url": "https://www.sefaria.org/Berakhot.53b"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "Michna",
+  "tractate": {
+    "id": "berakhot",
+    "name": "Michna Berakhot",
+    "hebrew": "בְּרָכוֹת"
+  },
+  "chapter": "8",
+  "unit": {
+    "id": "source-mishna-berakhot-8-7",
+    "name": "Michna 8:7 — מִי שֶׁאָכַל",
+    "passages": [
+      {
+        "id": "p1",
+        "kind": "Michna",
+        "title": "Oubli et retour au lieu du repas",
+        "text": "מִי שֶׁאָכַל וְשָׁכַח וְלֹא בֵּרַךְ — בֵּית שַׁמַּאי אוֹמְרִים: יַחֲזוֹר לִמְקוֹמוֹ וִיבָרֵךְ. וּבֵית הִלֵּל אוֹמְרִים: יְבָרֵךְ בִּמְקוֹם שֶׁנִּזְכַּר. עַד אֵימָתַי הוּא מְבָרֵךְ? עַד כְּדֵי שֶׁיִּתְעַכֵּל הַמָּזוֹן שֶׁבְּמֵעָיו.",
+        "translation": [
+          "Celui qui a mangé, a oublié et n’a pas récité la bénédiction : selon Beit Shammaï, il retourne à son endroit et bénit ; selon Beit Hillel, il bénit à l’endroit où il s’en est souvenu. Jusqu’à quand peut-il bénir ? Jusqu’à ce que la nourriture soit digérée dans ses entrailles."
+        ],
+        "explanation": "La Michna formule un désaccord sur la conduite après oubli. Elle pose la notion d’« endroit » mais ne définit pas, à elle seule, toutes les limites spatiales discutées dans les commentaires ultérieurs.",
+        "rashi": []
+      }
+    ],
+    "summary": [],
+    "quiz": []
+  },
+  "sources": [
+    {
+      "name": "Berakhot 8:7",
+      "url": "https://www.sefaria.org/Mishnah_Berakhot.8.7"
+    }
+  ]
+}

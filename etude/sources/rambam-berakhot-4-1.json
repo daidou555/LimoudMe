@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "domain": "Halakha",
+  "tractate": {
+    "id": "berakhot",
+    "name": "Michné Torah",
+    "hebrew": "בְּרָכוֹת"
+  },
+  "chapter": "הלכות ברכות ד׳:א׳",
+  "unit": {
+    "id": "source-rambam-berakhot-4-1",
+    "name": "Michné Torah — Hilkhot Berakhot 4:1",
+    "passages": [
+      {
+        "id": "p1",
+        "kind": "Halakha",
+        "title": "Le lieu et la posture du Birkat Hamazon",
+        "text": "כָּל הַמְבָרֵךְ בִּרְכַּת הַמָּזוֹן אוֹ בְּרָכָה אַחַת מֵעֵין שָׁלֹשׁ צָרִיךְ לְבָרֵךְ אוֹתָהּ בַּמָּקוֹם שֶׁאָכַל. אָכַל כְּשֶׁהוּא מְהַלֵּךְ יוֹשֵׁב בְּמָקוֹם שֶׁפָּסַק וִיבָרֵךְ. אָכַל כְּשֶׁהוּא עוֹמֵד יוֹשֵׁב בִּמְקוֹמוֹ וִיבָרֵךְ. שָׁכַח לְבָרֵךְ בִּרְכַּת הַמָּזוֹן וְנִזְכַּר קֹדֶם שֶׁיִּתְעַכֵּל הַמָּזוֹן שֶׁבְּמֵעָיו מְבָרֵךְ בַּמָּקוֹם שֶׁנִּזְכַּר. וְאִם הָיָה מֵזִיד חוֹזֵר לִמְקוֹמוֹ וּמְבָרֵךְ. וְאִם בֵּרֵךְ בַּמָּקוֹם שֶׁנִּזְכַּר יָצָא יְדֵי חוֹבָתוֹ. וְכֵן אִם בֵּרֵךְ כְּשֶׁהוּא עוֹמֵד אוֹ כְּשֶׁהוּא מְהַלֵּךְ יָצָא יְדֵי חוֹבָתוֹ. וּלְכַתְּחִלָּה לֹא יְבָרֵךְ בִּרְכַּת הַמָּזוֹן וְלֹא בְּרָכָה שֶׁמֵּעֵין שָׁלֹשׁ אֶלָּא כְּשֶׁהוּא יוֹשֵׁב וּבַמָּקוֹם שֶׁאָכַל.",
+        "translation": [
+          "Celui qui récite le Birkat Hamazon ou une bénédiction à structure ternaire doit la réciter au lieu où il a mangé. S’il a mangé en marchant, il s’assied à l’endroit où il s’est arrêté et bénit. S’il a mangé debout, il s’assied à sa place et bénit. S’il a oublié de bénir puis s’en souvient avant la digestion, il bénit à l’endroit où il se trouve. S’il s’est déplacé volontairement, il retourne à son endroit et bénit ; s’il bénit à l’endroit où il s’en est souvenu, il est quitte. De même, s’il bénit debout ou en marchant, il est quitte après coup. A priori, il ne récite le Birkat Hamazon ou la bénédiction ternaire qu’assis et au lieu où il a mangé."
+        ],
+        "explanation": "Le Rambam distingue le comportement initial de la validité après coup. Sa formulation éclaire la relation entre lieu du repas, déplacement et posture ; elle ne tranche pas à elle seule toutes les applications modernes de la mesure de quatre amot.",
+        "rashi": [],
+        "textAttribution": {
+          "authorId": "moshe-maimonides",
+          "work": "Michné Torah",
+          "reference": "Hilkhot Berakhot 4:1",
+          "sourceUrl": "https://www.sefaria.org/Mishneh_Torah%2C_Blessings.4.1"
+        }
+      }
+    ],
+    "summary": [],
+    "quiz": []
+  },
+  "sources": [
+    {
+      "name": "Michné Torah, Berakhot 4:1",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Blessings.4.1"
+    }
+  ]
+}

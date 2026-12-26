@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "domain": "Guemara",
+  "tractate": {
+    "id": "berakhot",
+    "name": "Berakhot",
+    "hebrew": "בְּרָכוֹת"
+  },
+  "chapter": "ז׳ ע״ב",
+  "unit": {
+    "id": "source-gemara-berakhot-51b",
+    "name": "Berakhot 51b — posture de la bénédiction",
+    "passages": [
+      {
+        "id": "p1",
+        "kind": "Guemara",
+        "title": "Celui qui mange en marchant",
+        "text": "אָמַר רַבִּי אֲבָהוּ, וְאָמְרִי לַהּ בְּמַתְנִיתָא תָּנָא: הָאוֹכֵל וּמְהַלֵּךְ מְבָרֵךְ מְעוּמָּד, וּכְשֶׁהוּא אוֹכֵל מְעוּמָּד — מְבָרֵךְ מְיוּשָּׁב, וּכְשֶׁהוּא מֵיסֵב וְאוֹכֵל — יוֹשֵׁב וּמְבָרֵךְ. וְהִלְכְתָּא בְּכוּלְּהוּ יוֹשֵׁב וּמְבָרֵךְ.",
+        "translation": [
+          "Rabbi Abbahu a dit — certains l’enseignent dans une baraïta : celui qui mange en marchant récite la bénédiction debout ; celui qui mange debout récite la bénédiction assis ; celui qui mange accoudé s’assied et bénit. Et la halakha est que, dans tous ces cas, il s’assied et bénit."
+        ],
+        "explanation": "Ce passage précise la posture attendue pour le Birkat Hamazon. Il ne suffit pas à lui seul à établir que le lieu est défini par les quatre amot ou par les limites d’une pièce.",
+        "rashi": [
+          {
+            "text": "מסב – במטה דרך הסבה:\nוהלכתא בכולהו יושב ומברך:",
+            "translation": "« Accoudé » : installé sur un lit selon la manière de s’accouder. Et la halakha est que, dans tous ces cas, il s’assied et bénit.",
+            "explanation": "Rachi explicite la posture décrite par le terme מֵיסֵב.",
+            "authorId": "rashi",
+            "work": "Commentaire de Rachi sur Berakhot",
+            "reference": "Berakhot 51b"
+          }
+        ]
+      }
+    ],
+    "summary": [],
+    "quiz": []
+  },
+  "sources": [
+    {
+      "name": "Berakhot 51b",
+      "url": "https://www.sefaria.org/Berakhot.51b"
+    }
+  ]
+}

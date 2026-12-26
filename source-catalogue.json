@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "mishna-berakhot-8-7",
+      "title": "Michna Berakhot 8:7",
+      "reference": "Berakhot 8:7",
+      "domain": "Michna",
+      "file": "etude/sources/mishna-berakhot-8-7.json",
+      "url": "https://www.sefaria.org/Mishnah_Berakhot.8.7",
+      "description": "Oubli de la bénédiction et retour à l’endroit du repas."
+    },
+    {
+      "id": "gemara-berakhot-51b",
+      "title": "Guemara Berakhot 51b",
+      "reference": "Berakhot 51b",
+      "domain": "Guemara",
+      "file": "etude/sources/gemara-berakhot-51b.json",
+      "url": "https://www.sefaria.org/Berakhot.51b",
+      "description": "Posture au moment du Birkat Hamazon."
+    },
+    {
+      "id": "gemara-berakhot-53b",
+      "title": "Guemara Berakhot 53b",
+      "reference": "Berakhot 53b",
+      "domain": "Guemara",
+      "file": "etude/sources/gemara-berakhot-53b.json",
+      "url": "https://www.sefaria.org/Berakhot.53b",
+      "description": "Oubli, départ volontaire et retour au lieu du repas."
+    },
+    {
+      "id": "rambam-berakhot-4-1",
+      "title": "Rambam, Hilkhot Berakhot 4:1",
+      "reference": "Michné Torah, Berakhot 4:1",
+      "domain": "Halakha",
+      "file": "etude/sources/rambam-berakhot-4-1.json",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Blessings.4.1",
+      "description": "Codification de la règle et de ses conditions."
+    }
+  ]
+}
