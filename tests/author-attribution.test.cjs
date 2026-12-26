@@ -49,5 +49,7 @@ test('reader and author pages have valid inline JavaScript', () => {
     for (const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) new vm.Script(match[1], {filename:file});
   }
   new vm.Script(fs.readFileSync('study-authors.js','utf8'));
-  new vm.Script(fs.readFileSync('study-contributions.js','utf8'));
+  const contributionRenderer = fs.readFileSync('study-contributions.js','utf8');
+  new vm.Script(contributionRenderer);
+  assert.doesNotMatch(contributionRenderer, /append\([^)]*\)\.append\(/, 'Element.append() returns undefined; append linked paragraphs in separate calls');
 });
