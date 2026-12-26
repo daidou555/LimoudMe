@@ -31,12 +31,83 @@
             {
               "text": "(א) קֹדֶם שֶׁיַּעֲקֹר — וּמִפִּנָּה לְפִנָּה אֲפִלּוּ הַבַּיִת גָּדוֹל מֻתָּר וַאֲפִלּוּ כְּשֶׁאֵין רוֹאֶה מְקוֹמוֹ הָרִאשׁוֹן כְּגוֹן אֲחוֹרֵי הַפָּארָא״וָון וְכַיּוֹצֵא בָּזֶה, וְאִם הָיָה לוֹ מְנִיעָה שֶׁלֹּא יוּכַל לְבָרֵךְ בְּהַחֶדֶר שֶׁאָכַל מֻתָּר לְבָרֵךְ בְּחֶדֶר שֶׁסָּמוּךְ לוֹ אִם יָכוֹל לִרְאוֹת מְקוֹמוֹ שֶׁאָכַל, וְאִם דַּעְתּוֹ הָיָה בִּשְׁעַת בִּרְכַּת הַמּוֹצִיא לְבָרֵךְ בְּחֶדֶר אַחֵר בְּבַיִת זֶה אֶפְשָׁר דְּיֵשׁ לְהָקֵל בִּשְׁעַת הַדְּחַק [כְּגוֹן שֶׁמְּקוֹם שֶׁאָכַל אֵינוֹ נָקִי לְבָרֵךְ שָׁם] אֲפִלּוּ אֵינוֹ רוֹאֶה מְקוֹמוֹ הָרִאשׁוֹן.",
               "translation": "Avant de quitter son endroit — Il est permis de passer d’un coin à l’autre, même si la pièce est grande et même si l’on ne voit pas son endroit initial, par exemple derrière un paravent ou quelque chose de semblable. Si un empêchement ne lui permet pas de bénir dans la pièce où il a mangé, il est permis de bénir dans une pièce attenante s’il peut voir l’endroit où il a mangé. Si, au moment de la bénédiction Hamotsi, il avait l’intention de bénir dans une autre pièce de cette maison, il est possible d’être indulgent en cas de nécessité [par exemple si le lieu où il a mangé n’est pas propre pour y bénir], même s’il ne voit pas son endroit initial.",
-              "explanation": "### Trois situations\n\n- Même pièce : déplacement permis, même derrière un paravent.\n- Pièce attenante : en cas d’empêchement, avec visibilité du lieu initial.\n- Autre pièce de la maison : possibilité d’indulgence en cas de nécessité si l’intention existait dès Hamotsi. Le mot **אֶפְשָׁר** indique une possibilité, non une permission catégorique."
+              "explanation": "### Trois situations\n\n- Même pièce : déplacement permis, même derrière un paravent.\n- Pièce attenante : en cas d’empêchement, avec visibilité du lieu initial.\n- Autre pièce de la maison : possibilité d’indulgence en cas de nécessité si l’intention existait dès Hamotsi. Le mot **אֶפְשָׁר** indique une possibilité, non une permission catégorique.",
+              "authorId": "israel-meir-kagan",
+              "work": "Michna Beroura",
+              "reference": "Ora’h Haïm 184:1–2",
+              "sourceUrl": "https://www.sefaria.org/Mishnah_Berurah.184.1"
             },
             {
               "text": "(ב) מִמְּקוֹמוֹ — וְכָל ד׳ אַמּוֹת מִמְּקוֹם אֲכִילָתוֹ חָשִׁיב מָקוֹם אֶחָד וְיוּכַל לְהַעְתִּיק מִמְּקוֹמוֹ עַל יְדֵי מְנִיעָה קְטַנָּה.",
               "translation": "De son endroit — Tout l’espace des quatre coudées autour du lieu où il a mangé est considéré comme un seul endroit, et il pourra se déplacer de sa place en raison d’un petit empêchement.",
-              "explanation": "Les quatre coudées constituent ici une unité spatiale halakhique. Un empêchement même mineur suffit pour ce déplacement."
+              "explanation": "Les quatre coudées constituent ici une unité spatiale halakhique. Un empêchement même mineur suffit pour ce déplacement.",
+              "authorId": "israel-meir-kagan",
+              "work": "Michna Beroura",
+              "reference": "Ora’h Haïm 184:1–2",
+              "sourceUrl": "https://www.sefaria.org/Mishnah_Berurah.184.1"
+            }
+          ],
+          "textAttribution": {
+            "authorId": "joseph-karo",
+            "work": "Choul’han Aroukh, Ora’h Haïm 184:1",
+            "reference": "Ora’h Haïm 184:1",
+            "sourceUrl": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+          },
+          "contributions": [
+            {
+              "authorId": "avraham-gombiner",
+              "work": "Maguen Avraham",
+              "reference": "Ora’h Haïm 184:1",
+              "originalLanguage": "hebrew",
+              "originalText": "ועסי׳ קע״ח דמפינ׳ לפינה לא חשיב שינוי מקום",
+              "translation": "Passer d’un coin à l’autre n’est pas considéré comme un changement de lieu.",
+              "explanation": "Le Maguen Avraham renvoie à la règle du siman 178 sur le déplacement d’un coin à l’autre. Il ajoute les conditions de visibilité et de propreté du lieu dans la suite de son commentaire.",
+              "sourceUrl": "https://www.sefaria.org/Magen_Avraham.184.1"
+            },
+            {
+              "authorId": "shneur-zalman",
+              "work": "Choul’han Aroukh Harav",
+              "reference": "Ora’h Haïm 184:1",
+              "originalLanguage": "hebrew",
+              "originalText": "וְכָל זֶה מִמָּקוֹם לְמָקוֹם, אֲבָל מִזָּוִית לְזָוִית בְּחֶדֶר אֶחָד, אֲפִלּוּ הוּא טְרַקְלִין גָּדוֹל — הַכֹּל מָקוֹם אֶחָד הוּא",
+              "translation": "Tout cela concerne un déplacement d’un endroit à un autre. Mais d’un coin à l’autre dans une même pièce, même si elle est très grande, tout est considéré comme un seul lieu.",
+              "explanation": "Le Choul’han Aroukh Harav énonce directement la distinction entre changer de pièce et se déplacer dans une même pièce.",
+              "sourceUrl": "https://www.sefaria.org/Shulchan_Arukh_HaRav%2C_Orach_Chayim.184.1"
+            },
+            {
+              "authorId": "yechiel-michel-epstein",
+              "work": "Arukh HaShulchan",
+              "reference": "Ora’h Haïm 184:1",
+              "originalLanguage": "hebrew",
+              "originalText": "אבל בחדר אחד אפילו הוא גדול מאוד — יכול לאכול בזוית זו ולברך בזוית אחרת",
+              "translation": "Mais dans une même pièce, même très grande, il peut manger dans un coin et bénir dans un autre.",
+              "explanation": "L’auteur poursuit en discutant le passage vers une autre pièce, notamment lorsque le lieu initial reste visible.",
+              "sourceUrl": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_קפד"
+            },
+            {
+              "authorId": "yaakov-chaim-sofer",
+              "work": "Kaf Ha‘Haïm",
+              "reference": "Ora’h Haïm 184:1",
+              "originalLanguage": "hebrew",
+              "originalText": "והא דמותר מפנה לפנה בחדר אחד ה״ד אם יש איזה צורך אבל בלא צורך צריך לברך דוקא בתוך מקום שאכל",
+              "translation": "L’autorisation de passer d’un coin à l’autre dans une même pièce s’applique lorsqu’il existe un besoin. Sans besoin, il faut bénir précisément à l’endroit où l’on a mangé.",
+              "explanation": "Le Kaf Ha‘Haïm demande une raison pour s’éloigner de l’endroit précis du repas, même si le déplacement reste dans la même pièce.",
+              "sourceUrl": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.184.1"
+            },
+            {
+              "authorId": "dan-mimran",
+              "work": "Cours sur Ora’h Haïm 184 — Birkat Hamazon",
+              "reference": "Cours Notion « Seif 1 »",
+              "attribution": "course-summary",
+              "notionUrl": "https://app.notion.com/p/41d2e77d2a2081ed86dcc86d291c5613",
+              "explanation": "Le cours rapproche la mesure des quatre amot, le déplacement dans une pièce et la distinction entre déplacement avec ou sans nécessité. Il évoque aussi les espaces ouverts. La référence classique précise de cette dernière application reste à confirmer."
+            },
+            {
+              "authorId": "limoud-me",
+              "work": "Note de recherche",
+              "reference": "Étude du siman 184, seif 1",
+              "attribution": "course-summary",
+              "explanation": "**Point à vérifier :** la source classique exacte appliquant la distinction entre espace ouvert et espace fermé n’est pas encore identifiée. Cette question reste ouverte."
             }
           ]
         },
@@ -53,14 +124,28 @@
             {
               "text": "(ג) יַחֲזוֹר לִמְקוֹמוֹ — אֲפִלּוּ כְּבָר הָלַךְ בַּדֶּרֶךְ לְמֵרָחוֹק כַּמָּה מִילִין, אִם לֹא שֶׁהוּא רָחוֹק כָּל כָּךְ שֶׁעַד שֶׁיַּחֲזוֹר לִמְקוֹמוֹ יִתְעַכֵּל הַמָּזוֹן וְיַפְסִיד בִּרְכָתוֹ לְגַמְרֵי, יְבָרֵךְ כָּאן.",
               "translation": "Il retournera à son endroit — Même s’il a déjà parcouru plusieurs milles au loin sur la route, sauf s’il est si éloigné que, le temps de revenir à son endroit, la nourriture sera digérée et il perdra entièrement sa bénédiction ; il bénira ici.",
-              "explanation": "La préservation de la possibilité de bénir prime sur le retour au lieu initial."
+              "explanation": "La préservation de la possibilité de bénir prime sur le retour au lieu initial.",
+              "authorId": "israel-meir-kagan",
+              "work": "Michna Beroura",
+              "reference": "Ora’h Haïm 184:3–4",
+              "sourceUrl": "https://www.sefaria.org/Mishnah_Berurah.184.2"
             },
             {
               "text": "(ד) יָצָא — הַיְנוּ אֲפִלּוּ הָיָה מֵזִיד בַּעֲקִירָתוֹ וְגַם הֵזִיד עַתָּה בַּבְּרָכָה, דְּהַיְנוּ שֶׁיָּדַע הַדִּין שֶׁצָּרִיךְ לַחֲזוֹר לִמְקוֹמוֹ וְנִתְעַצֵּל בָּזֶה, אֲפִלּוּ הָכִי יָצָא בְּדִיעֲבַד.",
               "translation": "Il est quitte — C’est-à-dire même s’il a quitté volontairement son endroit et a également agi volontairement à présent lors de la bénédiction, c’est-à-dire qu’il connaissait la règle exigeant de retourner à son endroit et a fait preuve de paresse à cet égard ; malgré cela, il est quitte après coup.",
-              "explanation": "**בְּדִיעֲבַד** : validité après coup, à distinguer de la conduite prescrite initialement."
+              "explanation": "**בְּדִיעֲבַד** : validité après coup, à distinguer de la conduite prescrite initialement.",
+              "authorId": "israel-meir-kagan",
+              "work": "Michna Beroura",
+              "reference": "Ora’h Haïm 184:3–4",
+              "sourceUrl": "https://www.sefaria.org/Mishnah_Berurah.184.2"
             }
-          ]
+          ],
+          "textAttribution": {
+            "authorId": "joseph-karo",
+            "work": "Choul’han Aroukh, Ora’h Haïm 184:1",
+            "reference": "Ora’h Haïm 184:1",
+            "sourceUrl": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+          }
         },
         {
           "id": "p3",
@@ -75,7 +160,29 @@
             {
               "text": "(ה) לְדַעַת הָרַמְבַּ״ם — רוֹצֶה לוֹמַר דְּסָבַר לֵיהּ בְּסָמוּךְ דִּבְשׁוֹגֵג אַף לְכַתְּחִלָּה יוּכַל לְבָרֵךְ בְּמָקוֹם שֶׁנִּזְכַּר, דַּי לָנוּ אִם נַחְמִיר בְּמֵזִיד בִּלְכַתְּחִלָּה שֶׁצָּרִיךְ לַחֲזוֹר לִמְקוֹמוֹ, אֲבָל לְדַעַת הָרֹא״שׁ דְּאַף בְּשׁוֹגֵג צָרִיךְ לְכַתְּחִלָּה לַחֲזוֹר לִמְקוֹמוֹ מִסְתַּבְּרָא דִּבְמֵזִיד מַחְמִירִינַן טְפֵי דְּאַף בְּדִיעֲבַד לֹא יָצָא. וּלְעִנְיַן הֲלָכָה הִסְכִּימוּ הָאַחֲרוֹנִים דְּאֵין צָרִיךְ לַחֲזוֹר וּלְבָרֵךְ אֲפִלּוּ הָיָה מֵזִיד בַּהֲלִיכָה וּבַבְּרָכָה כַּנִּזְכָּר לְעֵיל בִּסְעִיף קָטָן ד׳.",
               "translation": "Selon l’avis du Rambam — Cela signifie qu’il considère, comme indiqué ci-après, qu’en cas d’inadvertance on peut même a priori bénir à l’endroit où l’on s’en est souvenu. Il nous suffit donc d’être rigoureux en cas de départ volontaire a priori, en exigeant le retour à son endroit. Mais selon le Roch, pour qui même en cas d’inadvertance il faut a priori retourner à son endroit, il est logique d’être plus rigoureux en cas de départ volontaire, de sorte que même après coup on n’est pas quitte. Quant à la halakha, les décisionnaires postérieurs se sont accordés sur le fait qu’il n’est pas nécessaire de bénir de nouveau, même si l’on a agi volontairement dans le départ et dans la bénédiction, comme indiqué plus haut au paragraphe 4.",
-              "explanation": "Le raisonnement compare les degrés de rigueur. **En pratique, si la bénédiction a déjà été récitée, le Michna Beroura indique de ne pas la répéter**, même en cas de double faute volontaire."
+              "explanation": "Le raisonnement compare les degrés de rigueur. **En pratique, si la bénédiction a déjà été récitée, le Michna Beroura indique de ne pas la répéter**, même en cas de double faute volontaire.",
+              "authorId": "israel-meir-kagan",
+              "work": "Michna Beroura",
+              "reference": "Ora’h Haïm 184:5",
+              "sourceUrl": "https://www.sefaria.org/Mishnah_Berurah.184.3"
+            }
+          ],
+          "textAttribution": {
+            "authorId": "moshe-isserles",
+            "work": "Choul’han Aroukh, Ora’h Haïm 184:1",
+            "reference": "Ora’h Haïm 184:1",
+            "sourceUrl": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+          },
+          "contributions": [
+            {
+              "authorId": "moshe-isserles",
+              "work": "Glose du Rama au Choul’han Aroukh",
+              "reference": "Ora’h Haïm 184:1",
+              "originalLanguage": "hebrew",
+              "originalText": "וְדַוְקָא לְדַעַת הָרַמְבַּ״ם אֲבָל לְדַעַת הָרֹא״שׁ דְּסָבַר לֵיהּ דְּאַף בְּשׁוֹגֵג יַחֲזוֹר לִמְקוֹמוֹ לְכַתְּחִלָּה",
+              "translation": "Cela correspond précisément à l’avis du Rambam. Selon le Roch, qui estime qu’en cas d’inadvertance aussi il faut retourner à son endroit a priori, ...",
+              "explanation": "La glose introduit la distinction entre la conduite initiale et la validité après coup. La phrase complète est affichée dans le texte principal ci-dessus.",
+              "sourceUrl": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
             }
           ]
         },
@@ -92,14 +199,28 @@
             {
               "text": "(ו) יְבָרֵךְ בְּמָקוֹם שֶׁנִּזְכַּר — וּמִכָּל מָקוֹם גַּם לְדֵעָה זוֹ אִם חָזַר הֲרֵי זֶה מְשֻׁבָּח אֶלָּא דְּאֵינוֹ מְחֻיָּב בַּדָּבָר.",
               "translation": "Il bénira à l’endroit où il s’en est souvenu — Néanmoins, même selon cet avis, s’il est retourné, cela est digne d’éloge ; simplement, il n’y est pas obligé.",
-              "explanation": "Selon le Rambam, le retour est méritoire mais non obligatoire en cas d’inadvertance."
+              "explanation": "Selon le Rambam, le retour est méritoire mais non obligatoire en cas d’inadvertance.",
+              "authorId": "israel-meir-kagan",
+              "work": "Michna Beroura",
+              "reference": "Ora’h Haïm 184:6–7",
+              "sourceUrl": "https://www.sefaria.org/Mishnah_Berurah.184.4"
             },
             {
               "text": "(ז) יַחֲזוֹר לִמְקוֹמוֹ וִיבָרֵךְ — וְכָתְבוּ הָאַחֲרוֹנִים דְּכֵן נָכוֹן לִנְהֹג לְמַעֲשֶׂה אִם לֹא שֶׁהוּא שְׁעַת הַדְּחַק דְּאָז יוּכַל לִסְמֹךְ אַסְּבָרָא רִאשׁוֹנָה.",
               "translation": "Il retournera à son endroit et bénira — Les décisionnaires postérieurs ont écrit qu’il convient d’agir ainsi en pratique, sauf en cas de nécessité, où il pourra s’appuyer sur le premier avis.",
-              "explanation": "Le Michna Beroura privilégie le retour en pratique, mais permet de s’appuyer sur le Rambam en cas de nécessité."
+              "explanation": "Le Michna Beroura privilégie le retour en pratique, mais permet de s’appuyer sur le Rambam en cas de nécessité.",
+              "authorId": "israel-meir-kagan",
+              "work": "Michna Beroura",
+              "reference": "Ora’h Haïm 184:6–7",
+              "sourceUrl": "https://www.sefaria.org/Mishnah_Berurah.184.4"
             }
-          ]
+          ],
+          "textAttribution": {
+            "authorId": "joseph-karo",
+            "work": "Choul’han Aroukh, Ora’h Haïm 184:1",
+            "reference": "Ora’h Haïm 184:1",
+            "sourceUrl": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+          }
         }
       ],
       "summary": [
@@ -161,5 +282,8 @@
       "name": "Michna Beroura 184:1",
       "url": "https://www.sefaria.org/Mishnah_Berurah.184.1"
     }
-  ]
+  ],
+  "commentaryAuthorId": "israel-meir-kagan",
+  "commentaryWork": "Michna Beroura",
+  "commentaryReference": "Ora’h Haïm 184"
 }

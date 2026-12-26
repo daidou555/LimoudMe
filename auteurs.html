@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183b38"><title>Limoud Me — Auteurs</title>
+<style>
+:root{--ink:#183b38;--muted:#65716c;--paper:#f6f5ef;--line:#dedfd6;--accent:#17695e}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}main{max-width:780px;margin:auto;padding:20px 16px 40px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}.brand{font-weight:800}a{color:var(--accent)}h1{font-size:clamp(28px,6vw,40px);line-height:1.2}.muted{color:var(--muted);font-size:.9rem}input{width:100%;font:inherit;padding:12px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink)}.author{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0;scroll-margin-top:12px}.author h2{margin:0}.he{font-size:1.2em;margin-inline-start:8px}.aliases{color:var(--muted);font-size:.92rem}.work{margin:6px 0}.author a:focus-visible,input:focus-visible{outline:3px solid #d6a858;outline-offset:3px}[hidden]{display:none!important}@media(max-width:480px){.author{padding:14px}}
+</style></head><body><main>
+<header><span class="brand">Limoud Me · <span lang="he" dir="rtl">לימוד</span></span><nav><a href="./index.html">Accueil</a> · <a href="./referentiel.html">Notions</a></nav></header>
+<h1>Référentiel des auteurs</h1><p class="muted">Une fiche par auteur, partagée entre les domaines et les corpus étudiés.</p>
+<p id="status" role="status">Chargement…</p><label for="search">Rechercher un auteur, un nom hébreu ou un ouvrage</label><input id="search" type="search" placeholder="Par exemple : Michna Beroura">
+<p id="count" class="muted"></p><div id="list"></div>
+</main><script src="./study-authors.js"></script><script>
+'use strict';
+const $=id=>document.getElementById(id);let data;
+function addSource(list,item){try{const url=new URL(item.url,location.href);if(!['http:','https:'].includes(url.protocol)&&url.origin!==location.origin)return;const li=document.createElement('li'),a=document.createElement('a');a.textContent=item.name;a.href=url.href;if(url.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}li.append(a);list.append(li)}catch{}}
+function render(){
+  const q=$('search').value.normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('fr').trim();
+  const authors=data.authors.filter(a=>[a.french,a.hebrew,...(a.aliases||[]),...(a.works||[])].some(value=>(value||'').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('fr').includes(q)));
+  $('count').textContent=authors.length+' auteur(s)';$('list').replaceChildren();
+  for(const a of authors){
+    const card=document.createElement('article');card.className='author';card.id=a.id;
+    const h=document.createElement('h2');h.textContent=a.french;
+    if(a.hebrew){const he=document.createElement('span');he.className='he';he.lang='he';he.dir='rtl';he.textContent=a.hebrew;h.append(' ',he)}
+    card.append(h);
+    if(a.aliases?.length){const p=document.createElement('p');p.className='aliases';p.textContent='Également appelé '+a.aliases.join(' · ');card.append(p)}
+    if(a.period){const p=document.createElement('p');p.textContent=a.period;card.append(p)}
+    if(a.biography){const p=document.createElement('p');p.textContent=a.biography;card.append(p)}
+    if(a.works?.length){const p=document.createElement('p');p.className='work';p.textContent='Ouvrages : '+a.works.join(' · ');card.append(p)}
+    if(a.sources?.length){const ul=document.createElement('ul');for(const source of a.sources)addSource(ul,source);if(ul.childElementCount)card.append(ul)}
+    $('list').append(card)
+  }
+  if(location.hash){let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch{}requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView())}
+}
+$('search').oninput=render;window.addEventListener('hashchange',render);
+StudyAuthors.load().then(authors=>{data=authors;$('status').textContent='';render()}).catch(error=>{$('status').textContent='Référentiel indisponible : '+error.message});
+</script></body></html>
