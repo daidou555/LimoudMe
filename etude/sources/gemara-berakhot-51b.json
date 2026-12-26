@@ -6,7 +6,10 @@
     "name": "Berakhot",
     "hebrew": "בְּרָכוֹת"
   },
-  "chapter": "ז׳ ע״ב",
+  "chapter": {
+    "id": "8",
+    "name": "פרק ח׳"
+  },
   "unit": {
     "id": "source-gemara-berakhot-51b",
     "name": "Berakhot 51b — posture de la bénédiction",

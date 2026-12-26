@@ -6,7 +6,10 @@
     "name": "Berakhot",
     "hebrew": "בְּרָכוֹת"
   },
-  "chapter": "ח׳ ע״א",
+  "chapter": {
+    "id": "8",
+    "name": "פרק ח׳"
+  },
   "unit": {
     "id": "source-gemara-berakhot-53b",
     "name": "Berakhot 53b — מִי שֶׁאָכַל",

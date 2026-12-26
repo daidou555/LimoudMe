@@ -6,7 +6,10 @@
     "name": "Michna Berakhot",
     "hebrew": "בְּרָכוֹת"
   },
-  "chapter": "8",
+  "chapter": {
+    "id": "8",
+    "name": "פרק ח׳"
+  },
   "unit": {
     "id": "source-mishna-berakhot-8-7",
     "name": "Michna 8:7 — מִי שֶׁאָכַל",

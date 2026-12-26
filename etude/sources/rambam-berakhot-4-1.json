@@ -2,11 +2,14 @@
   "version": 1,
   "domain": "Halakha",
   "tractate": {
-    "id": "berakhot",
+    "id": "mishneh-torah-berakhot",
     "name": "Michné Torah",
-    "hebrew": "בְּרָכוֹת"
+    "hebrew": "מִשְׁנֵה תּוֹרָה"
   },
-  "chapter": "הלכות ברכות ד׳:א׳",
+  "chapter": {
+    "id": "4",
+    "name": "הלכות ברכות ד׳"
+  },
   "unit": {
     "id": "source-rambam-berakhot-4-1",
     "name": "Michné Torah — Hilkhot Berakhot 4:1",
