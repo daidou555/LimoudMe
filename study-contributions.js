@@ -49,8 +49,8 @@ const StudyContributions = (() => {
       }
       label(body,'Traduction',contribution.translation);
       label(body,'Explication pédagogique',contribution.explanation);
-      if(contribution.sourceUrl){const link=safeLink(contribution.sourceLabel||'Consulter la source',contribution.sourceUrl);if(link)body.append(node('p')).append(link)}
-      if(contribution.notionUrl){const link=safeLink('Ouvrir le cours dans Notion',contribution.notionUrl);if(link)body.append(node('p')).append(link)}
+      if(contribution.sourceUrl){const link=safeLink(contribution.sourceLabel||'Consulter la source',contribution.sourceUrl);if(link){const line=node('p');line.append(link);body.append(line)}}
+      if(contribution.notionUrl){const link=safeLink('Ouvrir le cours dans Notion',contribution.notionUrl);if(link){const line=node('p');line.append(link);body.append(line)}}
       details.append(body);container.append(details);
     }
   }
