@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "domain": "Halakha",
+  "commentary": "Michna Beroura",
+  "tractate": {
+    "id": "michna-beroura",
+    "name": "Michna Beroura — Ora’h Haïm",
+    "hebrew": "משנה ברורה — אורח חיים"
+  },
+  "chapter": {
+    "id": "184",
+    "name": "סימן קפ״ד — Birkat Hamazon"
+  },
+  "catalogNote": "Étude progressive : début du סעיף א et du ס״ק א uniquement. Textes classiques, traduction originale Limoud Me. Texte consonantique vérifié sur Sefaria ; vocalisation à compléter.",
+  "units": [
+    {
+      "id": "michna-beroura-oc-184-1",
+      "name": "סעיף א — Le lieu du Birkat Hamazon (début)",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Choul’han Aroukh",
+          "title": "Réciter la bénédiction au lieu du repas",
+          "text": "מי שאוכל במקום אחד צריך לברך קודם שיעקר ממקומו",
+          "translation": [
+            "Celui qui mange à un endroit doit réciter la bénédiction avant de quitter cet endroit."
+          ],
+          "explanation": "Le Birkat Hamazon est lié au lieu du repas. La suite du סעיף examine les conséquences d’un départ sans bénédiction.",
+          "rashi": [
+            {
+              "text": "(א) קודם שיעקור - ומפינה לפינה אפילו הבית גדול מותר ואפילו כשאין רואה מקומו הראשון",
+              "translation": "(1) Avant de quitter son endroit — Il est permis de passer d’un coin à un autre, même si la pièce est grande, et même si l’on ne voit pas son endroit initial.",
+              "explanation": "**Il ne faut pas confondre le lieu du repas avec la chaise occupée.** On peut se déplacer dans la même pièce. Les conditions concernant une autre pièce seront étudiées dans la suite du commentaire."
+            }
+          ]
+        }
+      ],
+      "summary": [
+        "Le Birkat Hamazon doit être récité avant de quitter le lieu du repas.",
+        "Le Michna Beroura permet de changer de coin dans la même pièce, même sans voir sa place initiale."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Peut-on réciter le Birkat Hamazon dans un autre coin de la même pièce ?",
+          "options": [
+            "Oui, même sans voir sa place initiale.",
+            "Non, il faut rester sur sa chaise."
+          ],
+          "correct": 0,
+          "feedback": "Le Michna Beroura autorise le déplacement d’un coin à l’autre."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Choul’han Aroukh, Ora’h Haïm 184:1",
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+    },
+    {
+      "name": "Michna Beroura 184:1",
+      "url": "https://www.sefaria.org/Mishnah_Berurah.184.1"
+    }
+  ]
+}
