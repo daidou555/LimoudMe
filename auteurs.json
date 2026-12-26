@@ -14,12 +14,6 @@
       "works": [
         "Choul’han Aroukh",
         "Beit Yossef"
-      ],
-      "sources": [
-        {
-          "name": "Choul’han Aroukh, Ora’h Haïm 184:1",
-          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
-        }
       ]
     },
     {
@@ -34,12 +28,6 @@
       "biography": "Décisionnaire ashkénaze, dont les gloses sont intégrées au Choul’han Aroukh.",
       "works": [
         "Hagahot ha-Rama"
-      ],
-      "sources": [
-        {
-          "name": "Glose du Rama, Ora’h Haïm 184:1",
-          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
-        }
       ]
     },
     {
@@ -53,12 +41,6 @@
       "biography": "Décisionnaire polonais, connu pour son commentaire Maguen Avraham sur Ora’h Haïm.",
       "works": [
         "Maguen Avraham"
-      ],
-      "sources": [
-        {
-          "name": "Maguen Avraham 184:1",
-          "url": "https://www.sefaria.org/Magen_Avraham.184.1"
-        }
       ]
     },
     {
@@ -76,12 +58,6 @@
         "Michna Beroura",
         "‘Hafets ‘Haïm",
         "Ahavat ‘Hessed"
-      ],
-      "sources": [
-        {
-          "name": "Michna Beroura 184:1–7",
-          "url": "https://www.sefaria.org/Mishnah_Berurah.184.1-7"
-        }
       ]
     },
     {
@@ -98,12 +74,6 @@
       "works": [
         "Choul’han Aroukh Harav",
         "Tanya"
-      ],
-      "sources": [
-        {
-          "name": "Choul’han Aroukh Harav, Ora’h Haïm 184:1",
-          "url": "https://www.sefaria.org/Shulchan_Arukh_HaRav%2C_Orach_Chayim.184.1"
-        }
       ]
     },
     {
@@ -117,16 +87,6 @@
       "biography": "Décisionnaire et auteur de l’Arukh HaShulchan, organisé selon les sections du Choul’han Aroukh.",
       "works": [
         "Arukh HaShulchan"
-      ],
-      "sources": [
-        {
-          "name": "Arukh HaShulchan, Ora’h Haïm 184:1",
-          "url": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_קפד"
-        },
-        {
-          "name": "Édition Wikisource : CC BY-SA 4.0",
-          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
       ]
     },
     {
@@ -140,12 +100,6 @@
       "biography": "Décisionnaire séfarade, auteur du Kaf Ha‘Haïm sur Ora’h Haïm.",
       "works": [
         "Kaf Ha‘Haïm"
-      ],
-      "sources": [
-        {
-          "name": "Kaf Ha‘Haïm, Ora’h Haïm 184:1",
-          "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.184.1"
-        }
       ]
     },
     {
@@ -159,12 +113,6 @@
       "biography": "Enseignant dont les cours alimentent les études conservées dans Notion.",
       "works": [
         "Cours sur Ora’h Haïm 184 — Birkat Hamazon"
-      ],
-      "sources": [
-        {
-          "name": "Cours Notion — Seif 1",
-          "url": "https://app.notion.com/p/41d2e77d2a2081ed86dcc86d291c5613"
-        }
       ]
     },
     {
@@ -178,12 +126,6 @@
       "biography": "Synthèses et éclairages pédagogiques rédigés pour accompagner l’étude dans l’application.",
       "works": [
         "Synthèses pédagogiques Limoud Me"
-      ],
-      "sources": [
-        {
-          "name": "Référentiel pédagogique Limoud Me",
-          "url": "./referentiel.html"
-        }
       ]
     },
     {
@@ -198,12 +140,6 @@
       "biography": "Décisionnaire et philosophe, auteur du Michné Torah.",
       "works": [
         "Michné Torah"
-      ],
-      "sources": [
-        {
-          "name": "Michné Torah, Hilkhot Berakhot 4:1",
-          "url": "https://www.sefaria.org/Mishneh_Torah%2C_Blessings.4.1"
-        }
       ]
     },
     {
@@ -218,12 +154,6 @@
       "biography": "Décisionnaire et talmudiste, auteur des Tosafot HaRosh et du Piskei HaRosh.",
       "works": [
         "Piskei HaRosh"
-      ],
-      "sources": [
-        {
-          "name": "Choul’han Aroukh, Ora’h Haïm 184:1",
-          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
-        }
       ]
     },
     {
@@ -237,12 +167,6 @@
       "biography": "Rabbin et commentateur, cité par le Choul’han Aroukh parmi les avis sur le retour au lieu du repas.",
       "works": [
         "Commentaire sur le Rif"
-      ],
-      "sources": [
-        {
-          "name": "Choul’han Aroukh, Ora’h Haïm 184:1",
-          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
-        }
       ]
     }
   ]
