@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "authors": [
+    {
+      "id": "joseph-karo",
+      "french": "Rabbi Yosef Karo",
+      "hebrew": "רַבִּי יוֹסֵף קָארוֹ",
+      "aliases": [
+        "Maran",
+        "Beit Yossef"
+      ],
+      "period": "XVIe siècle",
+      "biography": "Décisionnaire séfarade, auteur du Choul’han Aroukh et du Beit Yossef.",
+      "works": [
+        "Choul’han Aroukh",
+        "Beit Yossef"
+      ],
+      "sources": [
+        {
+          "name": "Choul’han Aroukh, Ora’h Haïm 184:1",
+          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+        }
+      ]
+    },
+    {
+      "id": "moshe-isserles",
+      "french": "Rabbi Moshe Isserles",
+      "hebrew": "רַבִּי מֹשֶׁה אִיסֶרְלִישׁ",
+      "aliases": [
+        "Rama",
+        "Rema"
+      ],
+      "period": "XVIe siècle",
+      "biography": "Décisionnaire ashkénaze, dont les gloses sont intégrées au Choul’han Aroukh.",
+      "works": [
+        "Hagahot ha-Rama"
+      ],
+      "sources": [
+        {
+          "name": "Glose du Rama, Ora’h Haïm 184:1",
+          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+        }
+      ]
+    },
+    {
+      "id": "avraham-gombiner",
+      "french": "Rabbi Avraham Gombiner",
+      "hebrew": "רַבִּי אַבְרָהָם גוֹמְבִּינֶר",
+      "aliases": [
+        "Maguen Avraham"
+      ],
+      "period": "XVIIe siècle",
+      "biography": "Décisionnaire polonais, connu pour son commentaire Maguen Avraham sur Ora’h Haïm.",
+      "works": [
+        "Maguen Avraham"
+      ],
+      "sources": [
+        {
+          "name": "Maguen Avraham 184:1",
+          "url": "https://www.sefaria.org/Magen_Avraham.184.1"
+        }
+      ]
+    },
+    {
+      "id": "israel-meir-kagan",
+      "french": "Rabbi Israël Meïr Kagan",
+      "hebrew": "רַבִּי יִשְׂרָאֵל מֵאִיר הַכֹּהֵן",
+      "aliases": [
+        "‘Hafets ‘Haïm",
+        "Chafetz Chaim",
+        "Michna Beroura"
+      ],
+      "period": "XIXe–XXe siècles",
+      "biography": "Décisionnaire et auteur du Michna Beroura, commentaire du Choul’han Aroukh Ora’h Haïm.",
+      "works": [
+        "Michna Beroura",
+        "‘Hafets ‘Haïm",
+        "Ahavat ‘Hessed"
+      ],
+      "sources": [
+        {
+          "name": "Michna Beroura 184:1–7",
+          "url": "https://www.sefaria.org/Mishnah_Berurah.184.1-7"
+        }
+      ]
+    },
+    {
+      "id": "shneur-zalman",
+      "french": "Rabbi Chnéour Zalman de Liadi",
+      "hebrew": "רַבִּי שְׁנֵיאוֹר זַלְמָן מִלִּיאַדִי",
+      "aliases": [
+        "Admour Hazaken",
+        "Ba‘al HaTanya",
+        "Choul’han Aroukh Harav"
+      ],
+      "period": "XVIIIe–XIXe siècles",
+      "biography": "Auteur du Choul’han Aroukh Harav et fondateur du mouvement Habad.",
+      "works": [
+        "Choul’han Aroukh Harav",
+        "Tanya"
+      ],
+      "sources": [
+        {
+          "name": "Choul’han Aroukh Harav, Ora’h Haïm 184:1",
+          "url": "https://www.sefaria.org/Shulchan_Arukh_HaRav%2C_Orach_Chayim.184.1"
+        }
+      ]
+    },
+    {
+      "id": "yechiel-michel-epstein",
+      "french": "Rabbi Yechiel Michel Epstein",
+      "hebrew": "רַבִּי יְחִיאֵל מִיכְל עֶפְּשְׁטֵיין",
+      "aliases": [
+        "Arukh HaShulchan"
+      ],
+      "period": "XIXe–XXe siècles",
+      "biography": "Décisionnaire et auteur de l’Arukh HaShulchan, organisé selon les sections du Choul’han Aroukh.",
+      "works": [
+        "Arukh HaShulchan"
+      ],
+      "sources": [
+        {
+          "name": "Arukh HaShulchan, Ora’h Haïm 184:1",
+          "url": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_קפד"
+        },
+        {
+          "name": "Édition Wikisource : CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "id": "yaakov-chaim-sofer",
+      "french": "Rabbi Yaakov ‘Haïm Sofer",
+      "hebrew": "רַבִּי יַעֲקֹב חַיִּים סוֹפֵר",
+      "aliases": [
+        "Kaf Ha‘Haïm"
+      ],
+      "period": "XIXe–XXe siècles",
+      "biography": "Décisionnaire séfarade, auteur du Kaf Ha‘Haïm sur Ora’h Haïm.",
+      "works": [
+        "Kaf Ha‘Haïm"
+      ],
+      "sources": [
+        {
+          "name": "Kaf Ha‘Haïm, Ora’h Haïm 184:1",
+          "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.184.1"
+        }
+      ]
+    },
+    {
+      "id": "dan-mimran",
+      "french": "Rav Dan Mimran",
+      "hebrew": "",
+      "aliases": [
+        "Rav Mimran"
+      ],
+      "period": "",
+      "biography": "Enseignant dont les cours alimentent les études conservées dans Notion.",
+      "works": [
+        "Cours sur Ora’h Haïm 184 — Birkat Hamazon"
+      ],
+      "sources": [
+        {
+          "name": "Cours Notion — Seif 1",
+          "url": "https://app.notion.com/p/41d2e77d2a2081ed86dcc86d291c5613"
+        }
+      ]
+    },
+    {
+      "id": "limoud-me",
+      "french": "Limoud Me",
+      "hebrew": "",
+      "aliases": [
+        "Équipe éditoriale Limoud Me"
+      ],
+      "period": "",
+      "biography": "Synthèses et éclairages pédagogiques rédigés pour accompagner l’étude dans l’application.",
+      "works": [
+        "Synthèses pédagogiques Limoud Me"
+      ],
+      "sources": [
+        {
+          "name": "Référentiel pédagogique Limoud Me",
+          "url": "./referentiel.html"
+        }
+      ]
+    },
+    {
+      "id": "moshe-maimonides",
+      "french": "Rabbi Moshe ben Maïmon",
+      "hebrew": "רַבִּי מֹשֶׁה בֶּן מַיְמוֹן",
+      "aliases": [
+        "Rambam",
+        "Maïmonide"
+      ],
+      "period": "XIIe–XIIIe siècles",
+      "biography": "Décisionnaire et philosophe, auteur du Michné Torah.",
+      "works": [
+        "Michné Torah"
+      ],
+      "sources": [
+        {
+          "name": "Michné Torah, Hilkhot Berakhot 4:1",
+          "url": "https://www.sefaria.org/Mishneh_Torah%2C_Blessings.4.1"
+        }
+      ]
+    },
+    {
+      "id": "asher-ben-yechiel",
+      "french": "Rabbi Asher ben Yechiel",
+      "hebrew": "רַבִּי אַשֵׁר בֶּן יְחִיאֵל",
+      "aliases": [
+        "Roch",
+        "Rosh"
+      ],
+      "period": "XIIIe–XIVe siècles",
+      "biography": "Décisionnaire et talmudiste, auteur des Tosafot HaRosh et du Piskei HaRosh.",
+      "works": [
+        "Piskei HaRosh"
+      ],
+      "sources": [
+        {
+          "name": "Choul’han Aroukh, Ora’h Haïm 184:1",
+          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+        }
+      ]
+    },
+    {
+      "id": "yonah-gerondi",
+      "french": "Rabbi Yona de Gérone",
+      "hebrew": "רַבִּי יוֹנָה גִּירוֹנְדִי",
+      "aliases": [
+        "Rabbénou Yona"
+      ],
+      "period": "XIIIe siècle",
+      "biography": "Rabbin et commentateur, cité par le Choul’han Aroukh parmi les avis sur le retour au lieu du repas.",
+      "works": [
+        "Commentaire sur le Rif"
+      ],
+      "sources": [
+        {
+          "name": "Choul’han Aroukh, Ora’h Haïm 184:1",
+          "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.184.1"
+        }
+      ]
+    }
+  ]
+}
