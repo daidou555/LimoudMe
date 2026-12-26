@@ -129,7 +129,25 @@
                 "Permis"
               ]
             ]
-          }
+          },
+          "studySources": [
+            {
+              "id": "mishna-berakhot-8-7",
+              "relation": "La Michna met en scène le retour au lieu du repas après un oubli."
+            },
+            {
+              "id": "gemara-berakhot-51b",
+              "relation": "La Guemara traite de la posture au moment de réciter le Birkat Hamazon."
+            },
+            {
+              "id": "gemara-berakhot-53b",
+              "relation": "La Guemara distingue le départ par oubli du départ volontaire."
+            },
+            {
+              "id": "rambam-berakhot-4-1",
+              "relation": "Le Rambam rassemble la règle du lieu, du déplacement et de la conduite a priori."
+            }
+          ]
         },
         {
           "id": "p2",

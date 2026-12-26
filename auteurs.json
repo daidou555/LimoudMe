@@ -168,6 +168,22 @@
       "works": [
         "Commentaire sur le Rif"
       ]
+    },
+    {
+      "id": "rashi",
+      "french": "Rabbi Chlomo Yits’haki (Rachi)",
+      "hebrew": "רַבִּי שְׁלֹמֹה יִצְחָקִי",
+      "aliases": [
+        "Rachi",
+        "Rashi",
+        "רש״י"
+      ],
+      "period": "XIe siècle",
+      "biography": "Commentateur médiéval majeur de la Torah et du Talmud.",
+      "works": [
+        "Commentaire sur le Talmud",
+        "Commentaire sur la Torah"
+      ]
     }
   ]
 }
