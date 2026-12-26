@@ -16,26 +16,19 @@
     "passages": [
       {
         "id": "p1",
-        "kind": "Guemara",
-        "title": "Celui qui mange en marchant",
-        "text": "אָמַר רַבִּי אֲבָהוּ, וְאָמְרִי לַהּ בְּמַתְנִיתָא תָּנָא: הָאוֹכֵל וּמְהַלֵּךְ מְבָרֵךְ מְעוּמָּד, וּכְשֶׁהוּא אוֹכֵל מְעוּמָּד — מְבָרֵךְ מְיוּשָּׁב, וּכְשֶׁהוּא מֵיסֵב וְאוֹכֵל — יוֹשֵׁב וּמְבָרֵךְ. וְהִלְכְתָּא בְּכוּלְּהוּ יוֹשֵׁב וּמְבָרֵךְ.",
+        "kind": "Michna",
+        "title": "Oubli du Birkat Hamazon",
+        "text": "מִי שֶׁאָכַל, וְשָׁכַח וְלֹא בֵּירַךְ. בֵּית שַׁמַּאי אוֹמְרִים: יַחְזוֹר לִמְקוֹמוֹ וִיבָרֵךְ. וּבֵית הִלֵּל אוֹמְרִים: יְבָרֵךְ בִּמְקוֹם שֶׁנִּזְכַּר. וְעַד מָתַי מְבָרֵךְ? — עַד כְּדֵי שֶׁיִּתְעַכֵּל הַמָּזוֹן שֶׁבְּמֵעָיו.",
         "translation": [
-          "Rabbi Abbahu a dit — certains l’enseignent dans une baraïta : celui qui mange en marchant récite la bénédiction debout ; celui qui mange debout récite la bénédiction assis ; celui qui mange accoudé s’assied et bénit. Et la halakha est que, dans tous ces cas, il s’assied et bénit."
+          "Celui qui a mangé, a oublié et n’a pas béni. Beit Chamaï disent : il retournera à son endroit et bénira. Beit Hillel disent : il bénira à l’endroit où il s’en est souvenu. Et jusqu’à quand bénit-il ? Jusqu’à ce que la nourriture soit digérée dans ses entrailles."
         ],
-        "explanation": "Ce passage précise la posture attendue pour le Birkat Hamazon. Il ne suffit pas à lui seul à établir que le lieu est défini par les quatre amot ou par les limites d’une pièce.",
-        "rashi": [
-          {
-            "text": "מסב – במטה דרך הסבה:\nוהלכתא בכולהו יושב ומברך:",
-            "translation": "« Accoudé » : installé sur un lit selon la manière de s’accouder. Et la halakha est que, dans tous ces cas, il s’assied et bénit.",
-            "explanation": "Rachi explicite la posture décrite par le terme מֵיסֵב.",
-            "authorId": "rashi",
-            "work": "Commentaire de Rachi sur Berakhot",
-            "reference": "Berakhot 51b"
-          }
-        ]
+        "explanation": "Cette Michna est le point de départ de la discussion de Berakhot 53b. Le mot וְשָׁכַח est déterminant.",
+        "rashi": []
       }
     ],
-    "summary": [],
+    "summary": [
+      "La Michna oppose Beit Chamaï et Beit Hillel en cas d’oubli."
+    ],
     "quiz": []
   },
   "sources": [
