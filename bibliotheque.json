@@ -126,6 +126,37 @@
               ]
             }
           ]
+        },
+        {
+          "id": "michna-beroura",
+          "label": "Michna Beroura",
+          "hebrew": "משנה ברורה",
+          "children": [
+            {
+              "id": "orah-haim",
+              "label": "Ora’h Haïm",
+              "hebrew": "אורח חיים",
+              "children": [
+                {
+                  "id": "birkat-hamazon",
+                  "label": "Birkat Hamazon",
+                  "hebrew": "ברכת המזון",
+                  "children": [
+                    {
+                      "id": "184",
+                      "label": "Siman 184 — סימן קפ״ד",
+                      "courses": [
+                        {
+                          "id": "michna-beroura-oc-184",
+                          "file": "etude/halakha/michna-beroura/orah-haim/184.json"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
