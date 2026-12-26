@@ -11,33 +11,102 @@
     "id": "184",
     "name": "סימן קפ״ד — Birkat Hamazon"
   },
-  "catalogNote": "Étude progressive : début du סעיף א et du ס״ק א uniquement. Textes classiques, traduction originale Limoud Me. Texte consonantique vérifié sur Sefaria ; vocalisation à compléter.",
+  "catalogNote": "סעיף א intégral et Michna Beroura ס״ק א–ז. Texte consonantique vérifié sur Sefaria ; vocalisation éditoriale Limoud Me, non issue d’une édition vocalisée de référence. Traductions originales.",
   "units": [
     {
       "id": "michna-beroura-oc-184-1",
-      "name": "סעיף א — Le lieu du Birkat Hamazon (début)",
+      "name": "סעיף א — Le lieu du Birkat Hamazon",
       "passages": [
         {
           "id": "p1",
           "kind": "Choul’han Aroukh",
           "title": "Réciter la bénédiction au lieu du repas",
-          "text": "מי שאוכל במקום אחד צריך לברך קודם שיעקר ממקומו",
+          "text": "מִי שֶׁאוֹכֵל בְּמָקוֹם אֶחָד צָרִיךְ לְבָרֵךְ קֹדֶם שֶׁיַּעֲקֹר מִמְּקוֹמוֹ (הַגָּה: וְעַיֵּן לְעֵיל סִי׳ קע״ח).",
           "translation": [
-            "Celui qui mange à un endroit doit réciter la bénédiction avant de quitter cet endroit."
+            "Celui qui mange à un endroit doit réciter la bénédiction avant de quitter cet endroit.",
+            "(Glose du Rama : voir plus haut, siman 178.)"
           ],
-          "explanation": "Le Birkat Hamazon est lié au lieu du repas. La suite du סעיף examine les conséquences d’un départ sans bénédiction.",
+          "explanation": "Le lieu du repas ne se réduit pas à la chaise occupée. Le Michna Beroura précise les limites spatiales et les exceptions.",
           "rashi": [
             {
-              "text": "(א) קודם שיעקור - ומפינה לפינה אפילו הבית גדול מותר ואפילו כשאין רואה מקומו הראשון",
-              "translation": "(1) Avant de quitter son endroit — Il est permis de passer d’un coin à un autre, même si la pièce est grande, et même si l’on ne voit pas son endroit initial.",
-              "explanation": "**Il ne faut pas confondre le lieu du repas avec la chaise occupée.** On peut se déplacer dans la même pièce. Les conditions concernant une autre pièce seront étudiées dans la suite du commentaire."
+              "text": "(א) קֹדֶם שֶׁיַּעֲקֹר — וּמִפִּנָּה לְפִנָּה אֲפִלּוּ הַבַּיִת גָּדוֹל מֻתָּר וַאֲפִלּוּ כְּשֶׁאֵין רוֹאֶה מְקוֹמוֹ הָרִאשׁוֹן כְּגוֹן אֲחוֹרֵי הַפָּארָא״וָון וְכַיּוֹצֵא בָּזֶה, וְאִם הָיָה לוֹ מְנִיעָה שֶׁלֹּא יוּכַל לְבָרֵךְ בְּהַחֶדֶר שֶׁאָכַל מֻתָּר לְבָרֵךְ בְּחֶדֶר שֶׁסָּמוּךְ לוֹ אִם יָכוֹל לִרְאוֹת מְקוֹמוֹ שֶׁאָכַל, וְאִם דַּעְתּוֹ הָיָה בִּשְׁעַת בִּרְכַּת הַמּוֹצִיא לְבָרֵךְ בְּחֶדֶר אַחֵר בְּבַיִת זֶה אֶפְשָׁר דְּיֵשׁ לְהָקֵל בִּשְׁעַת הַדְּחַק [כְּגוֹן שֶׁמְּקוֹם שֶׁאָכַל אֵינוֹ נָקִי לְבָרֵךְ שָׁם] אֲפִלּוּ אֵינוֹ רוֹאֶה מְקוֹמוֹ הָרִאשׁוֹן.",
+              "translation": "Avant de quitter son endroit — Il est permis de passer d’un coin à l’autre, même si la pièce est grande et même si l’on ne voit pas son endroit initial, par exemple derrière un paravent ou quelque chose de semblable. Si un empêchement ne lui permet pas de bénir dans la pièce où il a mangé, il est permis de bénir dans une pièce attenante s’il peut voir l’endroit où il a mangé. Si, au moment de la bénédiction Hamotsi, il avait l’intention de bénir dans une autre pièce de cette maison, il est possible d’être indulgent en cas de nécessité [par exemple si le lieu où il a mangé n’est pas propre pour y bénir], même s’il ne voit pas son endroit initial.",
+              "explanation": "### Trois situations\n\n- Même pièce : déplacement permis, même derrière un paravent.\n- Pièce attenante : en cas d’empêchement, avec visibilité du lieu initial.\n- Autre pièce de la maison : possibilité d’indulgence en cas de nécessité si l’intention existait dès Hamotsi. Le mot **אֶפְשָׁר** indique une possibilité, non une permission catégorique."
+            },
+            {
+              "text": "(ב) מִמְּקוֹמוֹ — וְכָל ד׳ אַמּוֹת מִמְּקוֹם אֲכִילָתוֹ חָשִׁיב מָקוֹם אֶחָד וְיוּכַל לְהַעְתִּיק מִמְּקוֹמוֹ עַל יְדֵי מְנִיעָה קְטַנָּה.",
+              "translation": "De son endroit — Tout l’espace des quatre coudées autour du lieu où il a mangé est considéré comme un seul endroit, et il pourra se déplacer de sa place en raison d’un petit empêchement.",
+              "explanation": "Les quatre coudées constituent ici une unité spatiale halakhique. Un empêchement même mineur suffit pour ce déplacement."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "Choul’han Aroukh",
+          "title": "Départ volontaire",
+          "text": "וְאִם יָצָא מִמְּקוֹמוֹ וְלֹא בֵרַךְ, אִם הָיָה בְּמֵזִיד יַחֲזוֹר לִמְקוֹמוֹ וִיבָרֵךְ, וְאִם בֵּרַךְ בְּמָקוֹם שֶׁנִּזְכַּר יָצָא.",
+          "translation": [
+            "S’il a quitté son endroit sans bénir, s’il l’a fait volontairement, il retournera à son endroit et bénira ; s’il a béni à l’endroit où il s’en est souvenu, il est quitte."
+          ],
+          "explanation": "Le retour est requis a priori selon ce passage. La validité après coup est discutée dans la glose suivante.",
+          "rashi": [
+            {
+              "text": "(ג) יַחֲזוֹר לִמְקוֹמוֹ — אֲפִלּוּ כְּבָר הָלַךְ בַּדֶּרֶךְ לְמֵרָחוֹק כַּמָּה מִילִין, אִם לֹא שֶׁהוּא רָחוֹק כָּל כָּךְ שֶׁעַד שֶׁיַּחֲזוֹר לִמְקוֹמוֹ יִתְעַכֵּל הַמָּזוֹן וְיַפְסִיד בִּרְכָתוֹ לְגַמְרֵי, יְבָרֵךְ כָּאן.",
+              "translation": "Il retournera à son endroit — Même s’il a déjà parcouru plusieurs milles au loin sur la route, sauf s’il est si éloigné que, le temps de revenir à son endroit, la nourriture sera digérée et il perdra entièrement sa bénédiction ; il bénira ici.",
+              "explanation": "La préservation de la possibilité de bénir prime sur le retour au lieu initial."
+            },
+            {
+              "text": "(ד) יָצָא — הַיְנוּ אֲפִלּוּ הָיָה מֵזִיד בַּעֲקִירָתוֹ וְגַם הֵזִיד עַתָּה בַּבְּרָכָה, דְּהַיְנוּ שֶׁיָּדַע הַדִּין שֶׁצָּרִיךְ לַחֲזוֹר לִמְקוֹמוֹ וְנִתְעַצֵּל בָּזֶה, אֲפִלּוּ הָכִי יָצָא בְּדִיעֲבַד.",
+              "translation": "Il est quitte — C’est-à-dire même s’il a quitté volontairement son endroit et a également agi volontairement à présent lors de la bénédiction, c’est-à-dire qu’il connaissait la règle exigeant de retourner à son endroit et a fait preuve de paresse à cet égard ; malgré cela, il est quitte après coup.",
+              "explanation": "**בְּדִיעֲבַד** : validité après coup, à distinguer de la conduite prescrite initialement."
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "Choul’han Aroukh",
+          "title": "La divergence entre Rambam et Roch",
+          "text": "הַגָּה: וְדַוְקָא לְדַעַת הָרַמְבַּ״ם, אֲבָל לְדַעַת הָרֹא״שׁ דְּסָבַר לֵיהּ דְּאַף בְּשׁוֹגֵג יַחֲזוֹר לִמְקוֹמוֹ לְכַתְּחִלָּה, בְּמֵזִיד אַף בְּדִיעֲבַד לֹא יָצָא [טוּר].",
+          "translation": [
+            "Glose : et cela précisément selon l’avis du Rambam. Mais selon l’avis du Roch, qui considère que même en cas d’inadvertance il doit retourner à son endroit a priori, en cas de départ volontaire il n’est pas quitte même après coup [Tour]."
+          ],
+          "explanation": "Le Rama expose la conséquence plus stricte de l’avis du Roch. Le Michna Beroura précise ensuite la décision pratique des décisionnaires postérieurs.",
+          "rashi": [
+            {
+              "text": "(ה) לְדַעַת הָרַמְבַּ״ם — רוֹצֶה לוֹמַר דְּסָבַר לֵיהּ בְּסָמוּךְ דִּבְשׁוֹגֵג אַף לְכַתְּחִלָּה יוּכַל לְבָרֵךְ בְּמָקוֹם שֶׁנִּזְכַּר, דַּי לָנוּ אִם נַחְמִיר בְּמֵזִיד בִּלְכַתְּחִלָּה שֶׁצָּרִיךְ לַחֲזוֹר לִמְקוֹמוֹ, אֲבָל לְדַעַת הָרֹא״שׁ דְּאַף בְּשׁוֹגֵג צָרִיךְ לְכַתְּחִלָּה לַחֲזוֹר לִמְקוֹמוֹ מִסְתַּבְּרָא דִּבְמֵזִיד מַחְמִירִינַן טְפֵי דְּאַף בְּדִיעֲבַד לֹא יָצָא. וּלְעִנְיַן הֲלָכָה הִסְכִּימוּ הָאַחֲרוֹנִים דְּאֵין צָרִיךְ לַחֲזוֹר וּלְבָרֵךְ אֲפִלּוּ הָיָה מֵזִיד בַּהֲלִיכָה וּבַבְּרָכָה כַּנִּזְכָּר לְעֵיל בִּסְעִיף קָטָן ד׳.",
+              "translation": "Selon l’avis du Rambam — Cela signifie qu’il considère, comme indiqué ci-après, qu’en cas d’inadvertance on peut même a priori bénir à l’endroit où l’on s’en est souvenu. Il nous suffit donc d’être rigoureux en cas de départ volontaire a priori, en exigeant le retour à son endroit. Mais selon le Roch, pour qui même en cas d’inadvertance il faut a priori retourner à son endroit, il est logique d’être plus rigoureux en cas de départ volontaire, de sorte que même après coup on n’est pas quitte. Quant à la halakha, les décisionnaires postérieurs se sont accordés sur le fait qu’il n’est pas nécessaire de bénir de nouveau, même si l’on a agi volontairement dans le départ et dans la bénédiction, comme indiqué plus haut au paragraphe 4.",
+              "explanation": "Le raisonnement compare les degrés de rigueur. **En pratique, si la bénédiction a déjà été récitée, le Michna Beroura indique de ne pas la répéter**, même en cas de double faute volontaire."
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "Choul’han Aroukh",
+          "title": "Départ par inadvertance",
+          "text": "וְאִם הָיָה בְּשׁוֹגֵג, לְהָרַמְבַּ״ם יְבָרֵךְ בְּמָקוֹם שֶׁנִּזְכַּר, וּלְהָרַ״ר יוֹנָה וְהָרֹא״שׁ גַּם הוּא יַחֲזוֹר לִמְקוֹמוֹ וִיבָרֵךְ.",
+          "translation": [
+            "Et si c’était par inadvertance, selon le Rambam il bénira à l’endroit où il s’en est souvenu ; selon Rabbénou Yona et le Roch, lui aussi retournera à son endroit et bénira."
+          ],
+          "explanation": "Le désaccord concerne ici la conduite à adopter avant d’avoir récité la bénédiction.",
+          "rashi": [
+            {
+              "text": "(ו) יְבָרֵךְ בְּמָקוֹם שֶׁנִּזְכַּר — וּמִכָּל מָקוֹם גַּם לְדֵעָה זוֹ אִם חָזַר הֲרֵי זֶה מְשֻׁבָּח אֶלָּא דְּאֵינוֹ מְחֻיָּב בַּדָּבָר.",
+              "translation": "Il bénira à l’endroit où il s’en est souvenu — Néanmoins, même selon cet avis, s’il est retourné, cela est digne d’éloge ; simplement, il n’y est pas obligé.",
+              "explanation": "Selon le Rambam, le retour est méritoire mais non obligatoire en cas d’inadvertance."
+            },
+            {
+              "text": "(ז) יַחֲזוֹר לִמְקוֹמוֹ וִיבָרֵךְ — וְכָתְבוּ הָאַחֲרוֹנִים דְּכֵן נָכוֹן לִנְהֹג לְמַעֲשֶׂה אִם לֹא שֶׁהוּא שְׁעַת הַדְּחַק דְּאָז יוּכַל לִסְמֹךְ אַסְּבָרָא רִאשׁוֹנָה.",
+              "translation": "Il retournera à son endroit et bénira — Les décisionnaires postérieurs ont écrit qu’il convient d’agir ainsi en pratique, sauf en cas de nécessité, où il pourra s’appuyer sur le premier avis.",
+              "explanation": "Le Michna Beroura privilégie le retour en pratique, mais permet de s’appuyer sur le Rambam en cas de nécessité."
             }
           ]
         }
       ],
       "summary": [
-        "Le Birkat Hamazon doit être récité avant de quitter le lieu du repas.",
-        "Le Michna Beroura permet de changer de coin dans la même pièce, même sans voir sa place initiale."
+        "Réciter le Birkat Hamazon au lieu du repas ; un déplacement dans la même pièce est permis.",
+        "En cas de départ volontaire, revenir, sauf si le délai ferait perdre la possibilité de bénir.",
+        "Après une bénédiction déjà récitée ailleurs, ne pas la répéter selon la décision rapportée par le Michna Beroura.",
+        "En cas d’oubli, privilégier le retour ; en cas de nécessité, s’appuyer sur le Rambam."
       ],
       "quiz": [
         {
@@ -49,6 +118,36 @@
           ],
           "correct": 0,
           "feedback": "Le Michna Beroura autorise le déplacement d’un coin à l’autre."
+        },
+        {
+          "id": "q2",
+          "prompt": "Si le retour risque de faire perdre entièrement la possibilité de bénir, que faire ?",
+          "options": [
+            "Bénir sur place",
+            "Revenir malgré tout"
+          ],
+          "correct": 0,
+          "feedback": "Le commentaire ג privilégie la possibilité de réciter la bénédiction."
+        },
+        {
+          "id": "q3",
+          "prompt": "Après un départ par inadvertance, quelle conduite le Michna Beroura privilégie-t-il ?",
+          "options": [
+            "Revenir si possible",
+            "Ne jamais revenir"
+          ],
+          "correct": 0,
+          "feedback": "Le commentaire ז recommande le retour, sauf en cas de nécessité."
+        },
+        {
+          "id": "q4",
+          "prompt": "Faut-il répéter une bénédiction déjà récitée ailleurs après un départ volontaire ?",
+          "options": [
+            "Oui systématiquement",
+            "Non selon la décision rapportée au commentaire ה"
+          ],
+          "correct": 1,
+          "feedback": "Les décisionnaires postérieurs cités ne demandent pas de répéter la bénédiction."
         }
       ]
     }
