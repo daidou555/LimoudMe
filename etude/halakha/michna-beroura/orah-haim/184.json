@@ -26,7 +26,7 @@
             "Celui qui mange à un endroit doit réciter la bénédiction avant de quitter cet endroit.",
             "(Glose du Rama : voir plus haut, siman 178.)"
           ],
-          "explanation": "Le lieu du repas ne se réduit pas à la chaise occupée. Le Michna Beroura précise les limites spatiales et les exceptions.",
+          "explanation": "Le lieu du repas ne se réduit pas à la chaise occupée. Le Michna Beroura précise les limites spatiales et les exceptions.\n\n### Que signifie מְקוֹמוֹ (son endroit) ?\n\nIl faut distinguer deux questions : **la définition du lieu du repas** (הַגְדָּרַת הַמָּקוֹם) et les conséquences d’un véritable changement de lieu (שִׁנּוּי מָקוֹם), étudiées dans les passages suivants.\n\nLe Michna Beroura (§1) permet de bénir dans un autre coin de la même pièce, même sans voir sa place initiale. Au §2, il considère les quatre amot autour du repas comme un même lieu et mentionne un petit empêchement. Les quatre amot ne constituent donc pas une limite absolue à l’intérieur d’une pièce.\n\n### Définition du lieu et conduite initiale\n\nLe Kaf Ha’haïm ajoute une exigence : même dans une seule pièce, il faut une raison pour s’éloigner de l’endroit précis du repas. Cette exigence ne signifie pas nécessairement que l’autre coin constitue juridiquement un autre lieu.\n\n**Exemple :** passer de la table au canapé dans la même pièce est permis selon la lecture du Michna Beroura. Selon le Kaf Ha’haïm, on reste à table sans besoin particulier ; une gêne réelle peut justifier le déplacement. Il ne s’agit pas d’une opposition systématique entre Séfarades et Ashkénazes.\n\nL’application particulière des quatre amot aux espaces ouverts est évoquée dans notre cours du Rav Mimran ; sa source classique exacte reste à confirmer.",
           "rashi": [
             {
               "text": "(א) קֹדֶם שֶׁיַּעֲקֹר — וּמִפִּנָּה לְפִנָּה אֲפִלּוּ הַבַּיִת גָּדוֹל מֻתָּר וַאֲפִלּוּ כְּשֶׁאֵין רוֹאֶה מְקוֹמוֹ הָרִאשׁוֹן כְּגוֹן אֲחוֹרֵי הַפָּארָא״וָון וְכַיּוֹצֵא בָּזֶה, וְאִם הָיָה לוֹ מְנִיעָה שֶׁלֹּא יוּכַל לְבָרֵךְ בְּהַחֶדֶר שֶׁאָכַל מֻתָּר לְבָרֵךְ בְּחֶדֶר שֶׁסָּמוּךְ לוֹ אִם יָכוֹל לִרְאוֹת מְקוֹמוֹ שֶׁאָכַל, וְאִם דַּעְתּוֹ הָיָה בִּשְׁעַת בִּרְכַּת הַמּוֹצִיא לְבָרֵךְ בְּחֶדֶר אַחֵר בְּבַיִת זֶה אֶפְשָׁר דְּיֵשׁ לְהָקֵל בִּשְׁעַת הַדְּחַק [כְּגוֹן שֶׁמְּקוֹם שֶׁאָכַל אֵינוֹ נָקִי לְבָרֵךְ שָׁם] אֲפִלּוּ אֵינוֹ רוֹאֶה מְקוֹמוֹ הָרִאשׁוֹן.",
@@ -106,10 +106,30 @@
               "authorId": "limoud-me",
               "work": "Note de recherche",
               "reference": "Étude du siman 184, seif 1",
-              "attribution": "course-summary",
-              "explanation": "**Point à vérifier :** la source classique exacte appliquant la distinction entre espace ouvert et espace fermé n’est pas encore identifiée. Cette question reste ouverte."
+              "explanation": "**Point à vérifier :** la source classique exacte appliquant la distinction entre espace ouvert et espace fermé n’est pas encore identifiée. Cette question reste ouverte.\n\n**Rav Ovadia Yossef :** son avis précis sur le déplacement sans nécessité dans une même pièce n’a pas été établi. Ne pas déduire cet avis de sa position sur le retour après un départ involontaire, qui relève d’une autre question."
             }
-          ]
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Déplacement à l’intérieur d’une même pièce",
+            "headers": [
+              "Situation",
+              "Michna Beroura",
+              "Kaf Ha’haïm"
+            ],
+            "rows": [
+              [
+                "Autre coin sans besoin",
+                "Permis",
+                "Rester à sa place"
+              ],
+              [
+                "Autre coin avec besoin",
+                "Permis",
+                "Permis"
+              ]
+            ]
+          }
         },
         {
           "id": "p2",
@@ -224,7 +244,7 @@
         }
       ],
       "summary": [
-        "Réciter le Birkat Hamazon au lieu du repas ; un déplacement dans la même pièce est permis.",
+        "Réciter le Birkat Hamazon au lieu du repas. Le Michna Beroura permet le déplacement dans la même pièce ; le Kaf Ha’haïm exige un besoin pour s’éloigner de sa place initiale. Les quatre amot ne constituent pas une limite absolue dans une même pièce.",
         "En cas de départ volontaire, revenir, sauf si le délai ferait perdre la possibilité de bénir.",
         "Après une bénédiction déjà récitée ailleurs, ne pas la répéter selon la décision rapportée par le Michna Beroura.",
         "En cas d’oubli, privilégier le retour ; en cas de nécessité, s’appuyer sur le Rambam."
@@ -232,7 +252,7 @@
       "quiz": [
         {
           "id": "q1",
-          "prompt": "Peut-on réciter le Birkat Hamazon dans un autre coin de la même pièce ?",
+          "prompt": "Selon le Michna Beroura, peut-on réciter le Birkat Hamazon dans un autre coin de la même pièce ?",
           "options": [
             "Oui, même sans voir sa place initiale.",
             "Non, il faut rester sur sa chaise."
@@ -269,6 +289,16 @@
           ],
           "correct": 1,
           "feedback": "Les décisionnaires postérieurs cités ne demandent pas de répéter la bénédiction."
+        },
+        {
+          "id": "q5",
+          "prompt": "Selon le Kaf Ha’haïm, peut-on quitter sa place initiale sans besoin pour bénir dans la même pièce ?",
+          "options": [
+            "Oui, sans condition",
+            "Non, il faut une raison pour se déplacer"
+          ],
+          "correct": 1,
+          "feedback": "Le Kaf Ha’haïm distingue la permission spatiale de la conduite à adopter sans nécessité."
         }
       ]
     }
