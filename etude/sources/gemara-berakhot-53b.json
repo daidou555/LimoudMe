@@ -26,6 +26,39 @@
         "rashi": []
       },
       {
+        "id": "p3",
+        "kind": "Guemara",
+        "title": "L’objection",
+        "text": "פְּשִׁיטָא, ״וְשָׁכַח״ תְּנַן.",
+        "translation": [
+          "C’est évident : nous avons enseigné « et il a oublié »."
+        ],
+        "explanation": "Pourquoi Rav Zevid précise-t-il ce qui semble déjà explicite ?",
+        "rashi": []
+      },
+      {
+        "id": "p4",
+        "kind": "Guemara",
+        "title": "La portée de l’avis de Beit Chamaï",
+        "text": "מַהוּ דְתֵימָא הוּא הַדִּין אֲפִילּוּ בְּמֵזִיד, וְהַאי דְּקָתָנֵי ״וְשָׁכַח״ — לְהוֹדִיעֲךָ כֹּחָן דְּבֵית שַׁמַּאי. קָמַשְׁמַע לַן.",
+        "translation": [
+          "Tu aurais pu penser que la même règle vaut même en cas de départ volontaire, et que si la Michna enseigne « et il a oublié », c’est pour te faire connaître la portée de l’avis de Beit Chamaï. Il vient nous enseigner le contraire."
+        ],
+        "explanation": "### Deux lectures possibles\n\nLe mot וְשָׁכַח pourrait simplement illustrer la rigueur de Beit Chamaï, même en cas d’oubli, sans exclure une divergence en cas de départ volontaire. Rav Zevid exclut cette lecture : en cas de départ volontaire, les deux écoles exigent le retour.\n\nUne Michna fictive aurait pu ajouter explicitement : אֲבָל בְּמֵזִיד דִּבְרֵי הַכֹּל יַחֲזוֹר לִמְקוֹמוֹ וִיבָרֵךְ. Cette formulation pédagogique n’est pas le texte de la Michna.",
+        "rashi": []
+      },
+      {
+        "id": "p5",
+        "kind": "Guemara",
+        "title": "Le débat de la tour et de la bourse",
+        "text": "תַּנְיָא, אָמְרוּ לָהֶם בֵּית הִלֵּל לְבֵית שַׁמַּאי: לְדִבְרֵיכֶם, מִי שֶׁאָכַל בְּרֹאשׁ הַבִּירָה וְשָׁכַח וְיָרַד וְלֹא בֵּרַךְ, יַחְזוֹר לְרֹאשׁ הַבִּירָה וִיבָרֵךְ?! אָמְרוּ לָהֶן בֵּית שַׁמַּאי לְבֵית הִלֵּל: לְדִבְרֵיכֶם מִי שֶׁשָּׁכַח אַרְנָקִי בְּרֹאשׁ הַבִּירָה לֹא יַעֲלֶה וְיִטְלֶנָּה? לִכְבוֹד עַצְמוֹ הוּא עוֹלֶה, לִכְבוֹד שָׁמַיִם לֹא כׇּל שֶׁכֵּן?!",
+        "translation": [
+          "Il a été enseigné : Beit Hillel dirent à Beit Chamaï : selon vous, celui qui a mangé au sommet de l’édifice, a oublié, est descendu et n’a pas béni, retournera-t-il au sommet de l’édifice et bénira-t-il ? Beit Chamaï dirent à Beit Hillel : selon vous, celui qui a oublié une bourse au sommet de l’édifice ne remontera-t-il pas la prendre ? Pour son propre honneur il monte ; pour l’honneur du Ciel, à plus forte raison !"
+        ],
+        "explanation": "Beit Hillel soulignent l’effort du retour ; Beit Chamaï opposent un kal va’homer à partir de l’effort consenti pour son propre intérêt.",
+        "rashi": []
+      },
+      {
         "id": "p2",
         "kind": "Guemara",
         "title": "Deux étudiants et le lieu de la bénédiction",
@@ -44,6 +77,28 @@
             "reference": "Berakhot 53b"
           }
         ]
+      },
+      {
+        "id": "p6",
+        "kind": "Guemara",
+        "title": "La colombe en or",
+        "text": "רַבָּה בַּר בַּר חָנָה הֲוָה קָאָזֵל בְּשַׁיַּירְתָּא, אֲכַל וְאִשְׁתְּלִי וְלָא בָּרֵיךְ. אֲמַר: הֵיכִי אַעֲבֵיד? אִי אָמֵינָא לְהוּ ״אִנְּשַׁאי לְבָרֵךְ״, אָמְרוּ לִי: בָּרֵיךְ, כׇּל הֵיכָא דִּמְבָרְכַתְּ — לְרַחֲמָנָא מְבָרְכַתְּ. מוּטָב דְּאָמֵינָא לְהוּ: אִנְּשַׁאי יוֹנָה דְּדַהֲבָא. אֲמַר לְהוּ: אִנְטַרוּ לִי, דְּאִנְּשַׁאי יוֹנָה דְּדַהֲבָא. אָזֵיל וּבָרֵיךְ וְאַשְׁכַּח יוֹנָה דְּדַהֲבָא.",
+        "translation": [
+          "Rabba bar bar ‘Hana voyageait avec une caravane. Il mangea, oublia et ne bénit pas. Il dit : comment agir ? Si je leur dis que j’ai oublié de bénir, ils me diront : bénis, où que tu bénisses, c’est le Miséricordieux que tu bénis. Mieux vaut leur dire que j’ai oublié une colombe en or. Il leur dit : attendez-moi, car j’ai oublié une colombe en or. Il alla bénir et trouva une colombe en or."
+        ],
+        "explanation": "Le récit illustre le retour volontairement choisi après un oubli.",
+        "rashi": []
+      },
+      {
+        "id": "p7",
+        "kind": "Guemara",
+        "title": "Pourquoi une colombe ?",
+        "text": "וּמַאי שְׁנָא יוֹנָה? דִּמְתִילִי כְּנֶסֶת יִשְׂרָאֵל לְיוֹנָה. דִּכְתִיב: ״כַּנְפֵי יוֹנָה נֶחְפָּה בַכֶּסֶף וְאֶבְרוֹתֶיהָ בִּירַקְרַק חָרוּץ״ — מָה יוֹנָה אֵינָהּ נִיצּוֹלֶת אֶלָּא בִּכְנָפֶיהָ, אַף יִשְׂרָאֵל אֵינָן נִיצּוֹלִין אֶלָּא בְּמִצְוֹת.",
+        "translation": [
+          "Et pourquoi une colombe ? Parce que l’assemblée d’Israël est comparée à une colombe, comme il est écrit : les ailes de la colombe sont couvertes d’argent et ses plumes d’un or verdâtre. De même que la colombe n’est sauvée que par ses ailes, Israël n’est sauvé que par les mitsvot."
+        ],
+        "explanation": "La Guemara donne le sens symbolique de la colombe.",
+        "rashi": []
       }
     ],
     "summary": [],
