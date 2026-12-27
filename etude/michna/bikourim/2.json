@@ -877,7 +877,8 @@
         "### Deux comparaisons, deux domaines\n\nLe sang humain concerné est comparable au sang du bétail pour le Hechcher, et au sang du chérets pour l’absence de sanction au titre de l’interdiction du sang.",
         "### Hechcher — הֶכְשֵׁר לְקַבֵּל טֻמְאָה\n\nLe contact avec un liquide reconnu, dans les conditions requises, rend un aliment apte à recevoir l’impureté. Il ne le rend pas automatiquement impur. Le schéma du passage illustre ces étapes.",
         "### Les sept liquides — שִׁבְעָה מַשְׁקִין\n\nLa Michna Makhchirin 6,4 énumère la rosée, l’eau, le vin, l’huile, le sang, le lait et le miel d’abeilles.\n\nLe moyen mnémotechnique **יַ״ד שָׁחַ״ט דָּ״ם** correspond à יַיִן (vin), דְּבַשׁ (miel d’abeilles), שֶׁמֶן (huile), חָלָב (lait), טַל (rosée), דָּם (sang), מַיִם (eau). Les catégories et leurs conditions sont définies par la Halakha.",
-        "### La nature de l’interdiction\n\nLe sang du chérets est assimilé à sa chair pour l’interdiction de consommer le chérets. Bartenoura distingue donc l’avertissement au titre du sang de celui au titre du chérets. Il ne s’agit pas d’une permission de consommer ce sang."
+        "### La nature de l’interdiction\n\nLe sang du chérets est assimilé à sa chair pour l’interdiction de consommer le chérets. Bartenoura distingue donc l’avertissement au titre du sang de celui au titre du chérets. Il ne s’agit pas d’une permission de consommer ce sang.",
+        "### Questions de compréhension\n\n- **Pourquoi distinguer les sangs ?** Le sang du bétail est rapproché de l’eau (Devarim 12,16). Le sang humain concerné produit aussi le Hechcher. Le sang du shérèts est assimilé à sa chair : il transmet l’impureté mais ne produit pas le Hechcher (Makhchirin 6,5).\n- **Le Hechcher disparaît-il lorsque l’aliment sèche ?** Non : l’aptitude acquise demeure (Rachi sur Vayikra 11,38).\n- **Peut-on consommer son propre sang ?** Le sang entre les dents est permis ; celui qui s’est séparé du corps est interdit par les Sages, en raison de l’apparence trompeuse (Choul’han Aroukh, Yoré Déa 66,10).\n- **Malkot ou makat mardout ?** Les premières sont une sanction prévue par la Torah. Pour le sang humain séparé, le Rambam mentionne la makat mardout, sanction disciplinaire rabbinique (Maakhalot Assourot 6,2)."
       ],
       "quiz": [
         {
@@ -1407,6 +1408,22 @@
     {
       "name": "Michna Makhchirin 6,4 — sept liquides",
       "url": "https://www.sefaria.org/Mishnah_Makhshirin.6.4"
+    },
+    {
+      "name": "Michna Makhchirin 6,5",
+      "url": "https://www.sefaria.org/Mishnah_Makhshirin.6.5"
+    },
+    {
+      "name": "Rachi sur Vayikra 11,38",
+      "url": "https://www.sefaria.org/Rashi_on_Leviticus.11.38"
+    },
+    {
+      "name": "Rambam, Maakhalot Assourot 6,2",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Forbidden_Foods.6.2"
+    },
+    {
+      "name": "Choul’han Aroukh, Yoré Déa 66,10",
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Yoreh_De'ah.66.10"
     }
   ],
   "commentaryExplanationLabel": "Explication approfondie"
