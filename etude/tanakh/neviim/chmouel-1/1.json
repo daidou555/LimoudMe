@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "domain": "Tanakh",
+  "commentary": "Rachi et Radak",
+  "tractate": {
+    "id": "chmouel-1",
+    "name": "Chmouel I",
+    "hebrew": "שמואל א׳"
+  },
+  "chapter": {
+    "id": "1",
+    "name": "פרק א"
+  },
+  "units": [
+    {
+      "id": "chmouel-1-1",
+      "name": "Chapitre 1 — פרק א",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Verset",
+          "title": "Verset 1 — La famille d’Elkana",
+          "text": "וַיְהִי אִישׁ אֶחָד מִן־הָרָמָתַיִם צוֹפִים מֵהַר אֶפְרָיִם וּשְׁמוֹ אֶלְקָנָה בֶּן־יְרֹחָם בֶּן־אֱלִיהוּא בֶּן־תֹּחוּ בֶן־צוּף אֶפְרָתִֽי׃",
+          "translation": [
+            "Il y avait un homme de Ramatayim-Tsofim, dans la montagne d’Éphraïm, qui se nommait Elkana, fils de Yero’ham, fils d’Elihou, fils de To’hou, fils de Tsouf, Éphratite."
+          ],
+          "explanation": "### Deux lectures complémentaires\n\nRachi souligne la continuité de la transmission : Moché → Yehochoua → Anciens → Juges → Éli → Chmouel. Le Radak rapproche la fin des Choftim du début de Chmouel : deux Lévites résidant dans la montagne d’Éphraïm, mais des conséquences opposées pour Israël.\n\n### Généalogie\n\nLévi → Kehat → Yitshar → Kora’h → Aviasaf → plusieurs générations → Elkana → Chmouel (selon Rachi).\n\n### Vocabulaire\n\n- רָמָה : hauteur ; רָמָתַיִם : deux hauteurs.\n- צוֹפִים : guetteurs ; נָבִיא : prophète.\n- וּשְׁמוֹ : et son nom ; מָסַר : transmettre.\n- נִתְיַחֵס : être rattaché à une lignée.",
+          "rashi": [],
+          "contributions": [
+            {
+              "authorId": "rashi",
+              "work": "Rachi sur Chmouel I",
+              "reference": "1:1:1",
+              "originalText": "וַיְהִי אִישׁ אֶחָד. ״הַכֹּל לְפִי הַסֵּדֶר, מֹשֶׁה מָסַר אֶת הַתּוֹרָה לִיהוֹשֻׁעַ, וִיהוֹשֻׁעַ לִזְקֵנִים, וְשׁוֹפֵט מָסַר לְשׁוֹפֵט, עַד שֶׁהִגִּיעַ לְעֵלִי, וּמִמֶּנּוּ לִשְׁמוּאֵל, כְּמוֹ שֶׁשָּׁנִינוּ (אבות א א): ״וּזְקֵנִים לִנְבִיאִים:",
+              "originalLanguage": "hebrew",
+              "translation": "Tout suit l’ordre : Moché transmit la Torah à Yehochoua, Yehochoua aux Anciens, et chaque juge la transmit au suivant, jusqu’à Éli, puis de lui à Chmouel, comme nous l’avons enseigné (Avot 1:1) : « Et les Anciens aux prophètes. »",
+              "explanation": "La chaîne de transmission relie les Juges à Chmouel.",
+              "sourceUrl": "https://www.sefaria.org/Rashi_on_I_Samuel.1.1.1",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "rashi",
+              "work": "Rachi sur Chmouel I",
+              "reference": "1:1:2",
+              "originalText": "מִן הָרָמָתַיִם צוֹפִים. שְׁתֵּי רָמוֹת הָיוּ, שֶׁצּוֹפוֹת וְרוֹאוֹת זוֹ אֶת זוֹ. וְיוֹנָתָן תִּרְגֵּם: צוֹפִים, ״מִתַּלְמִידֵי נְבִיאַיָא״:",
+              "originalLanguage": "hebrew",
+              "translation": "Il y avait deux hauteurs qui s’observaient et se voyaient l’une l’autre. Yonatan traduit Tsofim : « Parmi les disciples des prophètes. »",
+              "explanation": "Deux lectures : géographique et prophétique. Le verbe לצפות signifie observer.",
+              "sourceUrl": "https://www.sefaria.org/Rashi_on_I_Samuel.1.1.2",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "rashi",
+              "work": "Rachi sur Chmouel I",
+              "reference": "1:1:3",
+              "originalText": "אֶלְקָנָה. לֵוִי הָיָה, מִבְּנֵי אֲבִיאָסָף בֶּן קֹרַח, כֵּן נִתְיַחֵס בְּדִבְרֵי הַיָּמִים (דברי הימים א ה:ח):",
+              "originalLanguage": "hebrew",
+              "translation": "Il était Lévi, descendant d’Aviasaf fils de Kora’h, comme l’établit sa généalogie dans les Chroniques (I Chroniques 5:8, selon la référence de cette édition).",
+              "explanation": "Chmouel descend de Kora’h par une lignée lévitique ; Bamidbar 26:11 précise que les fils de Kora’h ne moururent pas.",
+              "sourceUrl": "https://www.sefaria.org/Rashi_on_I_Samuel.1.1.3",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "rashi",
+              "work": "Rachi sur Chmouel I",
+              "reference": "1:1:4",
+              "originalText": "אֶפְרָתִי. יוֹנָתָן תִּרְגֵּם: ״בְּטוּרָא דְבֵית אֶפְרַיִם״ (בְּהַר אֶפְרַיִם). וּמִדְרַשׁ אַגָּדָה (ילקוט שמעוני שמואל א רמז עז): אֶפְרָתִי. בֶּן פַּלְטִין אַבְגִינוֹס, אָדָם חָשׁוּב, כְּמוֹ (בבא מציעא קיט.): אַפִּרְיוֹן נִמְטְיֵיהּ לְרַבִּי שִׁמְעוֹן, לְשׁוֹן חֵן:",
+              "originalLanguage": "hebrew",
+              "translation": "Yonatan traduit : « Dans la montagne de la maison d’Éphraïm » (dans la montagne d’Éphraïm). Et le Midrach Aggada (Yalkout Chimoni, Chmouel I, 77) explique Éphratite : fils de palais, de noble origine, homme important, comme (Baba Metsia 119a) : « Que la faveur soit accordée à Rabbi Chimon », expression de grâce.",
+              "explanation": "Origine géographique ou dignité selon le Midrach.",
+              "sourceUrl": "https://www.sefaria.org/Rashi_on_I_Samuel.1.1.4",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "radak",
+              "work": "Radak sur Chmouel I",
+              "reference": "1:1:1",
+              "originalText": "ויהי איש אחד מן הרמתים צופים. כבר כתבנו בתחילת ספר יהושע כי הוי\"ו תמצא בלשון הקדש בתחילת הדברים מנהג וכן לשון ישמעאל ודקדוק מלת יהי כתבנו שם ג\"כ:",
+              "originalLanguage": "hebrew",
+              "translation": "Nous avons déjà écrit au début du livre de Yehochoua que le vav se rencontre en hébreu au début d’un récit, selon l’usage, comme en arabe. Nous y avons également expliqué la grammaire du mot yehi.",
+              "explanation": "Le vav initial n’impose pas à lui seul un lien narratif.",
+              "sourceUrl": "https://www.sefaria.org/Radak_on_I_Samuel.1.1.1",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "radak",
+              "work": "Radak sur Chmouel I",
+              "reference": "1:1:2",
+              "originalText": "מן הרמתים. כתבו רבותינו ז\"ל שתי רמות הם שצופות זו את זו וא\"כ ששתי רמות הם והמלה מוכיחה כן שהיא בלשון שנים יהיה פירוש מן הרמתים מאחת משתי רמות כמו ויקבר בערי גלעד, בשתים תתחתן בי והדומים להם, וטעם צופים על הרמתים כמו שפירשנו, ויש לפרש צופים נביאים ומן שזכר עומד במקום שנים כאלו אמר מן צופים כלו' ממשפחת צופים וכן ת\"י מתלמידי נביאיא כי הנביא יקרא צופה כמו צופה נתתיך וזהו פירוש הנכון כי ממשפחת נביאים היה כי מבני קרח היה כמו שמפורש יחסו בדברי הימים ובני קרח נביאים היו והם אסיר ואלקנה ואביאסף ואלקנה אבי שמואל היה מבני בניו של אלקנה בן קרח:",
+              "originalLanguage": "hebrew",
+              "translation": "Nos Sages ont écrit qu’il s’agit de deux hauteurs qui s’observent mutuellement. Puisqu’il y en a deux, comme le prouve la forme duelle du mot, « de Ramatayim » signifie de l’une des deux hauteurs, comme « il fut enterré dans les villes de Guilad », « par l’une des deux tu deviendras mon gendre », et les expressions semblables. Tsofim se rapporte aux hauteurs selon cette explication. On peut aussi comprendre Tsofim comme des prophètes, la préposition min déjà mentionnée valant pour deux termes, comme s’il disait « parmi les Tsofim », c’est-à-dire d’une famille de guetteurs. Ainsi traduit Yonatan : parmi les disciples des prophètes, car le prophète est appelé guetteur, comme « Je t’ai établi guetteur ». C’est l’explication juste, car il était d’une famille de prophètes, descendant de Kora’h, comme sa généalogie l’indique dans les Chroniques. Les fils de Kora’h étaient prophètes : Assir, Elkana et Aviasaf. Elkana, père de Chmouel, descendait d’Elkana fils de Kora’h.",
+              "explanation": "Le Radak privilégie la lecture prophétique et invoque Ye’hezkel 3:17.",
+              "sourceUrl": "https://www.sefaria.org/Radak_on_I_Samuel.1.1.2",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "radak",
+              "work": "Radak sur Chmouel I",
+              "reference": "1:1:3",
+              "originalText": "מהר אפרים. לוי היה והיה גר בארץ אפרים ואפשר כי לטעם זה נסמך מעשה פלגש בגבעה לסיפור הזה בדבר אלקנה ותולדות שמואל שגם הוא לוי הי' והיה גר בירכתי הר אפרים ומסבתו באה רעה גדולה לישראל ומסבת זה באה טובה גדולה לישראל ושמואל בנו החזיר ישראל לדרך טובה:",
+              "originalLanguage": "hebrew",
+              "translation": "Il était Lévi et résidait dans le territoire d’Éphraïm. Peut-être est-ce pour cette raison que le récit de la concubine de Guiv’a a été placé à proximité de celui d’Elkana et de la naissance de Chmouel : cet autre homme était également Lévi et résidait aux confins de la montagne d’Éphraïm. Par son intermédiaire un grand malheur survint à Israël, tandis que par celui-ci un grand bien advint à Israël, et Chmouel son fils ramena Israël dans la bonne voie.",
+              "explanation": "Le Radak oppose le déclin de la fin des Choftim au redressement par Chmouel.",
+              "sourceUrl": "https://www.sefaria.org/Radak_on_I_Samuel.1.1.3",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "radak",
+              "work": "Radak sur Chmouel I",
+              "reference": "1:1:4",
+              "originalText": "אפרתי.  על שני פנים נאמר האחד מיוחס על השבט על מי שהוא משבט אפרים או על מי שהוא גר בארץ אפרים כמו האפרתי אתה והאחד מיוחס למקום הנקרא בית לחם אפרת כמו ודוד בן איש אפרתי מחלון וכליון אפרתים וזה הוא מיוחס אל הר אפרים כמו שאמר מהר אפרים ולכך קראו אפרתי כי לא נוכל לפרש שהיה אפרתי מיוחס לשבט אפרים כי לוי היה אם כן מה שאמר אפרתי שהיה מהר אפרים, ויש לתמוה אחר שאמר מהר אפרים למה אמר אפרתי אחר כן ואפשר שאמר גם כן לפי שהוא ואבותיו היו גרים שם ועל צוף אמר אפרתי לא על אלקנה כי על אלקנה כבר פירש מהר אפרים זהו נכון לפי הפשט ומה שאמר כי הוא ואבותיו היו גרים בהר אפרים נראה כי נחלתם היתה שם כי מבני קהת היו ובני קהת להם ערים בהר אפרים כמו שאמר בספר יהושע ולמשפחות בני קהת הלוים וגו' את שכם ואת מגרשיה בהר אפרים ובדרש מפרש אותו לשון גדולה וחשיבות:",
+              "originalLanguage": "hebrew",
+              "translation": "Ce terme s’emploie de deux manières : l’une désigne, par rapport à la tribu, celui qui appartient à Éphraïm ou réside dans son territoire, comme « Es-tu Éphratite ? » ; l’autre désigne le lieu appelé Bethléem Éphrata, comme « David, fils d’un homme éphratite », et « Ma’hlon et Kilyon, Éphratites ». Ici il se rapporte à la montagne d’Éphraïm, comme le dit le verset. On l’appelle Éphratite car on ne peut expliquer qu’il appartient à la tribu d’Éphraïm, puisqu’il était Lévi. Il faut donc comprendre qu’il était de la montagne d’Éphraïm. Mais pourquoi répéter Éphratite après avoir dit « de la montagne d’Éphraïm » ? Peut-être pour indiquer que lui et ses ancêtres y résidaient. Éphratite se rapporte à Tsouf, non à Elkana, dont le lieu a déjà été précisé. C’est juste selon le sens littéral. Il semble que leur patrimoine se trouvait là, car ils descendaient de Kehat et les fils de Kehat avaient des villes dans la montagne d’Éphraïm, comme il est dit dans Yehochoua : « Et aux familles des fils de Kehat, les Lévites… Chekhem et ses pâturages dans la montagne d’Éphraïm. » Selon le Midrach, le terme exprime grandeur et importance.",
+              "explanation": "La résidence ne détermine pas la tribu. Le Radak propose que le qualificatif porte sur Tsouf.",
+              "sourceUrl": "https://www.sefaria.org/Radak_on_I_Samuel.1.1.4",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "radak",
+              "work": "Radak sur Chmouel I",
+              "reference": "1:1:5",
+              "originalText": "אפרתי. אמר רבי יהושע בן לוי פלאטיני וי\"ת אפרתי גברא פליג חולק בקודשיא בטורא דבית אפרים:",
+              "originalLanguage": "hebrew",
+              "translation": "Rabbi Yehochoua ben Lévi dit : un homme de palais. Yonatan traduit Éphratite : un homme ayant part aux choses saintes, dans la montagne de la maison d’Éphraïm.",
+              "explanation": "Une lecture supplémentaire du qualificatif, liée au rang ou au service sacré.",
+              "sourceUrl": "https://www.sefaria.org/Radak_on_I_Samuel.1.1.5",
+              "attribution": "exact-quote"
+            }
+          ],
+          "visualAid": {
+            "type": "table",
+            "caption": "Le parallèle proposé par le Radak",
+            "headers": [
+              "Fin des Choftim",
+              "Début de Chmouel"
+            ],
+            "rows": [
+              [
+                "Un Lévi de la montagne d’Éphraïm",
+                "Elkana, Lévi de la montagne d’Éphraïm"
+              ],
+              [
+                "Concubine de Guiv’a et guerre civile",
+                "Naissance de Chmouel"
+              ],
+              [
+                "Désunion",
+                "Retour à la bonne voie"
+              ]
+            ]
+          }
+        }
+      ],
+      "summary": [
+        "Elkana était Lévi et résidait dans le territoire d’Éphraïm.",
+        "Rachi souligne la transmission de la Torah ; le Radak souligne le redressement d’Israël."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "À quelle tribu appartenait Elkana ?",
+          "options": [
+            "Éphraïm",
+            "Lévi",
+            "Yehouda"
+          ],
+          "correct": 1,
+          "feedback": "Elkana était Lévi."
+        },
+        {
+          "id": "q2",
+          "prompt": "De qui Chmouel reçut-il la Torah selon Rachi ?",
+          "options": [
+            "Éli",
+            "Chaoul",
+            "David"
+          ],
+          "correct": 0,
+          "feedback": "Éli transmet à Chmouel."
+        },
+        {
+          "id": "q3",
+          "prompt": "Quel récit le Radak rapproche-t-il de celui d’Elkana ?",
+          "options": [
+            "La sortie d’Égypte",
+            "La bataille de Yeri’ho",
+            "La concubine de Guiv’a"
+          ],
+          "correct": 2,
+          "feedback": "Il oppose les conséquences des deux récits."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "I Samuel 1:1",
+      "url": "https://www.sefaria.org/I_Samuel.1.1"
+    },
+    {
+      "name": "Rashi on I Samuel 1:1",
+      "url": "https://www.sefaria.org/Rashi_on_I_Samuel.1.1"
+    },
+    {
+      "name": "Radak on I Samuel 1:1",
+      "url": "https://www.sefaria.org/Radak_on_I_Samuel.1.1"
+    }
+  ]
+}
