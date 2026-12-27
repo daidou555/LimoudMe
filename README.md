@@ -231,6 +231,26 @@ Si le calendrier, le texte ou une édition n’est pas accessible, le lecteur in
 
 Vérification de référence : le 27 décembre 2026 (dimanche), l’aliya 1 est Chémot 1:1–17 ; le 28 décembre (lundi), l’aliya 2 est Chémot 1:18–2:10. Les tests de correspondance des jours et de chargement des références sont dans \`tests/parasha.test.cjs\` (commande : \`node --test tests/parasha.test.cjs\`).
 
+## Corpus local de Rachi pour la Paracha
+
+Le texte hébreu de Rachi reste récupéré à la demande depuis Sefaria. Le lecteur le complète avec le fichier local `etude/paracha/rashi.json`, indexé par référence stable du verset (par exemple `Exodus 1:1`) et par `commentIndex` (index commençant à zéro dans le tableau de commentaires de cette référence renvoyé par Sefaria). Chaque entrée a un `id` permanent, `reference`, `commentIndex`, `commentaryReference` (référence Sefaria du commentaire), et peut avoir `hebrewText`, `translation`, `explanation` et `sourceUrl`. Laisser `hebrewText` vide si le texte hébreu vocalisé de Sefaria convient ; le lecteur le conserve alors. La traduction française et les explications sont du Markdown ; le texte hébreu reste brut. Une entrée locale peut aussi fournir le texte vocalisé et rester consultable si Sefaria est momentanément indisponible.
+
+Exemple :
+
+```json
+{
+  "id": "rashi-exodus-1-1-1",
+  "reference": "Exodus 1:1",
+  "commentaryReference": "Rashi on Exodus 1:1",
+  "commentIndex": 0,
+  "hebrewText": "",
+  "translation": "Traduction française intégrale et fidèle du commentaire.",
+  "explanation": ""
+}
+```
+
+Pour contribuer, la conversation consacrée à l’étude de la Paracha ajoute ou complète les entrées dans `etude/paracha/rashi.json`, sans recopier la Torah ni modifier le lecteur. Employer les références Sefaria exactes, garder les identifiants existants, vérifier l’original et traduire intégralement chaque commentaire ; une synthèse ou une interprétation va uniquement dans `explanation`. Ajouter les nikoudot au texte local seulement lorsqu’ils ont été vérifiés. Pour la première montée de Chémot, alimenter progressivement les références d’Exode 1:1 à 1:17. Vérifier le JSON et exécuter `node --test tests/parasha.test.cjs tests/parasha-rashi-corpus.test.cjs`.
+
 ## Travail des agents
 
 [AGENTS.md](AGENTS.md) renvoie à ce README, qui centralise les consignes du projet. Ne pas inventer de champs non pris en charge sans accord de développement. Toute évolution des consignes communes doit être documentée ici, plutôt que dupliquée dans plusieurs fichiers.
