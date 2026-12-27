@@ -184,6 +184,22 @@
         "Commentaire sur le Talmud",
         "Commentaire sur la Torah"
       ]
+    },
+    {
+      "id": "radak",
+      "french": "Rabbi David Kimhi (Radak)",
+      "hebrew": "רבי דוד קמחי",
+      "aliases": [
+        "Radak",
+        "רד״ק"
+      ],
+      "period": "XIIe–XIIIe siècles",
+      "biography": "Grammairien et commentateur biblique de Narbonne.",
+      "works": [
+        "Commentaire sur les Prophètes",
+        "Mikhlol",
+        "Sefer HaChorachim"
+      ]
     }
   ]
 }
