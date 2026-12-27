@@ -1,4 +1,265 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "rashi-exodus-1-1-1",
+      "reference": "Exodus 1:1",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:1:1",
+      "hebrewText": "וְאֵלֶּה שְׁמוֹת בְּנֵי יִשְׂרָאֵל. אַעַ\"פִּ שֶׁמְּנָאָן בְּחַיֵּיהֶם בִּשְׁמוֹתָם, חָזַר וּמְנָאָם בְּמִיתָתָם, לְהוֹדִיעַ חִבָּתָם, שֶׁנִּמְשְׁלוּ לְכוֹכָבִים, שֶׁמּוֹצִיאָם וּמַכְנִיסָם בְּמִסְפַּר וּבִשְׁמוֹתָם (שמות רבה), שֶׁנֶּ' \"הַמּוֹצִיא בְמִסְפָּר צְבָאָם לְכֻלָּם בְּשֵׁם יִקְרָא\" (ישעיהו מ'):",
+      "translation": "Et voici les noms des enfants d’Israël. Bien qu’Il les ait comptés de leur vivant par leurs noms, Il les a comptés de nouveau après leur mort, pour faire connaître combien ils Lui étaient chers. Ils sont comparés aux étoiles, qu’Il fait sortir et rentrer par leur nombre et leurs noms (Chemot Rabba), comme il est dit : « Celui qui fait sortir leur armée par nombre, les appelle toutes par leur nom » (Isaïe 40).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.1.1"
+    },
+    {
+      "id": "rashi-exodus-1-5-1",
+      "reference": "Exodus 1:5",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:5:1",
+      "hebrewText": "וְיוֹסֵף הָיָה בְמִצְרָיִם. וַהֲלֹא הוּא וּבָנָיו הָיוּ בִּכְלַל שִׁבְעִים, וּמַה בָּא לְלַמְּדֵנוּ? וְכִי לֹא הָיִינוּ יוֹדְעִים שֶׁהוּא הָיָה בְּמִצְרַיִם? אֶלָּא לְהוֹדִיעֲךָ צִדְקָתוֹ שֶׁל יוֹסֵף, הוּא יוֹסֵף הָרוֹעֶה אֶת צֹאן אָבִיו, הוּא יוֹסֵף שֶׁהָיָה בְּמִצְרַיִם, וְנַעֲשָׂה מֶלֶךְ, וְעוֹמֵד בְּצִדְקוֹ (שמות רבה):",
+      "translation": "Et Joseph était en Égypte. Mais lui et ses fils étaient compris dans les soixante-dix ! Que vient-on nous apprendre ? Ne savions-nous pas qu’il était en Égypte ? C’est pour te faire connaître la droiture de Joseph : c’est le même Joseph qui faisait paître le troupeau de son père, le même Joseph qui était en Égypte, qui devint roi et demeura dans sa droiture (Chemot Rabba).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.5.1"
+    },
+    {
+      "id": "rashi-exodus-1-7-2",
+      "reference": "Exodus 1:7",
+      "commentIndex": 1,
+      "commentaryReference": "Rashi on Exodus 1:7:2",
+      "hebrewText": "וַיִּשְׁרְצוּ. שֶׁהָיוּ יוֹלְדוֹת שִׁשָּׁה בְּכָרֵס אֶחָד (שם):",
+      "translation": "Ils pullulèrent. Elles donnaient naissance à six enfants dans une seule grossesse (ibid.).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.7.2"
+    },
+    {
+      "id": "rashi-exodus-1-8-1",
+      "reference": "Exodus 1:8",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:8:1",
+      "hebrewText": "וַיָּקָם מֶלֶךְ חָדָשׁ. רַב וּשְׁמוּאֵל, חַד אָמַר חָדָשׁ מַמָּשׁ, וְחַד אָמַר שֶׁנִּתְחַדְּשׁוּ גְּזֵרוֹתָיו:",
+      "translation": "Un nouveau roi se leva. Rav et Chmouel : l’un dit qu’il était réellement nouveau, l’autre que ses décrets avaient été renouvelés.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.8.1"
+    },
+    {
+      "id": "rashi-exodus-1-8-2",
+      "reference": "Exodus 1:8",
+      "commentIndex": 1,
+      "commentaryReference": "Rashi on Exodus 1:8:2",
+      "hebrewText": "אֲשֶׁר לֹא יָדַע. עָשָׂה עַצְמוֹ כְּאִלּוּ לֹא יְדָעוֹ (סוטה י\"א):",
+      "translation": "Qui ne connaissait pas. Il fit comme s’il ne le connaissait pas (Sota 11).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.8.2"
+    },
+    {
+      "id": "rashi-exodus-1-10-1",
+      "reference": "Exodus 1:10",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:10:1",
+      "hebrewText": "הָבָה נִתְחַכְּמָה. כָּל הָבָה לְשׁוֹן הֲכָנָה וְהַזְמָנָה לְדָבָר הוּא, כְּלוֹמַר, הַזְמִינוּ עַצְמְכֶם לְכָךְ:",
+      "translation": "Allons, usons de sagesse. Toute occurrence de « hava » exprime la préparation et l’invitation à une chose, autrement dit : préparez-vous à cela.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.10.1"
+    },
+    {
+      "id": "rashi-exodus-1-10-2",
+      "reference": "Exodus 1:10",
+      "commentIndex": 1,
+      "commentaryReference": "Rashi on Exodus 1:10:2",
+      "hebrewText": "נִתְחַכְּמָה לוֹ. לָעָם; נִתְחַכְּמָה מַה לַּעֲשׂוֹת לוֹ. וְרַבּוֹתֵינוּ דָרְשׁוּ נִתְחַכֵּם לְמוֹשִׁיעָן שֶׁל יִשְׂרָאֵל לְדוּנָם בַּמַּיִם, שֶׁכְּבָר נִשְׁבַּע שֶׁלֹּא יָבִיא מַבּוּל לָעוֹלָם (שם):",
+      "translation": "Usons de sagesse à son égard. À l’égard du peuple ; réfléchissons habilement à ce que nous lui ferons. Nos maîtres ont interprété : usons de sagesse contre le Sauveur d’Israël en les condamnant par l’eau, puisqu’Il a déjà juré de ne pas faire venir de déluge sur le monde (ibid.).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.10.2"
+    },
+    {
+      "id": "rashi-exodus-1-10-3",
+      "reference": "Exodus 1:10",
+      "commentIndex": 2,
+      "commentaryReference": "Rashi on Exodus 1:10:3",
+      "hebrewText": "וְעָלָה מִן הָאָרֶץ. עַל כָּרְחֵנוּ. וְרַבּוֹתֵינוּ דָרְשׁוּ כְּאָדָם שֶׁמְּקַלֵּל עַצְמוֹ וְתוֹלֶה קִלְלָתוֹ בַּאֲחֵרִים (שם), וַהֲרֵי הוּא כְּאִלּוּ כָתַב וְעָלִינוּ מִן הָאָרֶץ – וְהֵם יִירָשׁוּהָ:",
+      "translation": "Et il montera hors du pays. Malgré nous. Nos maîtres ont interprété : comme un homme qui se maudit lui-même et reporte sa malédiction sur autrui (ibid.). C’est comme s’il avait écrit : « Et nous monterons hors du pays », et eux en hériteront.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.10.3"
+    },
+    {
+      "id": "rashi-exodus-1-11-1",
+      "reference": "Exodus 1:11",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:11:1",
+      "hebrewText": "עָלָיו. עַל הָעָם:",
+      "translation": "Sur lui. Sur le peuple.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.11.1"
+    },
+    {
+      "id": "rashi-exodus-1-11-2",
+      "reference": "Exodus 1:11",
+      "commentIndex": 1,
+      "commentaryReference": "Rashi on Exodus 1:11:2",
+      "hebrewText": "מִסִּים. לְשׁוֹן מַס, שָׂרִים שֶׁגּוֹבִין מֵהֶם הַמַּס, וּמַהוּ הַמַּס? שֶׁיִּבְנוּ עָרֵי מִסְכְּנוֹת לְפַרְעֹה:",
+      "translation": "Impôts. Du mot « mas », impôt : des chefs qui prélèvent sur eux l’impôt. Et quel est cet impôt ? Qu’ils construisent des villes d’entrepôts pour Pharaon.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.11.2"
+    },
+    {
+      "id": "rashi-exodus-1-11-3",
+      "reference": "Exodus 1:11",
+      "commentIndex": 2,
+      "commentaryReference": "Rashi on Exodus 1:11:3",
+      "hebrewText": "לְמַעַן עַנֹּתוֹ בְּסִבְלֹתָם. שֶׁל מִצְרַיִם:",
+      "translation": "Afin de l’opprimer par leurs corvées. Celles des Égyptiens.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.11.3"
+    },
+    {
+      "id": "rashi-exodus-1-11-4",
+      "reference": "Exodus 1:11",
+      "commentIndex": 3,
+      "commentaryReference": "Rashi on Exodus 1:11:4",
+      "hebrewText": "עָרֵי מִסְכְּנוֹת. כְּתַרְגּוּמוֹ, וְכֵן \"לֶךְ בֹּא אֶל הַסּוֹכֵן הַזֶּה\" (ישעיהו כ\"ב) – גִּזְבָּר הַמְמֻנֶּה עַל הָאוֹצָרוֹת:",
+      "translation": "Villes d’entrepôts. Comme le rend le Targoum ; de même : « Va, entre auprès de cet intendant » (Isaïe 22), un trésorier préposé aux réserves.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.11.4"
+    },
+    {
+      "id": "rashi-exodus-1-11-5",
+      "reference": "Exodus 1:11",
+      "commentIndex": 4,
+      "commentaryReference": "Rashi on Exodus 1:11:5",
+      "hebrewText": "אֶת פִּתֹם וְאֶת רַעַמְסֵס. שֶׁלֹּא הָיוּ רְאוּיוֹת מִתְּחִלָּה לְכָךְ, וַעֲשָׂאוּם חֲזָקוֹת וּבְצוּרוֹת לְאוֹצָר:",
+      "translation": "Pithom et Ramsès. Elles n’étaient pas initialement propres à cet usage ; ils les rendirent solides et fortifiées pour servir d’entrepôts.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.11.5"
+    },
+    {
+      "id": "rashi-exodus-1-12-1",
+      "reference": "Exodus 1:12",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:12:1",
+      "hebrewText": "וְכַאֲשֶׁר יְעַנּוּ אֹתוֹ. בְּכָל מַה שֶּׁהֵם נוֹתְנִין לֵב לְעַנּוֹת, כֵּן לֵב הַקָּבָּ\"ה לְהַרְבּוֹת וּלְהַפְרִיץ:",
+      "translation": "Et à mesure qu’ils l’opprimaient. Autant ils s’appliquaient à l’opprimer, autant le Saint, béni soit-Il, s’appliquait à le multiplier et à le faire proliférer.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.12.1"
+    },
+    {
+      "id": "rashi-exodus-1-12-2",
+      "reference": "Exodus 1:12",
+      "commentIndex": 1,
+      "commentaryReference": "Rashi on Exodus 1:12:2",
+      "hebrewText": "כֵּן יִרְבֶּה. כֵּן רָבָה וְכֵן פָּרַץ. וּמִדְרָשׁוֹ, רוּחַ הַקֹּדֶשׁ אוֹמֶרֶת כֵּן, אַתֶּם אוֹמְרִים פֶּן יִרְבֶּה וַאֲנִי אוֹמֵר כֵּן יִרְבֶּה (סוטה י\"א):",
+      "translation": "Ainsi il se multipliera. Ainsi il se multiplia et ainsi il proliféra. Selon son interprétation midrachique, l’Esprit saint dit : vous dites « de peur qu’il ne se multiplie », et Moi Je dis « ainsi il se multipliera » (Sota 11).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.12.2"
+    },
+    {
+      "id": "rashi-exodus-1-12-3",
+      "reference": "Exodus 1:12",
+      "commentIndex": 2,
+      "commentaryReference": "Rashi on Exodus 1:12:3",
+      "hebrewText": "וַיָּקֻצוּ. קָצוּ בְחַיֵּיהֶם. וְרַבּוֹתֵינוּ דָרְשׁוּ כְּקוֹצִים הָיוּ בְּעֵינֵיהֶם (שם):",
+      "translation": "Ils éprouvèrent du dégoût. Ils éprouvèrent du dégoût pour leur propre vie. Nos maîtres ont interprété : ils étaient comme des épines à leurs yeux (ibid.).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.12.3"
+    },
+    {
+      "id": "rashi-exodus-1-13-1",
+      "reference": "Exodus 1:13",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:13:1",
+      "hebrewText": "בְּפָרֶךְ. בַּעֲבוֹדָה קָשָׁה, הַמְפָרֶכֶת אֶת הַגּוּף וּמְשַׁבַּרְתּוֹ (שם):",
+      "translation": "Avec dureté. Par un travail pénible qui broie le corps et le brise (ibid.).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.13.1"
+    },
+    {
+      "id": "rashi-exodus-1-15-1",
+      "reference": "Exodus 1:15",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:15:1",
+      "hebrewText": "לַמְיַלְּדֹת. הוּא לְשׁוֹן מוֹלִידוֹת, אֶלָּא שֶׁיֵּשׁ לָ' קַל וְיֵשׁ לָ' כָּבֵד, כְּמוֹ שׁוֹבֵר וּמְשַׁבֵּר, דּוֹבֵר וּמְדַבֵּר, כָּךְ מוֹלִיד וּמְיַלֵּד:",
+      "translation": "Aux sages-femmes. C’est au sens de celles qui font accoucher ; seulement il existe une forme légère et une forme intensive, comme chover et mechaber (briser), dover et medaber (parler), de même molid et meyaled (faire naître, accoucher).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.15.1"
+    },
+    {
+      "id": "rashi-exodus-1-15-2",
+      "reference": "Exodus 1:15",
+      "commentIndex": 1,
+      "commentaryReference": "Rashi on Exodus 1:15:2",
+      "hebrewText": "שִׁפְרָה. יוֹכֶבֶד, עַל שֵׁם שֶׁמְּשַׁפֶּרֶת אֶת הַוָּלָד (שם):",
+      "translation": "Chifra. Yokheved, ainsi nommée parce qu’elle embellissait le nouveau-né (ibid.).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.15.2"
+    },
+    {
+      "id": "rashi-exodus-1-15-3",
+      "reference": "Exodus 1:15",
+      "commentIndex": 2,
+      "commentaryReference": "Rashi on Exodus 1:15:3",
+      "hebrewText": "פּוּעָה. זוֹ מִרְיָם, שֶׁפּוֹעָה וּמְדַבֶּרֶת וְהוֹגָה לַוָּלָד (שם), כְּדֶרֶךְ הַנָּשִׁים הַמְפַיְּסוֹת תִּינוֹק הַבּוֹכֶה.",
+      "translation": "Poua. C’est Myriam, qui émettait des sons, parlait et murmurait au nouveau-né (ibid.), à la manière des femmes qui apaisent un nourrisson qui pleure.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.15.3"
+    },
+    {
+      "id": "rashi-exodus-1-15-4",
+      "reference": "Exodus 1:15",
+      "commentIndex": 3,
+      "commentaryReference": "Rashi on Exodus 1:15:4",
+      "hebrewText": "פּוּעָה. לְשׁוֹן צְעָקָה, כְּמוֹ \"כַּיּוֹלֵדָה אֶפְעֶה\" (ישעיה מ\"ב):",
+      "translation": "Poua. Expression de cri, comme « Je crierai telle une femme qui accouche » (Isaïe 42).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.15.4"
+    },
+    {
+      "id": "rashi-exodus-1-16-1",
+      "reference": "Exodus 1:16",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:16:1",
+      "hebrewText": "בְּיַלֶּדְכֶן. כְּמוֹ בְּהוֹלִידְכֶן:",
+      "translation": "Lorsque vous accouchez. Comme « lorsque vous faites accoucher ».",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.16.1"
+    },
+    {
+      "id": "rashi-exodus-1-16-2",
+      "reference": "Exodus 1:16",
+      "commentIndex": 1,
+      "commentaryReference": "Rashi on Exodus 1:16:2",
+      "hebrewText": "עַל הָאָבְנָיִם. מוֹשַׁב הָאִשָּׁה הַיּוֹלֶדֶת, בְּמָקוֹם אַחֵר (ישעיהו ל\"ז), קוֹרְאוֹ מַשְׁבֵּר; וְכָמוֹהוּ \"עוֹשֶׂה מְלָאכָה עַל הָאָבְנָיִם\" (ירמיהו י\"ח), – מוֹשַׁב כְּלִי אֻמָּנוּת יוֹצֵר חֶרֶשׂ:",
+      "translation": "Sur les pierres. Le siège de la femme qui accouche ; ailleurs (Isaïe 37), il l’appelle machber. De même : « Il faisait un ouvrage sur les pierres » (Jérémie 18), le support de l’instrument de travail du potier.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.16.2"
+    },
+    {
+      "id": "rashi-exodus-1-16-3",
+      "reference": "Exodus 1:16",
+      "commentIndex": 2,
+      "commentaryReference": "Rashi on Exodus 1:16:3",
+      "hebrewText": "אִם בֵּן הוּא וְגוֹ׳. לֹא הָיָה מַקְפִּיד אֶלָּא עַל הַזְּכָרִים, שֶׁאָמְרוּ לוֹ אִצְטַגְנִינָיו שֶׁעָתִיד לְהִוָּלֵד בֵּן הַמּוֹשִׁיעַ אוֹתָם:",
+      "translation": "Si c’est un garçon, etc. Il ne se souciait que des mâles, car ses astrologues lui avaient dit qu’un garçon destiné à les sauver allait naître.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.16.3"
+    },
+    {
+      "id": "rashi-exodus-1-16-4",
+      "reference": "Exodus 1:16",
+      "commentIndex": 3,
+      "commentaryReference": "Rashi on Exodus 1:16:4",
+      "hebrewText": "וָחָיָה. וְתִחְיֶה:",
+      "translation": "Et elle vivra. Et elle vivra (forme verbale équivalente à vetihye).",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.16.4"
+    },
+    {
+      "id": "rashi-exodus-1-17-1",
+      "reference": "Exodus 1:17",
+      "commentIndex": 0,
+      "commentaryReference": "Rashi on Exodus 1:17:1",
+      "hebrewText": "וַתְּחַיֶּיןָ אֶת הַיְלָדִים. מְסַפְּקוֹת לָהֶם מַיִם וּמָזוֹן. תַּרְגּוּם הָרִאשׁוֹן וְקַיָּמָא, וְהַשֵּׁנִי וְקַיֵּמְתֻּן, לְפִי שֶׁלְּשׁוֹן עָבָר לִנְקֵבוֹת רַבּוֹת תֵּבָה זוֹ וְכַיּוֹצֵא בָהּ מְשַׁמֶּשֶׁת לְשׁוֹן פָּעֲלוּ וּלְשׁוֹן פְּעַלְתֶּם, כְּגוֹן \"וַתֹּאמַרְןָ אִישׁ מִצְרִי\" (שמות ב'), (לְשׁוֹן עָבָר) כְּמוֹ וַיֹּאמְרוּ לִזְכָרִים, \"וַתְּדַבֵּרְנָה בְּפִיכֶם\" (ירמיהו מ\"ד), לְשׁוֹן דִּבַּרְתֶּן, כְּמוֹ וַתְּדַבְּרוּ לִזְכָרִים, וְכֵן \"וַתְּחַלְּלֶנָה אֹתִי אֶל עַמִּי\" (יחזקאל י\"ג), לְשׁוֹן עָבָר חִלַּלְתֶּן, כְּמוֹ וַתְּחַלְּלוּ לִזְכָרִים:",
+      "translation": "Et elles firent vivre les enfants. Elles leur fournissaient de l’eau et de la nourriture. Le Targoum de la première occurrence est vekayyama, celui de la seconde vekayyemtoun, car au passé féminin pluriel ce mot et ceux qui lui ressemblent servent à exprimer aussi bien « elles firent » que « vous fîtes ». Ainsi « Et elles dirent : un homme égyptien » (Exode 2), au passé, comme vayomerou au masculin ; « Et vous avez parlé de votre bouche » (Jérémie 44), au sens de « vous avez parlé » au féminin, comme vatedaberou au masculin ; de même « Et vous M’avez profané auprès de Mon peuple » (Ézéchiel 13), au passé « vous avez profané » au féminin, comme vatehalelou au masculin.",
+      "explanation": "",
+      "sourceUrl": "https://www.sefaria.org/Rashi_on_Exodus.1.17.1"
+    }
+  ]
 }
