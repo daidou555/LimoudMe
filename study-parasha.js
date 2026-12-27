@@ -1,0 +1,146 @@
+'use strict';
+const StudyParasha = (() => {
+  const calendarUrl = 'https://www.sefaria.org/api/calendars';
+  const textUrl = 'https://www.sefaria.org/api/v3/texts/';
+  const torahEdition = 'Miqra according to the Masorah';
+  const frenchEdition = 'Bible du Rabbinat 1899 [fr]';
+  const rashiEdition = "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934";
+  const progressPrefix = 'limoudme.paracha.calendar.v1';
+  const rashiCache = new Map();
+
+  function aliyahIndexForDate(isoDate) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) throw Error('Date invalide.');
+    const date = new Date(isoDate + 'T00:00:00Z');
+    if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== isoDate) throw Error('Date invalide.');
+    return date.getUTCDay();
+  }
+  function browserTimeZone() {
+    try { return Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Paris'; }
+    catch (error) { return 'Europe/Paris'; }
+  }
+  function dateInZone(timeZone, now = new Date()) {
+    const parts = new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(now);
+    const values = Object.fromEntries(parts.filter(part => part.type !== 'literal').map(part => [part.type, part.value]));
+    return values.year + '-' + values.month + '-' + values.day;
+  }
+  async function json(url) {
+    const response = await fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-cache' });
+    if (!response.ok) throw Error('Sefaria a répondu HTTP ' + response.status + '.');
+    return response.json();
+  }
+  function referenceParts(reference) {
+    const match = /^(.+?)\s+(\d+):(\d+)-(?:(\d+):)?(\d+)$/.exec(reference);
+    if (!match) throw Error('Référence de montée Sefaria inattendue : ' + reference);
+    return { book: match[1], startChapter: Number(match[2]), startVerse: Number(match[3]), endChapter: Number(match[4] || match[2]), endVerse: Number(match[5]) };
+  }
+  function chapterRows(value) {
+    if (!Array.isArray(value)) return [];
+    return value.every(item => typeof item === 'string') ? [value] : value.flatMap(chapterRows);
+  }
+  function verseSegments(value, reference) {
+    const parts = referenceParts(reference);
+    const rows = chapterRows(value);
+    const result = [];
+    rows.forEach((row, chapterOffset) => {
+      const chapter = parts.startChapter + chapterOffset;
+      const firstVerse = chapter === parts.startChapter ? parts.startVerse : 1;
+      row.forEach((text, verseOffset) => result.push({
+        reference: parts.book + ' ' + chapter + ':' + (firstVerse + verseOffset),
+        text: typeof text === 'string' ? text : ''
+      }));
+    });
+    if (!result.length) throw Error('Sefaria n’a renvoyé aucun verset.');
+    return result;
+  }
+  function textVersion(payload, title, language) {
+    return (payload.versions || []).find(version =>
+      version.versionTitle === title && version.languageFamilyName === language
+    ) || null;
+  }
+  function cleanText(value) {
+    const parser = new DOMParser();
+    const text = parser.parseFromString(String(value || ''), 'text/html').body.textContent || '';
+    return text.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  async function load({ diaspora = true, date = null, timeZone = browserTimeZone() } = {}) {
+    const selectedDate = date || dateInZone(timeZone);
+    const day = aliyahIndexForDate(selectedDate);
+    const [year, month, dayOfMonth] = selectedDate.split('-');
+    const calendarQuery = new URLSearchParams({
+      year, month, day: dayOfMonth, timezone: timeZone, diaspora: diaspora ? '1' : '0'
+    });
+    const calendar = await json(calendarUrl + '?' + calendarQuery.toString());
+    const weekly = (calendar.calendar_items || []).find(item => item.title?.en === 'Parashat Hashavua');
+    const aliyot = weekly?.extraDetails?.aliyot;
+    if (!Array.isArray(aliyot) || aliyot.length < 7) throw Error('Le calendrier Sefaria ne fournit pas les sept montées de la paracha.');
+    const aliyahNumber = day + 1;
+    const reference = aliyot[day];
+    const query = new URL(textUrl + encodeURIComponent(reference));
+    query.searchParams.append('version', 'hebrew|' + torahEdition);
+    query.searchParams.append('version', 'french|' + frenchEdition);
+    query.searchParams.set('return_format', 'text_only');
+    const textData = await json(query.href);
+    const hebrewVersion = textVersion(textData, torahEdition, 'hebrew');
+    if (!hebrewVersion) throw Error('L’édition hébraïque avec té’amim n’est pas disponible.');
+    const hebrewVerses = verseSegments(hebrewVersion.text, reference);
+    const frenchVersion = textVersion(textData, frenchEdition, 'french');
+    const frenchVerses = frenchVersion ? verseSegments(frenchVersion.text, reference) : [];
+    if (frenchVerses.length && frenchVerses.length !== hebrewVerses.length) throw Error('Les versets hébreux et français ne correspondent pas.');
+    const portions = referenceParts(reference);
+    const portionSlug = String(weekly.displayValue?.en || weekly.displayValue?.he || 'paracha').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'paracha';
+    const name = weekly.displayValue?.he || weekly.displayValue?.en || 'Paracha';
+    const verses = hebrewVerses.map((verse, index) => {
+      const french = frenchVerses[index]?.text ? cleanText(frenchVerses[index].text) : '';
+      return {
+        id: 'verse-' + index,
+        kind: 'Paracha',
+        title: verse.reference,
+        reference: verse.reference,
+        text: cleanText(verse.text),
+        translation: [french || 'La traduction française de ce verset est indisponible dans l’édition sélectionnée.'],
+        explanation: '',
+        rashi: []
+      };
+    });
+    const sourceRef = encodeURIComponent(reference).replace(/%20/g, '.').replace(/%3A/g, '.').replace(/%2D/g, '-');
+    return {
+      route: 'paracha-' + portionSlug + '-' + (diaspora ? 'diaspora' : 'israel'),
+      calendarMode: diaspora ? 'Diaspora' : 'Israël',
+      data: {
+        domain: 'Tanakh',
+        tractate: { id: 'torah', name: 'Torah', hebrew: 'תורה' },
+        chapter: { id: String(portions.startChapter), name },
+        commentary: 'Rachi',
+        sources: [
+          { name: 'Miqra according to the Masorah · CC BY-SA · Sefaria', url: 'https://www.sefaria.org/' + sourceRef + '?lang=he&vhe=hebrew%7CMiqra_according_to_the_Masorah' },
+          { name: 'Bible du Rabbinat 1899 [fr] · domaine public · Sefaria', url: 'https://www.sefaria.org/' + sourceRef + '?lang=fr&ven=french%7CBible_du_Rabbinat_1899_%5Bfr%5D' },
+          { name: 'Rachi sur la Torah · hébreu · domaine public · Sefaria', url: 'https://www.sefaria.org/Rashi_on_' + sourceRef + '?lang=he' }
+        ],
+        catalogNote: 'Calendrier ' + (diaspora ? 'Diaspora' : 'Israël') + ' · Montée ' + aliyahNumber + ' sur 7 · textes de Sefaria.',
+        unit: {
+          id: 'paracha-' + portionSlug + '-' + (diaspora ? 'diaspora' : 'israel') + '-aliyah-' + aliyahNumber,
+          name: 'Montée ' + aliyahNumber + ' — ' + name,
+          passages: verses,
+          summary: [],
+          quiz: []
+        }
+      },
+      units: null
+    };
+  }
+  async function rashi(reference) {
+    if (rashiCache.has(reference)) return rashiCache.get(reference);
+    const promise = (async () => {
+      const query = new URL(textUrl + encodeURIComponent('Rashi on ' + reference));
+      query.searchParams.append('version', 'hebrew|' + rashiEdition);
+      query.searchParams.set('return_format', 'text_only');
+      const payload = await json(query.href);
+      const version = textVersion(payload, rashiEdition, 'hebrew');
+      if (!version) throw Error('Le texte hébreu de Rachi n’est pas disponible.');
+      return chapterRows(version.text).flat().map(cleanText).filter(Boolean);
+    })().catch(error => { rashiCache.delete(reference); throw error; });
+    rashiCache.set(reference, promise);
+    return promise;
+  }
+  return { load, rashi, aliyahIndexForDate };
+})();

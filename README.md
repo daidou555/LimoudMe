@@ -221,6 +221,16 @@ Dans le lecteur, « Sources — מְקוֹרוֹת » distingue ces textes des c
 
 Le premier rattachement est le passage p1 de `etude/halakha/michna-beroura/orah-haim/184.json`. Il pointe vers Michna Berakhot 8:7, Guemara Berakhot 51b et 53b, ainsi que Michné Torah, Hilkhot Berakhot 4:1. L’extrait et les commentaires de Rachi sont des points de départ pour la conversation consacrée au Michna Beroura, qui reste responsable de leur validation et de leur enrichissement. La source exacte de l’application aux espaces ouverts demeure non confirmée.
 
+## Paracha du jour — montée, té’amim et Rachi
+
+Depuis l’accueil, « Paracha du jour » ouvre directement l’aliya correspondant au jour civil dans le fuseau horaire du navigateur : dimanche = montée 1, lundi = 2, …, samedi = 7. Le lecteur utilise le calendrier Sefaria (\`/api/calendars\`) et ses sept \`extraDetails.aliyot\`, puis récupère les versets avec l’API Texts v3. L’option Israël/Diaspora est mémorisée dans le navigateur (\`limoudme.paracha.calendar.v1\`) ; la valeur initiale est Diaspora.
+
+L’édition hébraïque est « Miqra according to the Masorah » (té’amim, CC BY-SA). La traduction vient de « Bible du Rabbinat 1899 [fr] » (domaine public). Les références et attributions restent visibles dans les liens de source du lecteur. Rachi est chargé seulement à l’ouverture de sa section, depuis l’édition hébraïque de Sefaria indiquée comme domaine public ; aucune traduction française de Rachi n’est disponible dans cette édition, donc l’application le signale au lieu d’en créer une.
+
+Si le calendrier, le texte ou une édition n’est pas accessible, le lecteur indique que la paracha du jour est indisponible. Aucun corpus local ni backend n’est ajouté ; le texte du jour dépend de la disponibilité de l’API Sefaria.
+
+Vérification de référence : le 27 décembre 2026 (dimanche), l’aliya 1 est Chémot 1:1–17 ; le 28 décembre (lundi), l’aliya 2 est Chémot 1:18–2:10. Les tests de correspondance des jours et de chargement des références sont dans \`tests/parasha.test.cjs\` (commande : \`node --test tests/parasha.test.cjs\`).
+
 ## Travail des agents
 
 [AGENTS.md](AGENTS.md) renvoie à ce README, qui centralise les consignes du projet. Ne pas inventer de champs non pris en charge sans accord de développement. Toute évolution des consignes communes doit être documentée ici, plutôt que dupliquée dans plusieurs fichiers.
