@@ -89,6 +89,7 @@ test('charge la montée du lundi et garde les versets reliés à leur référenc
 test('Rachi est récupéré à la demande depuis une version du domaine public', async () => {
   let calls = 0;
   const api = loadModule(async url => {
+    if (url === './etude/paracha/rashi.json') return { ok: true, json: async () => ({ version: 1, entries: [] }) };
     calls++;
     const parsed = new URL(url);
     assert.equal(decodeURIComponent(parsed.pathname.split('/').pop()), 'Rashi on Exodus 1:1');
@@ -97,6 +98,8 @@ test('Rachi est récupéré à la demande depuis une version du domaine public',
     ] }) };
   });
   assert.equal(calls, 0);
-  assert.deepEqual(Array.from(await api.rashi('Exodus 1:1')), ['רש״י']);
+  const comments = await api.rashi('Exodus 1:1');
+  assert.equal(comments[0].text, 'רש״י');
+  assert.equal(comments[0].translation, '');
   assert.equal(calls, 1);
 });

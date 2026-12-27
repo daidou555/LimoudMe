@@ -7,6 +7,7 @@ const StudyParasha = (() => {
   const rashiEdition = "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934";
   const progressPrefix = 'limoudme.paracha.calendar.v1';
   const rashiCache = new Map();
+  let localRashiPromise = null;
 
   function aliyahIndexForDate(isoDate) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) throw Error('Date invalide.');
@@ -128,16 +129,53 @@ const StudyParasha = (() => {
       units: null
     };
   }
+  async function localRashiEntries() {
+    if (!localRashiPromise) {
+      localRashiPromise = (async () => {
+        try {
+          const response = await fetch('./etude/paracha/rashi.json', { headers: { Accept: 'application/json' }, cache: 'no-cache' });
+          if (!response.ok) return [];
+          const payload = await response.json();
+          return Array.isArray(payload.entries) ? payload.entries.filter(entry =>
+            entry && typeof entry.reference === 'string' && Number.isInteger(entry.commentIndex) && entry.commentIndex >= 0
+          ) : [];
+        } catch (error) {
+          return [];
+        }
+      })();
+    }
+    return localRashiPromise;
+  }
   async function rashi(reference) {
     if (rashiCache.has(reference)) return rashiCache.get(reference);
     const promise = (async () => {
-      const query = new URL(textUrl + encodeURIComponent('Rashi on ' + reference));
-      query.searchParams.append('version', 'hebrew|' + rashiEdition);
-      query.searchParams.set('return_format', 'text_only');
-      const payload = await json(query.href);
-      const version = textVersion(payload, rashiEdition, 'hebrew');
-      if (!version) throw Error('Le texte hébreu de Rachi n’est pas disponible.');
-      return chapterRows(version.text).flat().map(cleanText).filter(Boolean);
+      const sourcePromise = (async () => {
+        const query = new URL(textUrl + encodeURIComponent('Rashi on ' + reference));
+        query.searchParams.append('version', 'hebrew|' + rashiEdition);
+        query.searchParams.set('return_format', 'text_only');
+        const payload = await json(query.href);
+        const version = textVersion(payload, rashiEdition, 'hebrew');
+        if (!version) throw Error('Le texte hébreu de Rachi n’est pas disponible.');
+        return chapterRows(version.text).flat().map(cleanText);
+      })();
+      const [sourceResult, entries] = await Promise.allSettled([sourcePromise, localRashiEntries()]);
+      const sourceComments = sourceResult.status === 'fulfilled' ? sourceResult.value : [];
+      const localComments = entries.status === 'fulfilled'
+        ? entries.value.filter(entry => entry.reference === reference).sort((a, b) => a.commentIndex - b.commentIndex)
+        : [];
+      if (sourceResult.status === 'rejected' && !localComments.length) throw sourceResult.reason;
+      const byIndex = new Map(localComments.map(entry => [entry.commentIndex, entry]));
+      const count = Math.max(sourceComments.length, ...localComments.map(entry => entry.commentIndex + 1), 0);
+      return Array.from({ length: count }, (_, commentIndex) => {
+        const local = byIndex.get(commentIndex) || {};
+        return {
+          reference: local.commentaryReference || 'Rashi on ' + reference,
+          commentIndex,
+          text: cleanText(local.hebrewText) || sourceComments[commentIndex] || '',
+          translation: typeof local.translation === 'string' ? local.translation : '',
+          explanation: typeof local.explanation === 'string' ? local.explanation : ''
+        };
+      }).filter(comment => comment.text || comment.translation || comment.explanation);
     })().catch(error => { rashiCache.delete(reference); throw error; });
     rashiCache.set(reference, promise);
     return promise;
