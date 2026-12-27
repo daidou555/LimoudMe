@@ -12,7 +12,7 @@ const StudyParasha = (() => {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) throw Error('Date invalide.');
     const date = new Date(isoDate + 'T00:00:00Z');
     if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== isoDate) throw Error('Date invalide.');
-    return (date.getUTCDay() + 6) % 7;
+    return date.getUTCDay();
   }
   function browserTimeZone() {
     try { return Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Paris'; }
