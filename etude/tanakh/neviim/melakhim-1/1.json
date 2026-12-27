@@ -25,6 +25,14 @@
     {
       "name": "Rachi sur I Kings 1 (référence des éclairages, sans reproduction de l’édition moderne)",
       "url": "https://www.sefaria.org/Rashi_on_I_Kings.1"
+    },
+    {
+      "name": "Contexte : II Samuel 15–19",
+      "url": "https://www.sefaria.org/II_Samuel.15"
+    },
+    {
+      "name": "I Chroniques 22:9–10",
+      "url": "https://www.sefaria.org/I_Chronicles.22.9-10"
     }
   ],
   "units": [
@@ -40,7 +48,7 @@
           "translation": [
             "Le roi David était vieux, avancé en âge ; on le couvrait de vêtements, mais il ne se réchauffait pas."
           ],
-          "explanation": "Rachi rapporte deux explications midrachiques au froid de David : le manteau de Chaoul qu’il avait déchiré et la frayeur éprouvée devant l’ange à Jérusalem (voir I Samuel 24 et I Chroniques 21).",
+          "explanation": "### Avant de commencer : la fin du règne de David\n\nDavid a unifié Israël et installé sa capitale à Jérusalem, où il a fait transporter l’Arche. Son règne a cependant été marqué par des conflits familiaux : son fils Avchalom s’est révolté contre lui et est mort. David est maintenant âgé. La succession est au cœur du récit.\n\n### Les personnages à connaître\n\n- **David** : roi d’Israël.\n- **Adoniya** : fils de David et de Haguit, né après Avchalom ; il revendique le trône.\n- **Chlomo** : fils de David et de Batchéva, successeur promis.\n- **Batchéva** : mère de Chlomo.\n- **Nathan** : prophète, qui soutient la succession de Chlomo.\n- **Yoav** : chef de l’armée, allié d’Adoniya.\n- **Evyatar** : prêtre, allié d’Adoniya.\n- **Tsadok** : prêtre qui ne rejoint pas Adoniya.\n- **Benayahu** : chef militaire fidèle à David.\n- **Avichag** : jeune Chounamite chargée de servir le roi vieillissant.\n\nRepères : II Samuel 5–6, 15–19 ; I Chroniques 22:9–10 ; I Kings 1.\n\n### Éclairage de Rachi\n\nRachi rapporte deux explications midrachiques au froid de David : le manteau de Chaoul qu’il avait déchiré et la frayeur éprouvée devant l’ange à Jérusalem (voir I Samuel 24 et I Chroniques 21).",
           "rashi": []
         },
         {
@@ -144,7 +152,11 @@
         }
       ],
       "summary": [
-        "Adoniya tente de s’imposer comme successeur tandis que David est affaibli."
+        "### David est affaibli, Adoniya prend l’initiative",
+        "David ne parvient plus à se réchauffer. Ses serviteurs font venir Avichag pour le soigner. Pendant ce temps, son fils Adoniya se comporte déjà comme un roi : chars, cavaliers et escorte. Le texte souligne que son père ne l’avait jamais repris. Rachi y voit un avertissement éducatif.",
+        "### Deux camps se dessinent",
+        "Adoniya obtient l’appui de Yoav et d’Evyatar. Il organise un sacrifice et un banquet auquel il invite ses frères, sauf Chlomo, et écarte également Nathan et Benayahu. Tsadok et les guerriers fidèles à David ne le rejoignent pas. La liste des invités révèle que le banquet est un acte politique, non une simple fête.",
+        "À retenir : David est toujours roi ; Adoniya tente de s’imposer sans attendre sa désignation."
       ],
       "quiz": [
         {
@@ -156,6 +168,34 @@
           ],
           "correct": 0,
           "feedback": "Adoniya tente de s’imposer comme successeur tandis que David est affaibli."
+        }
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Les deux camps au début du chapitre",
+          "headers": [
+            "Adoniya",
+            "Chlomo"
+          ],
+          "rows": [
+            [
+              "Yoav — chef de l’armée",
+              "Nathan — prophète"
+            ],
+            [
+              "Evyatar — prêtre",
+              "Batchéva — mère de Chlomo"
+            ],
+            [
+              "",
+              "Tsadok — prêtre"
+            ],
+            [
+              "",
+              "Benayahu — chef militaire"
+            ]
+          ]
         }
       ]
     },
@@ -286,7 +326,10 @@
         }
       ],
       "summary": [
-        "Nathan et Batchéva rappellent à David sa promesse et le danger de la succession."
+        "### Nathan et Batchéva interviennent",
+        "Nathan apprend que le parti d’Adoniya agit comme si celui-ci était déjà roi. Il avertit Batchéva que sa vie et celle de Chlomo sont menacées par un conflit de succession. Il lui conseille de rappeler à David son serment, puis de venir lui-même confirmer la situation.",
+        "Batchéva expose les faits : Adoniya a organisé un banquet, Chlomo en a été exclu et Israël attend la décision du roi. Elle craint qu’après la mort de David, elle et son fils ne soient traités comme des coupables. Selon Rachi, ils risquent d’être privés de leur rang.",
+        "À retenir : Nathan et Batchéva demandent à David de rendre publique sa décision avant sa mort."
       ],
       "quiz": [
         {
@@ -417,7 +460,9 @@
         }
       ],
       "summary": [
-        "David confirme par serment que Chlomo régnera dès aujourd’hui."
+        "### David tranche la succession",
+        "Nathan arrive pendant l’entretien de Batchéva. Il demande à David si Adoniya a réellement reçu son autorisation et souligne que les partisans de Chlomo ont été exclus du banquet. David rappelle alors Batchéva et renouvelle son serment au nom de Hachem : Chlomo régnera et occupera son trône dès aujourd’hui.",
+        "À retenir : la succession ne reste plus une promesse privée ; David décide de la réaliser immédiatement."
       ],
       "quiz": [
         {
@@ -537,7 +582,10 @@
         }
       ],
       "summary": [
-        "Chlomo est oint à Gui’hon et acclamé par le peuple."
+        "### Chlomo devient roi du vivant de David",
+        "David charge Tsadok, Nathan et Benayahu de conduire Chlomo à Gui’hon sur sa propre mule. Selon Rachi, la monture royale signale sa dignité, et la source symbolise la continuité du règne. Tsadok oint Chlomo avec l’huile prise dans la tente ; le chofar retentit et le peuple acclame le nouveau roi.",
+        "Benayahu souhaite que Hachem accompagne Chlomo et rende son trône encore plus grand que celui de David. Le couronnement public répond ainsi à la tentative d’Adoniya.",
+        "À retenir : Chlomo reçoit l’autorité de David et l’acclamation du peuple."
       ],
       "quiz": [
         {
@@ -701,7 +749,10 @@
         }
       ],
       "summary": [
-        "Adoniya cherche refuge auprès de l’autel ; Chlomo lui accorde une grâce conditionnelle."
+        "### Le parti d’Adoniya se disperse",
+        "Yoav entend le chofar depuis le banquet. Yonatan, fils d’Evyatar, annonce que David a fait couronner Chlomo et que celui-ci siège déjà sur le trône. David a béni Hachem de lui avoir permis de voir son successeur de son vivant. Les invités d’Adoniya prennent peur et se dispersent.",
+        "Adoniya se réfugie auprès de l’autel et demande la garantie de ne pas être exécuté. Chlomo lui accorde une grâce conditionnelle : s’il se conduit dignement, il sera épargné ; s’il agit mal, il mourra. Adoniya se prosterne puis est renvoyé chez lui.",
+        "À retenir : Chlomo est désormais roi, mais la question du comportement futur d’Adoniya reste ouverte."
       ],
       "quiz": [
         {
@@ -718,6 +769,8 @@
     }
   ],
   "chapterSummary": [
-    "David confirme Chlomo comme successeur malgré la tentative d’Adoniya."
+    "### De David à Chlomo",
+    "Le chapitre raconte une succession disputée. Adoniya cherche à prendre le pouvoir alors que David est encore vivant. Nathan et Batchéva rappellent au roi son engagement ; David ordonne le couronnement public de Chlomo. Le parti d’Adoniya se disperse et Chlomo épargne provisoirement son frère.",
+    "Le chapitre suivant poursuivra le récit de la transmission du pouvoir et des dernières instructions de David."
   ]
 }
