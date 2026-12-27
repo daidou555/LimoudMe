@@ -159,6 +159,37 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tanakh",
+      "label": "Tanakh",
+      "hebrew": "תנ״ך",
+      "children": [
+        {
+          "id": "neviim",
+          "label": "Prophètes",
+          "hebrew": "נביאים",
+          "children": [
+            {
+              "id": "chmouel-1",
+              "label": "Chmouel I",
+              "hebrew": "שמואל א׳",
+              "children": [
+                {
+                  "id": "1",
+                  "label": "Chapitre 1 — פרק א",
+                  "courses": [
+                    {
+                      "id": "chmouel-1-perek-1",
+                      "file": "etude/tanakh/neviim/chmouel-1/1.json"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
