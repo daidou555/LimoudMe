@@ -29,6 +29,27 @@ test('mappe dimanche à la montée 1 et lundi à la montée 2', () => {
   assert.equal(api.aliyahIndexForDate('2026-12-26'), 6);
 });
 
+test('charge la montée du dimanche Chémot 1:1–17', async () => {
+  const calls = [];
+  const aliyot = ['Exodus 1:1-1:17', 'Exodus 1:18-2:10', 'Exodus 2:11-2:25', 'Exodus 3:1-3:15', 'Exodus 3:16-4:17', 'Exodus 4:18-4:31', 'Exodus 5:1-6:1', 'Exodus 5:22-6:1'];
+  const api = loadModule(async url => {
+    const parsed = new URL(url);
+    calls.push(parsed.pathname);
+    if (parsed.pathname === '/api/calendars') return { ok: true, json: async () => ({ calendar_items: [{
+      title: { en: 'Parashat Hashavua' }, displayValue: { en: 'Shemot', he: 'שמות' }, extraDetails: { aliyot }
+    }] }) };
+    return { ok: true, json: async () => ({ versions: [
+      { versionTitle: 'Miqra according to the Masorah', languageFamilyName: 'hebrew', text: Array.from({ length: 17 }, (_, i) => 'hebreu-' + (i + 1)) },
+      { versionTitle: 'Bible du Rabbinat 1899 [fr]', languageFamilyName: 'french', text: Array.from({ length: 17 }, (_, i) => 'français-' + (i + 1)) }
+    ] }) };
+  });
+  const result = await api.load({ diaspora: true, date: '2026-12-27', timeZone: 'Europe/Paris' });
+  assert.equal(result.data.unit.passages.length, 17);
+  assert.equal(result.data.unit.passages[0].reference, 'Exodus 1:1');
+  assert.equal(result.data.unit.passages.at(-1).reference, 'Exodus 1:17');
+  assert.deepEqual(calls, ['/api/calendars', '/api/v3/texts/Exodus%201%3A1-1%3A17']);
+});
+
 test('charge la montée du lundi et garde les versets reliés à leur référence', async () => {
   const aliyot = [
     'Exodus 1:1-1:17', 'Exodus 1:18-2:10', 'Exodus 2:11-2:25', 'Exodus 3:1-3:15',
