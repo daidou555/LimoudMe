@@ -186,6 +186,23 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "melakhim-1",
+              "label": "Melakhim I — Les Rois I",
+              "hebrew": "מלכים א׳",
+              "children": [
+                {
+                  "id": "1",
+                  "label": "Chapitre 1 — פרק א",
+                  "courses": [
+                    {
+                      "id": "melakhim-1-perek-1",
+                      "file": "etude/tanakh/neviim/melakhim-1/1.json"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
