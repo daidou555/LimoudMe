@@ -103,3 +103,33 @@ test('Rachi est récupéré à la demande depuis une version du domaine public',
   assert.equal(comments[0].translation, '');
   assert.equal(calls, 1);
 });
+test('charge les sept montées de la semaine dans l’ordre et en un parcours commun', async () => {
+  const aliyot = [
+    'Exodus 1:1-1:17', 'Exodus 1:18-1:22', 'Exodus 2:1-2:5', 'Exodus 2:6-2:10',
+    'Exodus 3:1-3:5', 'Exodus 3:6-3:10', 'Exodus 3:11-3:15'
+  ];
+  const requests = [];
+  const api = loadModule(async url => {
+    const parsed = new URL(url);
+    requests.push(parsed.pathname);
+    if (parsed.pathname === '/api/calendars') return { ok: true, json: async () => ({ calendar_items: [{
+      title: { en: 'Parashat Hashavua' }, displayValue: { en: 'Shemot', he: 'שמות' }, extraDetails: { aliyot }
+    }] }) };
+    const reference = decodeURIComponent(parsed.pathname.split('/').pop());
+    const match = /Exodus (\d+):(\d+)-(?:(\d+):)?(\d+)/.exec(reference);
+    const startChapter = Number(match[1]), startVerse = Number(match[2]), endChapter = Number(match[3] || match[1]), endVerse = Number(match[4]);
+    const count = endChapter === startChapter ? endVerse - startVerse + 1 : 1;
+    return { ok: true, json: async () => ({ versions: [
+      { versionTitle: 'Miqra according to the Masorah', languageFamilyName: 'hebrew', text: Array.from({ length: count }, () => 'hebreu') },
+      { versionTitle: 'Bible du Rabbinat 1899 [fr]', languageFamilyName: 'french', text: Array.from({ length: count }, () => 'français') }
+    ] }) };
+  });
+  const result = await api.loadWeek({ diaspora: true, date: '2026-12-28', timeZone: 'Europe/Paris' });
+  assert.equal(result.units.length, 7);
+  assert.equal(result.units[0].name, 'Montée 1 — שמות');
+  assert.equal(result.units[6].name, 'Montée 7 — שמות');
+  assert.equal(result.units[1].passages[0].reference, 'Exodus 1:18');
+  assert.equal(result.units[6].passages.at(-1).reference, 'Exodus 3:15');
+  assert.equal(requests.filter(path => path === '/api/calendars').length, 1);
+  assert.equal(requests.filter(path => path.startsWith('/api/v3/texts/')).length, 7);
+});
