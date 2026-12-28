@@ -33,6 +33,18 @@
     {
       "name": "I Chroniques 22:9–10",
       "url": "https://www.sefaria.org/I_Chronicles.22.9-10"
+    },
+    {
+      "name": "Metsoudat David — 1:1:1",
+      "url": "https://www.sefaria.org/Metzudat_David_on_I_Kings.1.1.1"
+    },
+    {
+      "name": "Metsoudat David — 1:1:2",
+      "url": "https://www.sefaria.org/Metzudat_David_on_I_Kings.1.1.2"
+    },
+    {
+      "name": "Metsoudat Tsion — 1:1:1",
+      "url": "https://www.sefaria.org/Metzudat_Zion_on_I_Kings.1.1.1"
     }
   ],
   "units": [
@@ -49,7 +61,42 @@
             "Le roi David était vieux, avancé en âge ; on le couvrait de vêtements, mais il ne se réchauffait pas."
           ],
           "explanation": "### Avant de commencer : la fin du règne de David\n\nDavid a unifié Israël et installé sa capitale à Jérusalem, où il a fait transporter l’Arche. Son règne a cependant été marqué par des conflits familiaux : son fils Avchalom s’est révolté contre lui et est mort. David est maintenant âgé. La succession est au cœur du récit.\n\n### Les personnages à connaître\n\n- **David** : roi d’Israël.\n- **Adoniya** : fils de David et de Haguit, né après Avchalom ; il revendique le trône.\n- **Chlomo** : fils de David et de Batchéva, successeur promis.\n- **Batchéva** : mère de Chlomo.\n- **Nathan** : prophète, qui soutient la succession de Chlomo.\n- **Yoav** : chef de l’armée, allié d’Adoniya.\n- **Evyatar** : prêtre, allié d’Adoniya.\n- **Tsadok** : prêtre qui ne rejoint pas Adoniya.\n- **Benayahu** : chef militaire fidèle à David.\n- **Avichag** : jeune Chounamite chargée de servir le roi vieillissant.\n\nRepères : II Samuel 5–6, 15–19 ; I Chroniques 22:9–10 ; I Kings 1.\n\n### Éclairage de Rachi\n\nRachi rapporte deux explications midrachiques au froid de David : le manteau de Chaoul qu’il avait déchiré et la frayeur éprouvée devant l’ange à Jérusalem (voir I Samuel 24 et I Chroniques 21).",
-          "rashi": []
+          "rashi": [],
+          "contributions": [
+            {
+              "authorId": "david-altschuler",
+              "work": "Metsoudat David",
+              "reference": "I Rois 1:1",
+              "originalText": "זָקֵן בָּא בַּיָּמִים. כִּי זָקֵן יֵאָמֵר בִּלְשׁוֹן בְּנֵי אָדָם עַל הַמּוּחָשׁ הַנִּרְאֶה בָּאָדָם, מִלֹּבֶן הַשֵּׂעָר וְהַקְמָטַת הַפָּנִים, וְלִפְעָמִים תַּקְדִּים לָבוֹא בְּלֹא עֵת, וְלָזֶה פֵּרֵשׁ וְאָמַר בָּא בַּיָּמִים, כְּאוֹמֵר הַזִּקְנָה בָּא בִּזְמַנּוֹ לְפִי הַיָּמִים׃",
+              "originalLanguage": "hebrew",
+              "translation": "Vieux, avancé en âge. Dans le langage des hommes, le terme « vieux » désigne les signes perceptibles et visibles chez une personne, tels que la blancheur des cheveux et les rides du visage. Parfois, la vieillesse survient prématurément. C’est pourquoi le texte précise « avancé en âge », comme pour dire que la vieillesse est arrivée en son temps, conformément au nombre de ses jours.",
+              "sourceUrl": "https://www.sefaria.org/Metzudat_David_on_I_Kings.1.1.1",
+              "sourceLabel": "Sefaria — On Your Way (domaine public) ; vocalisation éditoriale Limoud Me, à relire",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "david-altschuler",
+              "work": "Metsoudat David",
+              "reference": "I Rois 1:1",
+              "originalText": "וַיְכַסֻּהוּ. עִם שֶׁהָיוּ מְכַסִּים אוֹתוֹ בַּבְּגָדִים, מִכָּל מָקוֹם לֹא הָיָה בְּשָׂרוֹ מִתְחַמֵּם׃",
+              "originalLanguage": "hebrew",
+              "translation": "Ils le couvrirent. Bien qu’ils le couvrissent de vêtements, sa chair ne se réchauffait pas pour autant.",
+              "sourceUrl": "https://www.sefaria.org/Metzudat_David_on_I_Kings.1.1.2",
+              "sourceLabel": "Sefaria — On Your Way (domaine public) ; vocalisation éditoriale Limoud Me, à relire",
+              "attribution": "exact-quote"
+            },
+            {
+              "authorId": "yechiel-hillel-altschuler",
+              "work": "Metsoudat Tsion",
+              "reference": "I Rois 1:1",
+              "originalText": "יִחַם. מִלְּשׁוֹן חֲמִימוּת׃",
+              "originalLanguage": "hebrew",
+              "translation": "Se réchauffer. Ce mot relève de la notion de chaleur.",
+              "sourceUrl": "https://www.sefaria.org/Metzudat_Zion_on_I_Kings.1.1.1",
+              "sourceLabel": "Sefaria — On Your Way (domaine public) ; vocalisation éditoriale Limoud Me, à relire",
+              "attribution": "exact-quote"
+            }
+          ]
         },
         {
           "id": "p2",
