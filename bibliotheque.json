@@ -166,6 +166,26 @@
       "hebrew": "תנ״ך",
       "children": [
         {
+          "id": "torah",
+          "label": "Torah",
+          "hebrew": "תורה",
+          "children": [
+            {
+              "id": "paracha",
+              "label": "Paracha",
+              "hebrew": "פרשה",
+              "courses": [
+                {
+                  "id": "paracha-week",
+                  "label": "Les sept montées de la semaine",
+                  "href": "./etude.html?paracha=semaine",
+                  "description": "Parcourir la paracha actuelle et choisir l’une de ses sept montées."
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "neviim",
           "label": "Prophètes",
           "hebrew": "נביאים",

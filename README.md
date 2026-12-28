@@ -54,7 +54,7 @@ Exemple d'un dossier de perek :
 - Ajouter un amoud dans un perek : ajouter son fichier JSON et une entrée `courses` avec un identifiant unique dans tout le catalogue.
 - Ajouter une michna ou une page dans un fichier de chapitre : compléter sa liste `units`. L'accueil déduit automatiquement les pages de cette liste (ou de `unit` pour un fichier à unité unique).
 - Garder les identifiants de parcours, d'unités et de passages stables pour conserver les liens et la progression. Les anciennes URL `etude.html?parcours=...` restent compatibles.
-- Un lien vers un dossier utilise `index.html#/michna/bikourim/2`. Un lien vers une unité utilise `etude.html?parcours=bikourim2&unite=bikourim-2-4`.
+- Un lien vers un dossier utilise `index.html#/michna/bikourim/2`. Un lien vers une unité utilise `etude.html?parcours=bikourim2&unite=bikourim-2-4`. Une entrée de navigation dynamique peut fournir `href`, `label` et `description` au lieu d’un fichier JSON de cours ; elle sert notamment à ouvrir les contenus actuels de la Paracha.
 
 Le lecteur conserve la lecture passage par passage, les commentaires, les synthèses et les QCM. Le réglage A− / A+ de la taille hébraïque et la progression sont enregistrés localement dans le navigateur. Les flashcards d'araméen restent indépendantes de la bibliothèque.
 
@@ -223,11 +223,11 @@ Le premier rattachement est le passage p1 de `etude/halakha/michna-beroura/orah-
 
 ## Paracha du jour — montée, té’amim et Rachi
 
-Depuis l’accueil, « Paracha du jour » ouvre directement l’aliya correspondant au jour civil dans le fuseau horaire du navigateur : dimanche = montée 1, lundi = 2, …, samedi = 7. Le lecteur utilise le calendrier Sefaria (\`/api/calendars\`) et ses sept \`extraDetails.aliyot\`, puis récupère les versets avec l’API Texts v3. L’option Israël/Diaspora est mémorisée dans le navigateur (\`limoudme.paracha.calendar.v1\`) ; la valeur initiale est Diaspora.
+Depuis l’accueil, « Paracha du jour » ouvre directement l’aliya correspondant au jour civil dans le fuseau horaire du navigateur : dimanche = montée 1, lundi = 2, …, samedi = 7. Les sept montées sont aussi accessibles depuis la bibliothèque générale : Tanakh → Torah → Paracha → « Les sept montées de la semaine ». Le parcours hebdomadaire permet de choisir une montée sans changer le raccourci direct du jour. Le lecteur utilise le calendrier Sefaria (\`/api/calendars\`) et ses sept \`extraDetails.aliyot\`, puis récupère les versets avec l’API Texts v3. L’option Israël/Diaspora est mémorisée dans le navigateur (\`limoudme.paracha.calendar.v1\`) ; la valeur initiale est Diaspora.
 
 L’édition hébraïque est « Miqra according to the Masorah » (té’amim, CC BY-SA). La traduction vient de « Bible du Rabbinat 1899 [fr] » (domaine public). Les références et attributions restent visibles dans les liens de source du lecteur. Rachi est chargé seulement à l’ouverture de sa section, depuis l’édition hébraïque de Sefaria indiquée comme domaine public ; aucune traduction française de Rachi n’est disponible dans cette édition, donc l’application le signale au lieu d’en créer une.
 
-Si le calendrier, le texte ou une édition n’est pas accessible, le lecteur indique que la paracha du jour est indisponible. Aucun corpus local ni backend n’est ajouté ; le texte du jour dépend de la disponibilité de l’API Sefaria.
+Si le calendrier, le texte ou une édition n’est pas accessible, le lecteur indique que la paracha du jour est indisponible. Les sept montées de la semaine sont chargées dynamiquement depuis Sefaria, sans copier le texte de la Torah dans les fichiers statiques. Le corpus local ne contient que les éventuels enrichissements de Rachi ; aucun backend n’est ajouté.
 
 Vérification de référence : le 27 décembre 2026 (dimanche), l’aliya 1 est Chémot 1:1–17 ; le 28 décembre (lundi), l’aliya 2 est Chémot 1:18–2:10. Les tests de correspondance des jours et de chargement des références sont dans \`tests/parasha.test.cjs\` (commande : \`node --test tests/parasha.test.cjs\`).
 
