@@ -200,6 +200,36 @@
         "Mikhlol",
         "Sefer HaChorachim"
       ]
+    },
+    {
+      "id": "david-altschuler",
+      "french": "Rabbi David Altschuler",
+      "hebrew": "רבי דוד אלטשולר",
+      "aliases": [
+        "Metsoudat David",
+        "Metzudat David"
+      ],
+      "period": "XVIIIe siècle",
+      "biography": "Auteur des commentaires sur les Prophètes et les Écrits, achevés et organisés par son fils.",
+      "works": [
+        "Metsoudat David",
+        "Metsoudat Tsion"
+      ]
+    },
+    {
+      "id": "yechiel-hillel-altschuler",
+      "french": "Rabbi Ye’hiel Hillel Altschuler",
+      "hebrew": "רבי יחיאל הלל אלטשולר",
+      "aliases": [
+        "Metsoudat Tsion",
+        "Metzudat Zion"
+      ],
+      "period": "XVIIIe siècle",
+      "biography": "Fils de Rabbi David Altschuler, il acheva son travail et organisa les deux commentaires des Metsoudot.",
+      "works": [
+        "Metsoudat David",
+        "Metsoudat Tsion"
+      ]
     }
   ]
 }
