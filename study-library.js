@@ -20,7 +20,9 @@ const StudyLibrary = (() => {
             ids.add(child.id); visit(child);
           }
           for (const course of node.courses || []) {
-            if (!slug.test(course.id) || routes.has(course.id) || !/^etude\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+\.json$/.test(course.file)) throw Error('Parcours invalide : ' + course.id);
+            const hasLocalFile = typeof course.file === 'string' && /^etude\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+\.json$/.test(course.file);
+            const hasDynamicHref = typeof course.href === 'string' && course.href.length > 0;
+            if (!slug.test(course.id) || routes.has(course.id) || (!hasLocalFile && !hasDynamicHref)) throw Error('Parcours invalide : ' + course.id);
             routes.add(course.id);
           }
         }
