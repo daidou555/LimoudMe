@@ -994,21 +994,22 @@
           "title": "Un statut incertain",
           "text": "כּוֹי, יֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַחַיָּה; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַבְּהֵמָה; וְיֶשׁ בּוֹ דְּרָכִים שָׁוֶה לַבְּהֵמָה וְלַחַיָּה; וְיֶשׁ בּוֹ דְּרָכִים שֶׁאֵינוֹ שָׁוֶה לֹא לַבְּהֵמָה וְלֹא לַחַיָּה.",
           "translation": [
-            "Le koy ressemble sous certains aspects à une haya (animal sauvage), sous d’autres à une behema (animal domestique), sous d’autres aux deux et sous d’autres à aucun des deux."
+            "Le koy a des aspects sous lesquels il est assimilé à une ‘haya (animal sauvage), d’autres sous lesquels il est assimilé à une béhéma (animal domestique), d’autres sous lesquels il est assimilé à la béhéma et à la ‘haya, et d’autres sous lesquels il n’est assimilé ni à la béhéma ni à la ‘haya."
           ],
-          "explanation": "",
+          "explanation": "**דְּרָכִים — aspects, manières :** ici, il s’agit de règles halakhiques, non nécessairement de ressemblances physiques. La Michna annonce quatre catégories de règles. Le fait que certaines soient propres au koy ne signifie pas que les Sages aient défini une troisième catégorie zoologique. Les michnayot 9 à 11 détaillent ces conséquences.",
           "rashi": [
             {
               "text": "כּוֹי. נֶחְלְקוּ בוֹ חַכְמֵי יִשְׂרָאֵל, יֵשׁ אוֹמְרִים שֶׁהוּא אֵיל הַבָּר, וְיֵשׁ אוֹמְרִים שֶׁהוּא תַּיִשׁ הַבָּא עַל הַצְּבִיָּה, וְיֵשׁ אוֹמְרִים בְּרִיָּה בִּפְנֵי עַצְמָהּ הִיא. וְלֹא הִכְרִיעוּ בָהּ חֲכָמִים אִם חַיָּה הִיא אִם בְּהֵמָה:",
-              "translation": "Le koy. Les Sages d’Israël ont divergé à son sujet : certains disent qu’il est un bélier sauvage, certains qu’il est le produit d’un bouc avec une gazelle, et certains qu’il est une créature à part entière. Les Sages n’ont pas tranché s’il s’agit d’une haya ou d’une behema.",
-              "explanation": "Il ne faut pas attribuer avec certitude au koy une espèce animale moderne. Le commentaire présente plusieurs identifications et, surtout, **l’incertitude de sa classification juridique**.\n\nCelle-ci explique pourquoi les michnayot suivantes comparent séparément ses règles à celles des animaux sauvages et domestiques."
+              "translation": "Le koy. Les Sages d’Israël ont divergé à son sujet. Certains disent qu’il est le bélier sauvage ; d’autres disent qu’il est issu d’un bouc qui s’est accouplé avec une gazelle femelle ; d’autres disent qu’il s’agit d’une créature à part entière. Les Sages n’ont pas tranché s’il s’agit d’une ‘haya ou d’une béhéma.",
+              "explanation": "### Vocabulaire\n\n- נֶחְלְקוּ בוֹ : ils ont divergé à son sujet.\n- אֵיל הַבָּר : bélier sauvage ; בָּר qualifie ici l’animal de sauvage.\n- תַּיִשׁ : bouc ; צְבִיָּה : gazelle femelle (צְבִי : gazelle mâle).\n- בְּרִיָּה בִּפְנֵי עַצְמָהּ : créature à part entière, distincte.\n- הִכְרִיעוּ : ils ont tranché, décidé.\n\n### Le doute\n\nLes trois opinions portent sur la nature du koy. La classification halakhique demeure incertaine : il ne s’agit pas de choisir arbitrairement l’une des deux catégories, mais d’examiner les conséquences du doute selon la règle concernée. L’identification zoologique moderne est elle aussi incertaine : le mouflon a notamment été proposé, sans preuve décisive. Le croisement décrit est un avis antique, non une reproduction biologiquement démontrée."
             }
           ]
         }
       ],
       "summary": [
-        "Quatre catégories de règles pour le koy.",
-        "Son statut reste incertain ; les michnayot suivantes détaillent les conséquences."
+        "La Michna présente quatre catégories de règles halakhiques : comme une ‘haya, comme une béhéma, comme les deux, ou différentes des deux.",
+        "Le Bartenoura rapporte trois identifications envisagées : bélier sauvage, hybride supposé issu d’un bouc et d’une gazelle femelle, ou créature à part entière.",
+        "Les Sages n’ont pas tranché son statut ; les michnayot 9 à 11 détaillent les implications du doute."
       ],
       "quiz": [
         {
@@ -1424,6 +1425,10 @@
     {
       "name": "Choul’han Aroukh, Yoré Déa 66,10",
       "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Yoreh_De'ah.66.10"
+    },
+    {
+      "name": "Rav Steinsaltz — Nazir 34a-b, hypothèses d’identification zoologique du koy",
+      "url": "https://steinsaltz.org/daf/nazir34/"
     }
   ],
   "commentaryExplanationLabel": "Explication approfondie"
