@@ -1446,6 +1446,263 @@
       ]
     },
     {
+      "id": "yalkout-yossef-oc-1-10",
+      "name": "Halakha 10 — י — Consacrer le début de la journée",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le commencement",
+          "text": "עִקַּר הַיּוֹם הוּא הָרֵאשִׁית וְהַהַתְחָלָה, וְלָכֵן רָאוּי שֶׁיַּקְדִּישׁ רֵאשִׁית הַיּוֹם בְּעָמְדוֹ בַּבֹּקֶר לַעֲבוֹדַת ה' יִתְבָּרַךְ.",
+          "translation": [
+            "L’essentiel de la journée réside dans son commencement et son début. Il convient donc de consacrer le début de la journée, lorsqu’on se lève le matin, au service d’Hachem, béni soit-Il."
+          ],
+          "explanation": "**רָאוּי** exprime ici une conduite recommandée. Le début donne une orientation à la suite.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La première pensée",
+          "text": "וְגַם מַחֲשַׁבְתּוֹ הָרִאשׁוֹנָה תִּהְיֶה לַחְשֹׁב בְּגַדְלוּת הַבּוֹרֵא יִתְבָּרַךְ, וּבְחַסְדּוֹ שֶׁעָשָׂה לוֹ בְּמַה־שֶּׁהֶחֱזִיר לוֹ נִשְׁמָתוֹ.",
+          "translation": [
+            "Sa première pensée sera également de méditer sur la grandeur du Créateur, béni soit-Il, et sur la bonté qu’Il lui a témoignée en lui restituant son âme."
+          ],
+          "explanation": "Le Modé Ani étudié en halakha 9 exprime cette reconnaissance.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Les premiers pas et paroles",
+          "text": "וְגַם הֲלִיכָה רִאשׁוֹנָה שֶׁלּוֹ תִּהְיֶה לַעֲבוֹדַת ה' יִתְבָּרַךְ, וְהַדִּבּוּר הָרִאשׁוֹן יִהְיֶה בְּדִבְרֵי תוֹרָה וּתְפִלָּה,",
+          "translation": [
+            "Ses premiers pas seront également consacrés au service d’Hachem, béni soit-Il, et ses premières paroles seront des paroles de Torah et de prière,"
+          ],
+          "explanation": "Exemple : se diriger vers la préparation de la prière plutôt que commencer par des distractions.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Le premier acte",
+          "text": "וַעֲשִׂיָּה רִאשׁוֹנָה תִּהְיֶה לְשֵׁם ה' יִתְבָּרַךְ, וְאָז הַכֹּל נִגְרָר אַחַר הַהַתְחָלָה. [ילקו\"י השכמת הבוקר, מהדורת תשס\"ד, עמוד צב].",
+          "translation": [
+            "et son premier acte sera accompli pour Hachem, béni soit-Il ; alors tout sera entraîné à la suite du commencement. [Yalkout Yossef, lever matinal, édition 5764, p. 92.]"
+          ],
+          "explanation": "**לְשֵׁם ה׳** : pour Hachem. Le texte présente le commencement comme un moteur de la conduite ultérieure.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "Consacrer le début de la journée au service divin.",
+        "Orienter la pensée, les pas, la parole et l’action vers Hachem."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quelle pensée privilégier au réveil ?",
+          "options": [
+            "La grandeur et la bonté du Créateur",
+            "Les distractions"
+          ],
+          "correct": 0,
+          "feedback": "Le texte évoque la restitution de l’âme."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quels aspects du commencement sont concernés ?",
+          "options": [
+            "Seulement la parole",
+            "Pensée, pas, parole et action"
+          ],
+          "correct": 1,
+          "feedback": "Le texte les énumère tous."
+        }
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Les quatre premiers élans de la journée",
+          "headers": [
+            "Dimension",
+            "Orientation"
+          ],
+          "rows": [
+            [
+              "Pensée",
+              "Grandeur et bonté du Créateur"
+            ],
+            [
+              "Pas",
+              "Service divin"
+            ],
+            [
+              "Parole",
+              "Torah et prière"
+            ],
+            [
+              "Acte",
+              "Pour Hachem"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-11",
+      "name": "Halakha 11 — יא — Éduquer les enfants aux mitsvot du réveil",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Modé Ani",
+          "text": "קָטָן הַיּוֹדֵעַ  לְדַבֵּר, טוֹב וְנָכוֹן לְהַרְגִּילוֹ לוֹמַר בְּקוּמוֹ מִשְּׁנָתוֹ׃ \"מוֹדֶה אֲנִי לְפָנֶיךָ\" וְכוּ',",
+          "translation": [
+            "Il est bon et approprié d’habituer un enfant mineur qui sait parler à dire, lorsqu’il se lève de son sommeil : « Je Te remercie devant Toi », etc.,"
+          ],
+          "explanation": "**לְהַרְגִּילוֹ** : l’habituer. Le critère mentionné est la capacité de parler, non un âge chiffré.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Netilat Yadayim",
+          "text": "וּלְחַנְּכוֹ לִטֹּל יָדָיו. [ילקו\"י הלכות השכמת הבוקר, מהדורת תשס\"ד, עמוד צג].",
+          "translation": [
+            "et de l’éduquer à procéder à l’ablution de ses mains. [Yalkout Yossef, lois du lever matinal, édition 5764, p. 93.]"
+          ],
+          "explanation": "**חִנּוּךְ** : éducation aux mitsvot. L’apprentissage progressif ne doit pas être confondu avec l’obligation personnelle de l’adulte.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "Habituer l’enfant qui sait parler au Modé Ani.",
+        "L’éduquer à l’ablution matinale."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quel critère est mentionné pour Modé Ani ?",
+          "options": [
+            "Savoir parler",
+            "Avoir treize ans"
+          ],
+          "correct": 0,
+          "feedback": "Le texte dit קָטָן הַיּוֹדֵעַ לְדַבֵּר."
+        },
+        {
+          "id": "q2",
+          "prompt": "À quel autre geste éduquer l’enfant ?",
+          "options": [
+            "Au jeûne",
+            "À Netilat Yadayim"
+          ],
+          "correct": 1,
+          "feedback": "Le passage mentionne l’ablution des mains."
+        }
+      ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-12",
+      "name": "Halakha 12 — יב — La conscience de la présence divine",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Chiviti",
+          "text": "מַה־שֶּׁאָמַר דָּוִד הַמֶּלֶךְ, עָלָיו הַשָּׁלוֹם (תְּהִלִּים טז, ח)׃ \"שִׁוִּיתִי ה' לְנֶגְדִּי תָמִיד\". זֶה כְּלָל גָּדוֹל בַּתּוֹרָה וּבְמַעֲלוֹת הַצַּדִּיקִים,",
+          "translation": [
+            "Ce qu’a dit le roi David, que la paix soit sur lui (Tehillim 16,8) : « J’ai placé Hachem constamment devant moi », est un grand principe de la Torah et des qualités des justes."
+          ],
+          "explanation": "**שִׁוִּיתִי** : j’ai placé. Il s’agit de garder à l’esprit la présence divine.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La présence divine",
+          "text": "וְלָכֵן עַל כָּל־אֶחָד לָשִׂים עַל לִבּוֹ שֶׁהַמֶּלֶךְ  הַגָּדוֹל הַקָּדוֹשׁ בָּרוּךְ־הוּא, אֲשֶׁר מְלֹא כָל־הָאָרֶץ כְּבוֹדוֹ, עוֹמֵד עָלָיו וְרוֹאֶה מַעֲשָׂיו, כְּמוֹ שֶׁנֶּאֱמַר׃ \"אִם יִסָּתֵר אִישׁ בַּמִּסְתָּרִים, וַאֲנִי לֹא אֶרְאֶנּוּ נְאֻם ה'\".",
+          "translation": [
+            "C’est pourquoi chacun doit prendre à cœur que le grand Roi, le Saint béni soit-Il, dont la gloire remplit toute la terre, se tient auprès de lui et voit ses actes, comme il est dit : « Un homme se cacherait-il dans des cachettes sans que Je le voie ? — parole d’Hachem. »"
+          ],
+          "explanation": "Rapprochements : Yechayahou 6,3 et Yirmeyahou 23,24. La présence divine n’est pas à comprendre comme une présence corporelle.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Les effets sur la conduite",
+          "text": "וְכַאֲשֶׁר יַחְשֹׁב כֵּן בְּלִבּוֹ, מִיָּד יַגִּיעַ  אֵלָיו הַיִּרְאָה וְהַהַכְנָעָה מִפְּנֵי ה' יִתְבָּרַךְ, וְיִתְבַּיֵּשׁ מִמֶּנּוּ תָּמִיד, וְתִהְיֶה הִתְנַהֲגוּתוֹ שׁוֹנָה לְטוֹבָה.",
+          "translation": [
+            "Lorsqu’il pensera ainsi dans son cœur, la crainte et la soumission devant Hachem, béni soit-Il, lui viendront immédiatement ; il éprouvera constamment de la honte devant Lui et sa conduite changera en mieux."
+          ],
+          "explanation": "La conscience de la présence divine vise une transformation concrète de la conduite. La honte évoque ici la retenue morale devant Hachem.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Approfondir et revenir",
+          "text": "[וְאִם לֹא תַגִּיעַ  אֵלָיו הַיִּרְאָה מִיָּד, יַעֲמִיק הַרְבֵּה בְּעִנְיָן זֶה, עַד שֶׁתַּגִּיעַ  אֵלָיו הַיִּרְאָה. וְגַם יָשׁוּב בִּתְשׁוּבָה שְׁלֵמָה עַל כָּל־עֲוֹנוֹתָיו, שֶׁהֵם הַמּוֹנְעִים מִמֶּנּוּ מֵהַגִּיעַ  אֵלָיו הַיִּרְאָה, כְּמוֹ שֶׁנֶּאֱמַר׃ \"עֲוֹנֹתֵיכֶם הָיוּ מַבְדִּילִים\" וְגוֹ'].",
+          "translation": [
+            "[Et si la crainte ne lui vient pas immédiatement, il approfondira beaucoup ce sujet jusqu’à ce que la crainte lui vienne. Il reviendra également par une Techouva complète sur toutes ses fautes, qui empêchent la crainte de lui parvenir, comme il est dit : « Vos fautes faisaient séparation », etc.]"
+          ],
+          "explanation": "Le texte prévoit explicitement que la crainte ne se développe pas toujours immédiatement. Il propose la réflexion approfondie et la Techouva. Rapprochement : Yechayahou 59,2.",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Même seul",
+          "text": "וְגַם כְּשֶׁהוּא לְבַדּוֹ, יֵדַע לִפְנֵי מִי הוּא עוֹמֵד. [ילקו\"י, מהדורת תשס\"ד, הלכות השכמת הבוקר, עמ' צד. שאר\"י ח\"א עמוד ג'].",
+          "translation": [
+            "Et même lorsqu’il est seul, il saura devant Qui il se tient. [Yalkout Yossef, édition 5764, lois du lever matinal, p. 94 ; Chéérit Yossef, vol. 1, p. 3.]"
+          ],
+          "explanation": "La conduite ne dépend pas uniquement du regard des autres. Ce principe rappelle l’ouverture du Rama sur Ora’h Haïm 1,1.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "Garder constamment à l’esprit la présence divine.",
+        "Cette conscience favorise la crainte, l’humilité et une meilleure conduite.",
+        "Si la crainte ne vient pas immédiatement, approfondir la réflexion et pratiquer la Techouva.",
+        "Même seul, savoir devant Qui on se tient."
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Quel verset ouvre le passage ?",
+          "options": [
+            "Chiviti Hachem lenegdi tamid",
+            "Modé Ani"
+          ],
+          "correct": 0,
+          "feedback": "Tehillim 16,8."
+        },
+        {
+          "id": "q2",
+          "prompt": "Que faire si la crainte ne vient pas immédiatement ?",
+          "options": [
+            "Abandonner",
+            "Approfondir la réflexion et faire Techouva"
+          ],
+          "correct": 1,
+          "feedback": "Le passage prévoit explicitement ce cas."
+        },
+        {
+          "id": "q3",
+          "prompt": "Le principe s’applique-t-il lorsqu’on est seul ?",
+          "options": [
+            "Oui",
+            "Non"
+          ],
+          "correct": 0,
+          "feedback": "Le dernier énoncé le précise."
+        }
+      ]
+    },
+    {
       "id": "yalkout-yossef-oc-1-13",
       "name": "Halakha 13 — יג — Renforcer la crainte du Ciel",
       "passages": [
@@ -1647,6 +1904,9 @@
     "**Halakha 7 :** concilier l’étude nocturne et les échéances du Chema et de la prière.",
     "**Halakha 8 :** se lever avec empressement sans précipitation physique.",
     "**Halakha 9 :** reconnaissance au réveil, ablution des mains et distinction entre règle et rigueur.",
+    "**Halakha 10 :** Consacrer le début de la journée au service divin.",
+    "**Halakha 11 :** Habituer l’enfant qui sait parler au Modé Ani.",
+    "**Halakha 12 :** Garder constamment à l’esprit la présence divine.",
     "**Halakha 13 :** moyens concrets de renforcer la crainte du Ciel."
   ],
   "sources": [
@@ -1725,6 +1985,22 @@
     {
       "name": "Berakhot 33b",
       "url": "https://www.sefaria.org/Berakhot.33b"
+    },
+    {
+      "name": "Tehillim 16:8",
+      "url": "https://www.sefaria.org/Psalms.16.8"
+    },
+    {
+      "name": "Yechayahou 6:3",
+      "url": "https://www.sefaria.org/Isaiah.6.3"
+    },
+    {
+      "name": "Yirmeyahou 23:24",
+      "url": "https://www.sefaria.org/Jeremiah.23.24"
+    },
+    {
+      "name": "Yechayahou 59:2",
+      "url": "https://www.sefaria.org/Isaiah.59.2"
     }
   ],
   "license": {
