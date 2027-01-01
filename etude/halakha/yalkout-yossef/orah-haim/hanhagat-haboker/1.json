@@ -1892,6 +1892,128 @@
           "feedback": "Prier pour une crainte pure d’Hachem."
         }
       ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-14",
+      "name": "Halakha 14 — יד — Courage et limites de la confrontation",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Ne pas avoir honte",
+          "text": "כְּבָר נִתְבָּאַר [סָעִיף א'] שֶׁהַמְקַיֵּם אֶת מִצְוֹת ה' אֵין לוֹ לְהִתְבַּיֵּשׁ מִפְּנֵי בְּנֵי אָדָם הַמַּלְעִיגִים עָלָיו,",
+          "translation": [
+            "Il a déjà été expliqué [au paragraphe 1] que celui qui accomplit les commandements d’Hachem ne doit pas éprouver de honte devant les personnes qui se moquent de lui,"
+          ],
+          "explanation": "Le courage de pratiquer les mitsvot malgré les moqueries rejoint l’enseignement de la halakha 1. Par exemple, ne pas renoncer au Birkat Hamazon par crainte du regard des autres.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Éviter la querelle",
+          "text": "אַךְ  לֹא יִתְקוֹטֵט וְיָרִיב עִמָּהֶם, גַּם כְּדֵי שֶׁלֹּא יִתְרַגֵּל לְמִדַּת הָעַזּוּת הַמְגֻנָּה מְאֹד.",
+          "translation": [
+            "mais il ne se disputera pas et ne se querellera pas avec eux, notamment afin de ne pas s’habituer au trait de caractère de l’insolence, qui est extrêmement blâmable."
+          ],
+          "explanation": "**Courage et insolence :** résister aux moqueries ne signifie pas répondre avec agressivité. Le texte souligne le risque de prendre une mauvaise habitude.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "L’exception communautaire",
+          "text": "[וְאִם מַטְּרָתוֹ לְהַשְׁפִּיעַ  עַל עִנְיְנֵי הַקְּהִלָּה בְּעִנְיְנֵי הַתּוֹרָה וְהַמִּצְוֹת, וְנִסָּה בְּדַרְכֵי שָׁלוֹם וְלֹא הִצְלִיחַ,",
+          "translation": [
+            "[Et si son objectif est d’exercer une influence sur les affaires de la communauté dans les domaines de la Torah et des mitsvot, et qu’il a essayé par des voies pacifiques sans réussir,"
+          ],
+          "explanation": "Deux conditions explicites : un enjeu communautaire de Torah et de mitsvot, puis une tentative pacifique infructueuse.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Une permission conditionnelle",
+          "text": "אֲזַי מֻתָּר לְהָעֵז פָּנָיו וְלָרִיב עִמָּם לְהָפֵר עֲצָתָם]. [שארית יוסף חלק א' עמוד ג', ילקו\"י מהדורת תשס\"ד, עמוד צו].",
+          "translation": [
+            "alors il lui est permis de faire preuve d’audace et de se quereller avec eux afin de faire échouer leur dessein.] [Chéérit Yossef, volume 1, page 3 ; Yalkout Yossef, édition 5764, page 96.]"
+          ],
+          "explanation": "**מֻתָּר** signifie permis, non obligatoire. La finalité est de contrecarrer leur projet, non de défendre son honneur personnel. Rapprochements classiques : Rama, Ora’h Haïm 1,1 et Michna Beroura 1,5 ; références à vérifier directement.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "Ne pas avoir honte de pratiquer les mitsvot malgré les moqueries.",
+        "Éviter les querelles pour ne pas développer l’insolence.",
+        "Dans un enjeu communautaire de Torah et de mitsvot, après l’échec des voies pacifiques, la confrontation est permise pour contrecarrer le projet."
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Courage personnel et exception communautaire",
+          "headers": [
+            "Situation",
+            "Conduite"
+          ],
+          "rows": [
+            [
+              "Moqueries personnelles",
+              "Maintenir sa pratique sans honte ni querelle"
+            ],
+            [
+              "Enjeu communautaire de Torah et de mitsvot",
+              "Essayer les voies pacifiques"
+            ],
+            [
+              "Échec de ces démarches",
+              "Confrontation permise pour contrecarrer le projet"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Comment réagir aux moqueries ?",
+          "options": [
+            "Renoncer à la mitsva",
+            "Continuer sans honte ni querelle",
+            "Se quereller systématiquement"
+          ],
+          "correct": 1,
+          "feedback": "Le courage ne suppose pas l’agressivité."
+        },
+        {
+          "id": "q2",
+          "prompt": "Pourquoi éviter la querelle ?",
+          "options": [
+            "Pour ne pas développer l’insolence",
+            "Pour obtenir l’approbation des autres"
+          ],
+          "correct": 0,
+          "feedback": "Le texte souligne le risque de développer une mauvaise mida."
+        },
+        {
+          "id": "q3",
+          "prompt": "Que doit-on essayer avant la confrontation communautaire ?",
+          "options": [
+            "Les voies pacifiques",
+            "Une querelle immédiate"
+          ],
+          "correct": 0,
+          "feedback": "La tentative pacifique doit avoir échoué."
+        },
+        {
+          "id": "q4",
+          "prompt": "La confrontation est-elle obligatoire lorsque les conditions sont réunies ?",
+          "options": [
+            "Oui",
+            "Non, elle est permise"
+          ],
+          "correct": 1,
+          "feedback": "מֻתָּר signifie permis."
+        }
+      ]
     }
   ],
   "chapterSummary": [
@@ -1907,7 +2029,8 @@
     "**Halakha 10 :** Consacrer le début de la journée au service divin.",
     "**Halakha 11 :** Habituer l’enfant qui sait parler au Modé Ani.",
     "**Halakha 12 :** Garder constamment à l’esprit la présence divine.",
-    "**Halakha 13 :** moyens concrets de renforcer la crainte du Ciel."
+    "**Halakha 13 :** moyens concrets de renforcer la crainte du Ciel.",
+    "**Halakha 14 :** courage dans les mitsvot sans querelle ; exception communautaire après échec des voies pacifiques."
   ],
   "sources": [
     {
@@ -2001,6 +2124,14 @@
     {
       "name": "Yechayahou 59:2",
       "url": "https://www.sefaria.org/Isaiah.59.2"
+    },
+    {
+      "name": "Rama, Ora’h Haïm 1:1",
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.1.1"
+    },
+    {
+      "name": "Michna Beroura 1:5",
+      "url": "https://www.sefaria.org/Mishnah_Berurah.1.5"
     }
   ],
   "license": {
