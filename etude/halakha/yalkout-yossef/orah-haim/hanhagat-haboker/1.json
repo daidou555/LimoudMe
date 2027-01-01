@@ -1444,6 +1444,197 @@
           "feedback": "Le Rav souhaite une bénédiction à celui qui la suit."
         }
       ]
+    },
+    {
+      "id": "yalkout-yossef-oc-1-13",
+      "name": "Halakha 13 — יג — Renforcer la crainte du Ciel",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Les lieux de Torah",
+          "text": "הַסְּגֻלּוֹת הַנְּכוֹנוֹת לְחִזּוּק הָאָדָם בְּיִרְאַת שָׁמַיִם, שֶׁיִּהְיֶה מָצוּי הַרְבֵּה בְּבֵית־הַכְּנֶסֶת וּבְבֵית הַמִּדְרָשׁ,",
+          "translation": [
+            "Les moyens appropriés pour renforcer l’homme dans la crainte du Ciel consistent à fréquenter assidûment la synagogue et la maison d’étude,"
+          ],
+          "explanation": "**Segoulot :** ici, des moyens propices à la progression spirituelle, notamment un environnement favorable à la Torah.",
+          "rashi": []
+        },
+        {
+          "id": "p2",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Rechercher la paix",
+          "text": "וְכֵן לְבַקֵּשׁ שָׁלוֹם,",
+          "translation": [
+            "et également à rechercher la paix,"
+          ],
+          "explanation": "Rapprochement : Tehillim 34,15, בַּקֵּשׁ שָׁלוֹם וְרָדְפֵהוּ, rechercher la paix et la poursuivre.",
+          "rashi": []
+        },
+        {
+          "id": "p3",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Respecter les anciens",
+          "text": "וּלְהִזָּהֵר לְקַיֵּם מִצְוַת עֲשֵׂה שֶׁל \"מִפְּנֵי שֵׂיבָה תָּקוּם\",",
+          "translation": [
+            "et à veiller à accomplir le commandement positif : « Devant une personne âgée, tu te lèveras »,"
+          ],
+          "explanation": "Vayikra 19,32 associe explicitement le respect des anciens à la crainte de Dieu. Les conditions détaillées de cette mitsva ne sont pas exposées ici.",
+          "rashi": []
+        },
+        {
+          "id": "p4",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Maasser et étude quotidienne",
+          "text": "וְכֵן לִתֵּן מַעֲשֵׂר, וְלַעֲסֹק בַּתּוֹרָה בִּתְמִידוּת מִדֵּי יוֹם,",
+          "translation": [
+            "ainsi qu’à donner le Maasser et à s’adonner à la Torah avec constance chaque jour,"
+          ],
+          "explanation": "Le Maasser évoque ici le don d’une part de ses ressources. **Temidout :** constance ; le texte insiste sur la régularité sans fixer de durée.",
+          "rashi": []
+        },
+        {
+          "id": "p5",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Humilité",
+          "text": "וְלִהְיוֹת עָנָו וְשָׁפֵל,",
+          "translation": [
+            "à être humble et modeste,"
+          ],
+          "explanation": "L’humilité ne consiste pas à nier ses qualités mais à ne pas se considérer supérieur aux autres.",
+          "rashi": []
+        },
+        {
+          "id": "p6",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Les livres de Torah",
+          "text": "וּלְהַחֲזִיק בְּבֵיתוֹ סִפְרֵי פּוֹסְקִים הֲלָכָה וּמוּסָר,",
+          "translation": [
+            "et à conserver chez soi des livres de décisionnaires, de Halakha et de Moussar,"
+          ],
+          "explanation": "Exemples : Choul’han Aroukh, Yalkout Yossef et Messilat Yecharim. Disposer de livres facilite une relation quotidienne avec la Torah.",
+          "rashi": []
+        },
+        {
+          "id": "p7",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "L’intention du Chabbat",
+          "text": "וְלַחְשֹׁב בָּאֲכִילָה בְּשַׁבָּת שֶׁהוּא לִכְבוֹד שַׁבָּת,",
+          "translation": [
+            "et à penser, lorsqu’on mange pendant Chabbat, que c’est en l’honneur du Chabbat,"
+          ],
+          "explanation": "**Kavana :** l’intention donne une orientation spirituelle à l’acte matériel.",
+          "rashi": []
+        },
+        {
+          "id": "p8",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "La maîtrise de la parole",
+          "text": "וּלְמַעֵט בְּדִבּוּר וּלְהַרְבּוֹת בִּשְׁתִיקָה.",
+          "translation": [
+            "et à diminuer la parole et multiplier les moments de silence."
+          ],
+          "explanation": "Pirkei Avot 1,17 valorise le silence. Il ne s’agit pas de renoncer à toute parole, mais de maîtriser les propos inutiles.",
+          "rashi": []
+        },
+        {
+          "id": "p9",
+          "kind": "Yalkout Yossef — texte original",
+          "title": "Demander l’aide divine",
+          "text": "וְגַם יִתְפַּלֵּל לַה' יִתְבָּרַךְ  שֶׁיְּחַזְּקֵהוּ בְּיִרְאַת ה' טְהוֹרָה. [ילקו\"י מהדורת תשס\"ד, הלכות השכמת הבוקר עמוד צו]",
+          "translation": [
+            "Et il priera également Hachem, béni soit-Il, afin qu’Il le renforce dans une crainte pure d’Hachem. [Yalkout Yossef, édition 5764, lois du lever matinal, p. 96.]"
+          ],
+          "explanation": "Berakhot 33b enseigne que tout est entre les mains du Ciel sauf la crainte du Ciel. La responsabilité personnelle n’exclut pas de demander l’aide divine.",
+          "rashi": []
+        }
+      ],
+      "summary": [
+        "**Torah :** fréquenter les lieux d’étude et de prière, étudier quotidiennement et conserver des livres chez soi.",
+        "**Relations humaines :** rechercher la paix, honorer les anciens et donner le Maasser.",
+        "**Travail sur soi :** humilité et maîtrise de la parole.",
+        "**Relation à Hachem :** intention en l’honneur du Chabbat et prière pour renforcer la crainte du Ciel."
+      ],
+      "summaryVisualAids": [
+        {
+          "type": "table",
+          "caption": "Quatre dimensions de la progression spirituelle (regroupement pédagogique)",
+          "headers": [
+            "Dimension",
+            "Pratiques"
+          ],
+          "rows": [
+            [
+              "Torah",
+              "Synagogue, maison d’étude, étude quotidienne, livres"
+            ],
+            [
+              "Autrui",
+              "Paix, respect des anciens, Maasser"
+            ],
+            [
+              "Travail sur soi",
+              "Humilité, silence"
+            ],
+            [
+              "Relation à Hachem",
+              "Intention du Chabbat, prière"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "q1",
+          "prompt": "Que désignent les Segoulot ici ?",
+          "options": [
+            "Des moyens favorisant la progression spirituelle",
+            "Des amulettes"
+          ],
+          "correct": 0,
+          "feedback": "Le texte énumère des pratiques concrètes."
+        },
+        {
+          "id": "q2",
+          "prompt": "Quel aspect de l’étude est souligné ?",
+          "options": [
+            "Sa durée",
+            "Sa régularité quotidienne"
+          ],
+          "correct": 1,
+          "feedback": "Avec constance, chaque jour."
+        },
+        {
+          "id": "q3",
+          "prompt": "Quelle intention accompagnera le repas de Chabbat ?",
+          "options": [
+            "L’honneur du Chabbat",
+            "Le seul plaisir personnel"
+          ],
+          "correct": 0,
+          "feedback": "לִכְבוֹד שַׁבָּת."
+        },
+        {
+          "id": "q4",
+          "prompt": "Que recommande le texte concernant la parole ?",
+          "options": [
+            "Parler davantage",
+            "Multiplier les moments de silence"
+          ],
+          "correct": 1,
+          "feedback": "Il recommande la maîtrise de la parole."
+        },
+        {
+          "id": "q5",
+          "prompt": "Comment se termine le passage ?",
+          "options": [
+            "Par une demande d’aide divine",
+            "Par une obligation de jeûner"
+          ],
+          "correct": 0,
+          "feedback": "Prier pour une crainte pure d’Hachem."
+        }
+      ]
     }
   ],
   "chapterSummary": [
@@ -1455,7 +1646,8 @@
     "**Halakha 6 — Jour et nuit :** étudier aux deux périodes ; relier leurs transitions si possible.",
     "**Halakha 7 :** concilier l’étude nocturne et les échéances du Chema et de la prière.",
     "**Halakha 8 :** se lever avec empressement sans précipitation physique.",
-    "**Halakha 9 :** reconnaissance au réveil, ablution des mains et distinction entre règle et rigueur."
+    "**Halakha 9 :** reconnaissance au réveil, ablution des mains et distinction entre règle et rigueur.",
+    "**Halakha 13 :** moyens concrets de renforcer la crainte du Ciel."
   ],
   "sources": [
     {
@@ -1517,6 +1709,22 @@
     {
       "name": "Eikha 3:23",
       "url": "https://www.sefaria.org/Lamentations.3.23"
+    },
+    {
+      "name": "Tehillim 34:15",
+      "url": "https://www.sefaria.org/Psalms.34.15"
+    },
+    {
+      "name": "Vayikra 19:32",
+      "url": "https://www.sefaria.org/Leviticus.19.32"
+    },
+    {
+      "name": "Pirkei Avot 1:17",
+      "url": "https://www.sefaria.org/Pirkei_Avot.1.17"
+    },
+    {
+      "name": "Berakhot 33b",
+      "url": "https://www.sefaria.org/Berakhot.33b"
     }
   ],
   "license": {
